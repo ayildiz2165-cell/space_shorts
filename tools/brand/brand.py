@@ -113,6 +113,6 @@ text(c, "SPACE WONDERS  ·  AI SKILLS  ·  NEW VIDEO EVERY DAY", W / 2, 800, 40,
 # pill
 c.new_path(); c.arc(W / 2 - 430 + 34, 880, 34, math.pi / 2, 3 * math.pi / 2); c.arc(W / 2 + 430 - 34, 880, 34, -math.pi / 2, math.pi / 2); c.close_path()
 c.set_source_rgba(*GOLD, 0.95); c.fill()
-text(c, "SHORTS DAILY  ·  LONG VIDEOS MON / WED / FRI", W / 2, 893, 27, NAVY, spacing=1)
+text(c, "LONG VIDEOS EVERY MON  ·  WED  ·  FRI", W / 2, 893, 27, NAVY, spacing=1)
 s.write_to_png(os.path.join(OUT, "banner_2560x1440.png"))
 print("ok")
