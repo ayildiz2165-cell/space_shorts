@@ -10,7 +10,7 @@ This file drives every scheduled production run. Read it fully before making a v
 - Brand assets: `brand/` (profile, banner, sample thumbnails). Palette: deep navy background, gold (#FFC738) for space, cyan/mint (#40D9FF / #4DFFBF) for AI.
 
 ## Publishing setting
-- **privacy_status: unlisted**  ← Switch to `public` only when Ayhan says so.
+- **privacy_status: public**  (Ayhan approved public publishing on 2026-12-20.)
 - Windsor plan limit: **1 YouTube upload per day** (resets midnight Pacific = 11:00 Istanbul). Never try a second upload the same day.
 
 ## Weekly schedule (one upload per day)
