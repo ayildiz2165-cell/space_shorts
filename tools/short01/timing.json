@@ -1,0 +1,61 @@
+{
+ "total": 32.360041666666675,
+ "lines": [
+  {
+   "i": 0,
+   "start": 0.15,
+   "end": 3.7255416666666665,
+   "cap": "On Venus, a single day lasts longer than an entire year.",
+   "tr": "Venüs'te tek bir gün, koca bir yıldan daha uzun sürer."
+  },
+  {
+   "i": 1,
+   "start": 4.005541666666667,
+   "end": 8.375541666666667,
+   "cap": "Venus takes 243 Earth days to spin once on its axis.",
+   "tr": "Venüs kendi ekseni etrafında bir turu 243 Dünya gününde tamamlar."
+  },
+  {
+   "i": 2,
+   "start": 8.655541666666666,
+   "end": 11.343875,
+   "cap": "But it circles the Sun in just 225.",
+   "tr": "Ama Güneş'in etrafındaki turunu yalnızca 225 günde bitirir."
+  },
+  {
+   "i": 3,
+   "start": 11.623875,
+   "end": 15.299875,
+   "cap": "So a Venus birthday comes around before the day is even over.",
+   "tr": "Yani Venüs'te doğum günün, gün bitmeden gelir."
+  },
+  {
+   "i": 4,
+   "start": 15.579875,
+   "end": 18.417833333333334,
+   "cap": "And it gets stranger. Venus spins backwards.",
+   "tr": "Daha da tuhafı: Venüs ters yöne döner."
+  },
+  {
+   "i": 5,
+   "start": 18.697833333333335,
+   "end": 22.92454166666667,
+   "cap": "Stand on its surface, and the Sun rises in the west, and sets in the east.",
+   "tr": "Yüzeyinde dursan Güneş batıdan doğar, doğudan batar."
+  },
+  {
+   "i": 6,
+   "start": 23.20454166666667,
+   "end": 29.728125000000006,
+   "cap": "Not that you'd last long. The ground is over 460°C. Hot enough to melt lead.",
+   "tr": "Tabii orada uzun dayanamazdın. Yüzey 460°C'yi aşar; kurşunu eritecek kadar sıcak."
+  },
+  {
+   "i": 7,
+   "start": 30.008125000000007,
+   "end": 32.08004166666667,
+   "cap": "Follow for a new space fact every day.",
+   "tr": "Her gün yeni bir uzay bilgisi için takip et."
+  }
+ ]
+}

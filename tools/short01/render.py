@@ -137,7 +137,33 @@ def caption(c, t):
             tw = c.text_extents(s.upper())[2]
             if tw > 880: size *= 880 / tw
             hl = any(kw in s for kw in KEY)
-            text(c, s.upper(), W / 2, 1420, size, GOLD if hl else (1, 1, 1), a=k, weight=cairo.FONT_WEIGHT_BOLD, stroke=16)
+            text(c, s.upper(), W / 2, 1375, size, GOLD if hl else (1, 1, 1), a=k, weight=cairo.FONT_WEIGHT_BOLD, stroke=16)
+            return
+
+
+def subtitle_tr(c, t):
+    """Turkish subtitle line under the English captions (wraps to 2 lines)."""
+    for i, L in enumerate(LINES):
+        nxt = LINES[i + 1]["start"] if i + 1 < len(LINES) else L["end"] + 0.8
+        if L["start"] - 0.05 <= t < nxt:
+            c.select_font_face(FONT, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_NORMAL); c.set_font_size(39)
+            words, lines, cur = L.get("tr", "").split(), [], ""
+            for w in words:
+                trial = (cur + " " + w).strip()
+                if c.text_extents(trial)[4] > 930 and cur: lines.append(cur); cur = w
+                else: cur = trial
+            if cur: lines.append(cur)
+            if not lines: return
+            bh = 22 + 50 * len(lines)
+            bw = max(c.text_extents(x)[4] for x in lines) + 48
+            y0 = 1450
+            r = 18
+            c.new_path(); c.arc(W / 2 - bw / 2 + r, y0 + r, r, math.pi, 1.5 * math.pi); c.arc(W / 2 + bw / 2 - r, y0 + r, r, 1.5 * math.pi, 0)
+            c.arc(W / 2 + bw / 2 - r, y0 + bh - r, r, 0, 0.5 * math.pi); c.arc(W / 2 - bw / 2 + r, y0 + bh - r, r, 0.5 * math.pi, math.pi); c.close_path()
+            c.set_source_rgba(0, 0, 0, 0.62); c.fill()
+            for j, x in enumerate(lines):
+                e = c.text_extents(x)
+                c.move_to(W / 2 - e[4] / 2, y0 + 50 + 50 * j); c.set_source_rgb(1, 1, 1); c.show_text(x)
             return
 
 
@@ -230,6 +256,7 @@ def frame(t):
     pill(c, W / 2 - 230, 150, 460, 74, (1, 0.8, 0.25), 0.95)
     text(c, "SPACE FACT", W / 2, 202, 40, (0.05, 0.05, 0.12))
     caption(c, t)
+    subtitle_tr(c, t)
     return s
 
 
