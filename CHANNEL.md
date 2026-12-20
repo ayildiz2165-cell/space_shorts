@@ -66,12 +66,32 @@ Ayhan expects top-tier, professional videos. Every video must meet all of these:
 A daily analytics run reads Windsor `youtube` data (fields: video, video_title, published_at, views via video_view_count, average_view_duration, average_view_percentage, likes, comments, shares, subscribers_gained, engaged_views, traffic_source, country) and writes conclusions here. **Production runs must apply every active learning below.**
 
 ### Active learnings (newest first; max 15, merge or retire old ones)
-- (none yet — first data after the first week)
+_Last review: 2026-12-20 (day 1, n = 1 video — treat as hypotheses until ≥ 5 videos per series)._
+1. **Windsor analytics lag 2–3 days.** Per-video retention/traffic/country/comments came back empty on day 1; only `video_view_count` / `video_like_count` (Data - Video table) are live. Daily runs: use those for "today vs yesterday" and judge retention only on videos ≥ 3 days old.
+2. **Counter-intuitive "X is longer/bigger than Y" fact hooks work for Space Shorts.** "A Day on Venus Is Longer Than Its Year 🤯" got 488 views + 12 likes (2.5 % like rate, healthy) in ~11 h with 1 subscriber — the feed tested it. Keep Space Shorts as one paradox stated in the title AND in the first spoken line.
+3. **Never label a video "Türkçe Altyazılı" unless the uploaded file really has Turkish subtitles.** The live Venus Short (Xcb5IHjt4PA) has English captions only. Mismatched labels hurt trust and the Turkish audience's retention. QA step: check a still with the Turkish box before upload.
+4. **Keep Shorts ≈ 30–35 s.** The 34 s Venus Short is the baseline; don't go longer until retention data shows ≥ 70 % viewed-vs-swiped.
+5. **Use timely, settled-astronomy hooks** (solstice, perihelion, meteor showers): evergreen facts with a calendar reason to watch now.
 
 ### Experiments queue
-- Test hook styles: question vs. shocking number vs. "you've been lied to" framing.
-- Test Shorts length: ~30 s vs. ~45 s.
-- Test title formats on long videos: number list vs. "How X really works".
+- **Running:** baseline = Venus Short (paradox hook, 34 s). Re-check its retention + traffic source on 2026-12-23.
+- Test hook styles: question vs. shocking number vs. "you've been lied to" framing (log the style per video in the topic log's Topic column, e.g. "[hook: number]").
+- Test Shorts length: ~30 s vs. ~45 s (after 3 Shorts at ~30 s).
+- Test title formats on long videos: number list vs. "How X really works" (first two long videos: one of each).
+- Test Space vs. AI Skills Shorts on views/subscriber — decide series weighting after 2 weeks.
+- Pin a comment with a question on every video (e.g. "Did you know this? 🇹🇷 Biliyor muydun?") to seed comments; compare comment rate.
+
+### Topic ideas (high-potential, not yet in the topic log)
+- [Space · Short · timely 21 Dec] Winter solstice: the shortest day isn't the day with the latest sunrise (equation of time).
+- [Space · Short · timely early Jan] Earth is closest to the Sun in January — so why is it winter? (perihelion ~Jan 3)
+- [Space · Short · timely Jan 3–4] The Quadrantids: the meteor shower from a "dead" comet/asteroid, with a peak only a few hours long.
+- [Space · Long] 7 planets too weird to be real (diamond rain, glass rain, a planet hotter than some stars…).
+- [Space · Short] Neutron star: one teaspoon weighs about as much as a mountain.
+- [Space · Short] Sunlight you see is ~8 minutes old — but the energy is thousands of years old.
+- [AI · Long] How ChatGPT-style models actually predict the next word (tokens explained simply).
+- [AI · Long] How AI reads your files: RAG explained simply.
+- [AI · Short] One prompt trick: give the AI an example of the answer you want (few-shot), before/after cards.
+- [AI · Short] Why AI "hallucinates" — and the one question that catches it.
 
 ## Thumbnails (long videos)
 - Always make one with `python3 tools/thumb.py videos/<slug>.png --series space|ai --l1 ".." --l2 ".." [--badge ..] [--visual planet|blackhole|sun|brain|chip] [--hue 0..1]`. See `brand/samples/`.
