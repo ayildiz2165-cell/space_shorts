@@ -38,12 +38,40 @@ This file drives every scheduled production run. Read it fully before making a v
 - 1080x1920, 30 fps, 28–45 s, one idea, hook in the first 2 seconds.
 - Script 6–9 short lines (~90–110 words). Last line = "Follow for a new video every day."
 - Visuals: procedural cairo animation (start from `tools/short01/`), animated diagram per line, top badge ("SPACE FACT" gold or "AI SKILL" mint), English keyword captions at y≈1375 (key numbers/terms highlighted), Turkish subtitle box from y≈1450 (39 px, ≤2 lines). Nothing in the bottom 350 px or right 150 px.
-- Title ≤ 60 chars + emoji + `#shorts`. Category 28. made_for_kids false. Description: English hook + one Turkish line + hashtags incl. Turkish ones (#uzay #yapayzeka #bilim).
+- Title: hook ≤ 55 chars + emoji + ` | Türkçe Altyazılı #shorts`. Category 28. made_for_kids false. Description: first line `🇹🇷 Türkçe altyazılı · English narration`, then English hook, one Turkish line, hashtags incl. #türkçealtyazılı #uzay #yapayzeka #bilim. Tags include "türkçe altyazılı" and "turkish subtitles".
 
 ### Long video
 - 1920x1080, 30 fps, 6–9 minutes, 5–7 chapters with title cards, animated diagrams per chapter.
 - Script ~900–1300 words. Turkish subtitles bottom-center (full sentences, ≤2 lines, dark box) — no English captions.
-- Description: English summary, Turkish summary, chapter timestamps, hashtags.
+- Title ends with ` | Türkçe Altyazılı` (keep the hook part ≤ 65 chars). Description: first line `🇹🇷 Türkçe altyazılı · English narration`, English summary, Turkish summary, chapter timestamps, hashtags incl. #türkçealtyazılı; tags include "türkçe altyazılı" and "turkish subtitles".
+
+## Professional production standard (non-negotiable)
+Ayhan expects top-tier, professional videos. Every video must meet all of these:
+- **Hook (0–2 s):** open on the most surprising claim/visual, no intro, no logo sting. Long videos: state the payoff in the first 15 s and open a loop ("…and number 1 breaks physics").
+- **Retention rhythm:** something changes on screen every 2–4 s (new diagram element, zoom/pan, counter, color shift). Long videos: a pattern interrupt every 20–40 s, a mini-recap at each chapter end.
+- **Motion design:** eased motion only (no linear pops), consistent 2-font system (Montserrat Bold + Regular), safe margins, consistent brand palette; diagrams labeled clearly; every number animated.
+- **Sound design:** add subtle generated whoosh on scene changes and soft "pop" on key numbers (numpy synthesis, ≤ -18 dB), music ducked under voice, no clipping, loudnorm -14 LUFS.
+- **Narration:** short sentences, conversational, second person ("you"), one idea per sentence, no filler. Read it once aloud in your head: cut anything that doesn't add.
+- **Ending:** Shorts loop back to the hook visually when possible; long videos end with a teaser for a related video and a subscribe line (no long outro).
+- **QA before upload:** check stills at the busiest moments and longest Turkish line, check audio levels (max ≤ -1 dB), watch the first and last 5 s of the final file. If anything looks amateur, fix it before uploading.
+
+## Growth targets (ambitious; review weekly)
+| By | Subscribers | Monthly views | Other |
+|---|---|---|---|
+| End of month 1 (2027-01-20) | 500 | 50,000 | Avg. Shorts viewed-vs-swiped ≥ 70 %, long-video avg. view % ≥ 40 % |
+| End of month 3 (2027-03-20) | 3,000 | 300,000 | ≥ 1 video over 100k views |
+| End of month 5 (2027-05-20) | 10,000 | 1,000,000 | YouTube Partner Program eligible (1,000 subs + 4,000 watch hours or 10M Shorts views in 90 days) |
+
+## Analytics & learnings
+A daily analytics run reads Windsor `youtube` data (fields: video, video_title, published_at, views via video_view_count, average_view_duration, average_view_percentage, likes, comments, shares, subscribers_gained, engaged_views, traffic_source, country) and writes conclusions here. **Production runs must apply every active learning below.**
+
+### Active learnings (newest first; max 15, merge or retire old ones)
+- (none yet — first data after the first week)
+
+### Experiments queue
+- Test hook styles: question vs. shocking number vs. "you've been lied to" framing.
+- Test Shorts length: ~30 s vs. ~45 s.
+- Test title formats on long videos: number list vs. "How X really works".
 
 ## Thumbnails (long videos)
 - Always make one with `python3 tools/thumb.py videos/<slug>.png --series space|ai --l1 ".." --l2 ".." [--badge ..] [--visual planet|blackhole|sun|brain|chip] [--hue 0..1]`. See `brand/samples/`.
