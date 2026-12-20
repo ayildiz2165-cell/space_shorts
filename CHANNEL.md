@@ -6,6 +6,7 @@ This file drives every scheduled production run. Read it fully before making a v
 - Brand: **Cosmos & Code** — space wonders & AI skills. (YouTube display name: "CosmosAndCode".)
 - Narration language: **English**. On-screen subtitles: **Turkish** (every video, every line). Shorts also keep big English keyword captions above the Turkish line.
 - YouTube account (Windsor.ai, connector `youtube`): `231619`. Channel: https://www.youtube.com/channel/UCCJb4P4MoM8EObGZZrTBFig
+- Instagram account (Windsor.ai, connector `instagram`): `17841463785247888` (@cosmosandcode, Creator). Connected 2026-12-20; Ayhan asked for every Short to be shared there as a Reel.
 - Owner: Ayhan (writes in Turkish; report to him in Turkish).
 - Brand assets: `brand/` (profile, banner, sample thumbnails). Palette: deep navy background, gold (#FFC738) for space, cyan/mint (#40D9FF / #4DFFBF) for AI.
 
@@ -122,11 +123,12 @@ _Last review: 2026-12-20 (day 1, n = 1 video — treat as hypotheses until ≥ 5
 3. Save to `videos/YYYY-MM-DD-slug.mp4` (< 95 MB), scripts to `tools/<slug>/`, append to the log, commit, push to `main`.
 4. Upload with Windsor `youtube_upload_video`, video_url = `https://raw.githubusercontent.com/ayildiz2165-cell/space_shorts/main/videos/<file>`, privacy per the setting above.
 5. Add the video to its series playlist with Windsor `youtube_add_video_to_playlist`: Space → `PLZHizmwtwtOk` ("Space Facts"), AI Skills → `PLdIjECFRZ4mc` ("AI Skills").
-6. Add the YouTube URL to the log, commit, push.
+6. **Shorts only — cross-post to Instagram as a Reel** with Windsor `instagram_create_video_post` (account `17841463785247888`, same raw GitHub video_url, `share_to_feed: true`, `is_ai_generated: true` because the narration is AI TTS). Caption: English hook + emoji, one Turkish line, `🇹🇷 Türkçe altyazılı · English narration`, `Follow @cosmosandcode for a new space & AI video every day.`, then 8–10 hashtags (no #shorts; use #reels + topic tags + #uzay/#yapayzeka #bilim #türkçealtyazılı). Only post files that really have Turkish subtitles. Long videos are not cross-posted.
+7. Add the YouTube URL (and Instagram media id) to the log, commit, push.
 
 ## Topic log (never repeat a topic)
 | Date | Format | Series | Topic | YouTube |
 |---|---|---|---|---|
 | 2026-12-20 | Short | Space | A day on Venus is longer than its year (English captions only) | https://www.youtube.com/watch?v=Xcb5IHjt4PA |
-| 2026-12-20 | Short | Space | Same, re-rendered with Turkish subtitles — file `videos/2026-12-20-venus-day-longer-than-year-tr.mp4`, NOT uploaded (daily limit) | — |
-| 2026-12-20 | Short | AI Skills | Why AI guesses instead of saying "I don't know" (next-word prediction + accuracy-only grading; fix prompt) [hook: paradox] — file `videos/2026-12-20-why-ai-guesses.mp4` | https://www.youtube.com/watch?v=c8u1V7H9zbc |
+| 2026-12-20 | Short | Space | Same, re-rendered with Turkish subtitles — file `videos/2026-12-20-venus-day-longer-than-year-tr.mp4`, NOT uploaded to YouTube (daily limit); posted to Instagram as Reel (media 18082970360773809) | — |
+| 2026-12-20 | Short | AI Skills | Why AI guesses instead of saying "I don't know" (next-word prediction + accuracy-only grading; fix prompt) [hook: paradox] — file `videos/2026-12-20-why-ai-guesses.mp4`; Instagram Reel media 18508411573108203 | https://www.youtube.com/watch?v=c8u1V7H9zbc |
