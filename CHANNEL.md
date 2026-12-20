@@ -36,7 +36,7 @@ This file drives every scheduled production run. Read it fully before making a v
 ## Formats
 ### Short
 - 1080x1920, 30 fps, 28–45 s, one idea, hook in the first 2 seconds.
-- Script 6–9 short lines (~90–110 words). Last line = "Follow for a new video every day."
+- Script 5–7 short lines (~60–85 words, 22–30 s). NO "follow/subscribe" line at the end — the last line must flow back into the first line so the Short loops (see "Shorts distribution rules").
 - Visuals: procedural cairo animation (start from `tools/short01/`), animated diagram per line, top badge ("SPACE FACT" gold or "AI SKILL" mint), English keyword captions at y≈1375 (key numbers/terms highlighted), Turkish subtitle box from y≈1450 (39 px, ≤2 lines). Nothing in the bottom 350 px or right 150 px.
 - Title: hook ≤ 55 chars + emoji + ` | Türkçe Altyazılı #shorts`. Category 28. made_for_kids false. Description: first line `🇹🇷 Türkçe altyazılı · English narration`, then English hook, one Turkish line, hashtags incl. #türkçealtyazılı #uzay #yapayzeka #bilim. Tags include "türkçe altyazılı" and "turkish subtitles".
 
@@ -55,6 +55,18 @@ Ayhan expects top-tier, professional videos. Every video must meet all of these:
 - **Ending:** Shorts loop back to the hook visually when possible; long videos end with a teaser for a related video and a subscribe line (no long outro).
 - **QA before upload:** check stills at the busiest moments and longest Turkish line, check audio levels (max ≤ -1 dB), watch the first and last 5 s of the final file. If anything looks amateur, fix it before uploading.
 
+## Shorts distribution rules (why views stall after a few hours — MUST follow)
+Every Short is first shown to a small seed audience; YouTube widens distribution only if that group watches instead of swiping and watches to the end (often rewatching). If not, the Short stops getting impressions — that is the "views in the first hours, then flat" pattern. Our first two Shorts stalled at ~1,000 and ~450 views. Fixes, applied to every Short from now on:
+1. **Frame 0 is the thumbnail.** The very first frame must already be fully composed: the hook claim in huge text (≤ 6 words) on the main visual, at full opacity. No fade-ins, no title cards, no logo, no empty starfield. Scroll-stopping contrast.
+2. **Payoff before 1.5 s.** The first spoken words state the surprising claim ("A day on Venus lasts longer than its year."). No "Did you know", no setup.
+3. **22–30 s total.** Speech speed ~1.15, gaps ≤ 0.15 s, no silent tail. Cut any line that doesn't raise curiosity or pay it off.
+4. **Seamless loop.** The last line and last frame lead straight back into the first (e.g. end on "…and that's why on Venus—" cutting to the opening line), so viewers rewatch without noticing. Never end with a CTA or outro.
+5. **Open a curiosity gap in line 1 and close it only in the last 3 seconds.**
+6. **Visual change every 1.5–2 s** (zoom, new element, number tick, color flash). Captions: English keyword chunks 1–3 words; Turkish subtitle box stays, but smaller (34 px) and lower contrast so it doesn't compete with the hook.
+7. **Comment bait without asking:** include one mildly debatable or surprising detail viewers want to react to.
+8. **Consistency:** stay in the two series; the seed audience gets better as YouTube learns who our viewers are.
+9. Views also come in later from long videos (search + suggested). Long-video titles must contain a searched keyword, and every long video ends by pointing to a related video.
+
 ## Growth targets (ambitious; review weekly)
 | By | Subscribers | Monthly views | Other |
 |---|---|---|---|
@@ -66,6 +78,7 @@ Ayhan expects top-tier, professional videos. Every video must meet all of these:
 A daily analytics run reads Windsor `youtube` data (fields: video, video_title, published_at, views via video_view_count, average_view_duration, average_view_percentage, likes, comments, shares, subscribers_gained, engaged_views, traffic_source, country) and writes conclusions here. **Production runs must apply every active learning below.**
 
 ### Active learnings (newest first; max 15, merge or retire old ones)
+0. **(2026-12-20 evening) Both Shorts stalled after the seed test** (Venus ~1,059 views, AI ~455). Diagnosis: slow first frame (fade-in title), 31–34 s with a CTA ending that kills the loop. Apply the "Shorts distribution rules" section strictly. Space Shorts outperform AI Shorts so far (~2.3×) — make AI Shorts more visual and paradox-driven ("AI can't count the letters in strawberry — here's why").
 _Last review: 2026-12-20 (day 1, n = 1 video — treat as hypotheses until ≥ 5 videos per series)._
 1. **Windsor analytics lag 2–3 days.** Per-video retention/traffic/country/comments came back empty on day 1; only `video_view_count` / `video_like_count` (Data - Video table) are live. Daily runs: use those for "today vs yesterday" and judge retention only on videos ≥ 3 days old.
 2. **Counter-intuitive "X is longer/bigger than Y" fact hooks work for Space Shorts.** "A Day on Venus Is Longer Than Its Year 🤯" got 488 views + 12 likes (2.5 % like rate, healthy) in ~11 h with 1 subscriber — the feed tested it. Keep Space Shorts as one paradox stated in the title AND in the first spoken line.
