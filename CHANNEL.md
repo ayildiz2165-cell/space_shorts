@@ -48,7 +48,7 @@ This file drives every scheduled production run. Read it fully before making a v
 ## Thumbnails (long videos)
 - Always make one with `python3 tools/thumb.py videos/<slug>.png --series space|ai --l1 ".." --l2 ".." [--badge ..] [--visual planet|blackhole|sun|brain|chip] [--hue 0..1]`. See `brand/samples/`.
 - 2 lines, max 4 words total, English, curiosity gap ("TOO WEIRD", "NOBODY TELLS YOU"), number if possible. Vary hue/visual every time.
-- Look at the PNG before uploading. Set it with `youtube_update_video_thumbnail` (needs a phone-verified channel; if refused, tell Ayhan once).
+- Look at the PNG before uploading. Set it with `youtube_update_video_thumbnail` (channel is phone-verified).
 - Titles: curiosity + keyword, ≤ 65 chars, e.g. "7 Planets Too Weird to Be Real", "How AI Reads Your Files (RAG Explained Simply)".
 
 ## Quality bar
@@ -61,7 +61,8 @@ This file drives every scheduled production run. Read it fully before making a v
 2. Write the English narration and the Turkish subtitle for each line, then tts.py / render.py / music.py for this video, render, mix.
 3. Save to `videos/YYYY-MM-DD-slug.mp4` (< 95 MB), scripts to `tools/<slug>/`, append to the log, commit, push to `main`.
 4. Upload with Windsor `youtube_upload_video`, video_url = `https://raw.githubusercontent.com/ayildiz2165-cell/space_shorts/main/videos/<file>`, privacy per the setting above.
-5. Add the YouTube URL to the log, commit, push.
+5. Add the video to its series playlist with Windsor `youtube_add_video_to_playlist`: Space → `PLZHizmwtwtOk` ("Space Facts"), AI Skills → `PLdIjECFRZ4mc` ("AI Skills").
+6. Add the YouTube URL to the log, commit, push.
 
 ## Topic log (never repeat a topic)
 | Date | Format | Series | Topic | YouTube |
