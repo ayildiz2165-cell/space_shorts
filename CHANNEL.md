@@ -3,7 +3,7 @@
 This file drives every scheduled production run. Read it fully before making a video.
 
 ## Channel
-- Brand: **Cosmos & Code** — space wonders & AI skills. (YouTube display name may still be "Video Arena TV" until Ayhan renames it.)
+- Brand: **Cosmos & Code** — space wonders & AI skills. (YouTube display name: "CosmosAndCode".)
 - Narration language: **English**. On-screen subtitles: **Turkish** (every video, every line). Shorts also keep big English keyword captions above the Turkish line.
 - YouTube account (Windsor.ai, connector `youtube`): `231619`. Channel: https://www.youtube.com/channel/UCCJb4P4MoM8EObGZZrTBFig
 - Owner: Ayhan (writes in Turkish; report to him in Turkish).
