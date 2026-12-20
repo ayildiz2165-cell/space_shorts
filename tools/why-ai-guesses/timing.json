@@ -1,0 +1,61 @@
+{
+ "total": 29.482583333333338,
+ "lines": [
+  {
+   "i": 0,
+   "start": 0.12,
+   "end": 2.823125,
+   "cap": "Your AI would rather GUESS than say \"I don't know.\"",
+   "tr": "Yapay zekân \"bilmiyorum\" demektense tahmin etmeyi seçer."
+  },
+  {
+   "i": 1,
+   "start": 3.083125,
+   "end": 6.917958333333333,
+   "cap": "It learned by predicting the next word in huge amounts of text.",
+   "tr": "Devasa metinlerde bir sonraki kelimeyi tahmin ederek öğrendi."
+  },
+  {
+   "i": 2,
+   "start": 7.177958333333333,
+   "end": 12.137999999999998,
+   "cap": "Patterns are easy. But a random fact, like a birthday, can't be predicted.",
+   "tr": "Kalıplar kolay. Ama doğum günü gibi rastgele bir bilgi tahmin edilemez."
+  },
+  {
+   "i": 3,
+   "start": 12.397999999999998,
+   "end": 14.98145833333333,
+   "cap": "Then it's graded like a multiple-choice test.",
+   "tr": "Sonra çoktan seçmeli bir sınav gibi puanlanır."
+  },
+  {
+   "i": 4,
+   "start": 15.24145833333333,
+   "end": 19.921999999999997,
+   "cap": "A guess has a 1 in 365 chance. \"I don't know\" scores ZERO.",
+   "tr": "Tahminin 365'te 1 şansı var. \"Bilmiyorum\" ise sıfır puan alır."
+  },
+  {
+   "i": 5,
+   "start": 20.182,
+   "end": 23.985791666666664,
+   "cap": "So guessing wins the scoreboard. You get a confident, WRONG answer.",
+   "tr": "Tahmin skor tablosunu kazanır; sen de emin ama yanlış bir cevap alırsın."
+  },
+  {
+   "i": 6,
+   "start": 24.245791666666666,
+   "end": 27.031583333333334,
+   "cap": "The fix? Tell it: \"If you're not sure, say I don't know.\"",
+   "tr": "Çözüm mü? Ona şunu yaz: \"Emin değilsen, bilmiyorum de.\""
+  },
+  {
+   "i": 7,
+   "start": 27.291583333333335,
+   "end": 29.222583333333336,
+   "cap": "Follow for a new video every day.",
+   "tr": "Her gün yeni bir video için takip et."
+  }
+ ]
+}

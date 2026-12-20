@@ -91,7 +91,6 @@ _Last review: 2026-12-20 (day 1, n = 1 video — treat as hypotheses until ≥ 5
 - [AI · Long] How ChatGPT-style models actually predict the next word (tokens explained simply).
 - [AI · Long] How AI reads your files: RAG explained simply.
 - [AI · Short] One prompt trick: give the AI an example of the answer you want (few-shot), before/after cards.
-- [AI · Short] Why AI "hallucinates" — and the one question that catches it.
 
 ## Thumbnails (long videos)
 - Always make one with `python3 tools/thumb.py videos/<slug>.png --series space|ai --l1 ".." --l2 ".." [--badge ..] [--visual planet|blackhole|sun|brain|chip] [--hue 0..1]`. See `brand/samples/`.
@@ -117,3 +116,4 @@ _Last review: 2026-12-20 (day 1, n = 1 video — treat as hypotheses until ≥ 5
 |---|---|---|---|---|
 | 2026-12-20 | Short | Space | A day on Venus is longer than its year (English captions only) | https://www.youtube.com/watch?v=Xcb5IHjt4PA |
 | 2026-12-20 | Short | Space | Same, re-rendered with Turkish subtitles — file `videos/2026-12-20-venus-day-longer-than-year-tr.mp4`, NOT uploaded (daily limit) | — |
+| 2026-12-20 | Short | AI Skills | Why AI guesses instead of saying "I don't know" (next-word prediction + accuracy-only grading; fix prompt) [hook: paradox] — file `videos/2026-12-20-why-ai-guesses.mp4` | (uploading) |
