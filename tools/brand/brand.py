@@ -99,20 +99,21 @@ c.set_line_width(2)
 for i, a in enumerate(nodes):
     for b in nodes[i + 1:]:
         if math.dist(a, b) < 170:
-            c.set_source_rgba(*CYAN, 0.35); c.move_to(*a); c.line_to(*b); c.stroke()
+            c.set_source_rgba(*CYAN, 0.18); c.move_to(*a); c.line_to(*b); c.stroke()
 for p in nodes:
     glow(c, *p, 22, CYAN, 0.6); c.set_source_rgba(1, 1, 1, 0.95); c.arc(*p, 5, 0, 2 * math.pi); c.fill()
+
 # center text inside safe area
 text(c, "COSMOS", W / 2 - 25, 700, 120, (1, 1, 1), align="c", spacing=6) if False else None
 c.select_font_face(FONT, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(124)
-w1 = c.text_extents("COSMOS ")[4]; w2 = c.text_extents("& ")[4]; w3 = c.text_extents("CODE")[4]
+w1 = c.text_extents("COSMOS ")[4]; w2 = 0; w3 = c.text_extents("TV")[4]
 x0 = W / 2 - (w1 + w2 + w3) / 2
-for word, col, w in (("COSMOS ", (1, 1, 1), w1), ("& ", GOLD, w2), ("CODE", CYAN, w3)):
+for word, col, w in (("COSMOS ", (1, 1, 1), w1), ("TV", GOLD, w3)):
     c.move_to(x0, 715); c.text_path(word); c.set_source_rgb(*col); c.fill(); x0 += w
-text(c, "SPACE WONDERS  ·  AI SKILLS  ·  NEW VIDEO EVERY DAY", W / 2, 800, 40, (0.85, 0.88, 1), weight=cairo.FONT_WEIGHT_NORMAL, spacing=2)
+text(c, "MIND-BLOWING SPACE  ·  NEW VIDEO EVERY DAY  ·  TÜRKÇE ALTYAZILI", W / 2, 800, 40, (0.85, 0.88, 1), weight=cairo.FONT_WEIGHT_NORMAL, spacing=2)
 # pill
 c.new_path(); c.arc(W / 2 - 430 + 34, 880, 34, math.pi / 2, 3 * math.pi / 2); c.arc(W / 2 + 430 - 34, 880, 34, -math.pi / 2, math.pi / 2); c.close_path()
 c.set_source_rgba(*GOLD, 0.95); c.fill()
 text(c, "LONG VIDEOS EVERY MON  ·  WED  ·  FRI", W / 2, 893, 27, NAVY, spacing=1)
-s.write_to_png(os.path.join(OUT, "banner_2560x1440.png"))
+s.write_to_png(os.path.join(OUT, "banner_cosmos_tv_2560x1440.png"))
 print("ok")
