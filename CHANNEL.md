@@ -5,7 +5,8 @@ This file drives every scheduled production run. Read it fully before making a v
 ## Channel
 - Brand: **Cosmos & Code** — space wonders & AI skills. (YouTube display name: "CosmosAndCode".)
 - Narration language: **English**. On-screen subtitles: **Turkish** (every video, every line). Shorts also keep big English keyword captions above the Turkish line.
-- YouTube account (Windsor.ai, connector `youtube`): `231619`. Channel: https://www.youtube.com/channel/UCCJb4P4MoM8EObGZZrTBFig
+- **YouTube account (Windsor.ai, connector `youtube`): `242267`.** Channel: https://www.youtube.com/channel/UC4uaES0J5-PDlKVVRmzr5Cg ("Video Arena TV", 4,500 subscribers, 1.69M lifetime views; moved here 2026-12-21). Always pass `accounts: ["242267"]` to get_data and `account: "242267"` to every write.
+- Retired channel (do NOT upload): account `231619`, https://www.youtube.com/channel/UCCJb4P4MoM8EObGZZrTBFig (first 3 videos live there). Account `242257` is an empty duplicate — ignore.
 - Instagram account (Windsor.ai, connector `instagram`): `17841463785247888` (@cosmosandcode, Creator). Connected 2026-12-20; Ayhan asked for every Short to be shared there as a Reel.
 - Owner: Ayhan (writes in Turkish; report to him in Turkish).
 - Brand assets: `brand/` (profile, banner, sample thumbnails). Palette: deep navy background, gold (#FFC738) for space, cyan/mint (#40D9FF / #4DFFBF) for AI.
@@ -169,11 +170,12 @@ Ayhan wants the cover itself to spark curiosity: a **custom-designed thumbnail m
 2. Write the English narration and the Turkish subtitle for each line, then tts.py / render.py / music.py for this video, render, mix.
 3. Save to `videos/YYYY-MM-DD-slug.mp4` (< 95 MB), scripts to `tools/<slug>/`, append to the log, commit, push to `main`.
 4. Upload with Windsor `youtube_upload_video`, video_url = `https://raw.githubusercontent.com/ayildiz2165-cell/space_shorts/main/videos/<file>`, privacy per the setting above.
-5. Add the video to its series playlist with Windsor `youtube_add_video_to_playlist`: Space → `PLZHizmwtwtOk` ("Space Facts"), AI Skills → `PLdIjECFRZ4mc` ("AI Skills").
+5. Add the video to its series playlist with Windsor `youtube_add_video_to_playlist` on account 242267. Playlist ids on the new channel: PENDING — Ayhan is creating "Space Facts" and "AI Skills"; until ids are listed here, find them with get_data fields playlist_id, playlist_title (accounts ["242267"], last_30dT) and skip this step if none exist.
 6. **Shorts only — cross-post to Instagram as a Reel** with Windsor `instagram_create_video_post` (account `17841463785247888`, same raw GitHub video_url, `share_to_feed: true`, `is_ai_generated: true` because the narration is AI TTS). Caption: English hook + emoji, one Turkish line, `🇹🇷 Türkçe altyazılı · English narration`, `Follow @cosmosandcode for a new space & AI video every day.`, then 8–10 hashtags (no #shorts; use #reels + topic tags + #uzay/#yapayzeka #bilim #türkçealtyazılı). Only post files that really have Turkish subtitles. Long videos are not cross-posted.
 7. Add the YouTube URL (and Instagram media id) to the log, commit, push.
 
-## Topic log (never repeat a topic)
+## Topic log
+Note: rows before 2026-12-22 were published on the retired channel 231619. (never repeat a topic)
 | Date | Format | Series | Topic | YouTube |
 |---|---|---|---|---|
 | 2026-12-20 | Short | Space | A day on Venus is longer than its year (English captions only) | https://www.youtube.com/watch?v=Xcb5IHjt4PA |
