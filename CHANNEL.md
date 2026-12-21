@@ -142,7 +142,7 @@ _Last review: 2026-12-21 (day 2; n = 2 Shorts, 0 long videos — still hypothese
 ## Thumbnails (long videos)
 - Always make one with `python3 tools/thumb.py videos/<slug>.png --series space|ai --l1 ".." --l2 ".." [--badge ..] [--visual planet|blackhole|sun|brain|chip] [--hue 0..1]`. See `brand/samples/`.
 - 2 lines, max 4 words total, English, curiosity gap ("TOO WEIRD", "NOBODY TELLS YOU"), number if possible. Vary hue/visual every time.
-- Look at the PNG before uploading. Set it with `youtube_update_video_thumbnail` (channel is phone-verified).
+- Look at the PNG before uploading. Set it with `youtube_update_video_thumbnail`. **2026-12-21: YouTube refused it ("doesn't have permissions to upload custom thumbnails") — check verification/advanced features at youtube.com/verify; until fixed, Ayhan uploads the PNG in Studio.**
 - Titles: curiosity + keyword, ≤ 65 chars, e.g. "7 Planets Too Weird to Be Real", "How AI Reads Your Files (RAG Explained Simply)".
 
 ## Quality bar
@@ -165,3 +165,4 @@ _Last review: 2026-12-21 (day 2; n = 2 Shorts, 0 long videos — still hypothese
 | 2026-12-20 | Short | Space | A day on Venus is longer than its year (English captions only) | https://www.youtube.com/watch?v=Xcb5IHjt4PA |
 | 2026-12-20 | Short | Space | Same, re-rendered with Turkish subtitles — file `videos/2026-12-20-venus-day-longer-than-year-tr.mp4`, NOT uploaded to YouTube (daily limit); posted to Instagram as Reel (media 18082970360773809) | — |
 | 2026-12-20 | Short | AI Skills | Why AI guesses instead of saying "I don't know" (next-word prediction + accuracy-only grading; fix prompt) [hook: paradox] — file `videos/2026-12-20-why-ai-guesses.mp4`; Instagram Reel media 18508411573108203 | https://www.youtube.com/watch?v=c8u1V7H9zbc |
+| 2026-12-21 | Long (6:14) | AI Skills | How AI really reads your files — RAG explained simply (chunk → embed → retrieve → generate; split-table failure; 4 tips) [hook: paradox "Your AI never read your file"; title: keyword "How X really works"] — file `videos/2026-12-21-rag-explained.mp4`; playlist AI Skills ✓; custom thumbnail REFUSED by API (permission) — upload `videos/2026-12-21-rag-explained.png` in Studio | https://www.youtube.com/watch?v=oi1cpGZsXvk |
