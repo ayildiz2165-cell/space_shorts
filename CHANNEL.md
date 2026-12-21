@@ -15,6 +15,10 @@ This file drives every scheduled production run. Read it fully before making a v
 - **privacy_status: public**  (Ayhan approved public publishing on 2026-12-20.)
 - Windsor plan limit: **1 YouTube upload per day** (resets midnight Pacific = 11:00 Istanbul). Never try a second upload the same day.
 
+## LANGUAGE SWITCH (Ayhan, 2026-12-21 22:13) — overrides every older language rule below
+- Target: **Turkish narration + English on-screen subtitles.** Titles and descriptions lead in Turkish (keep a short English line + English tags so search still finds us); label "English subtitles" instead of "Türkçe Altyazılı".
+- STATUS: **waiting for a Turkish voice engine** (Kokoro has no Turkish). Until Ayhan picks one and it is set up here, keep producing with English narration + Turkish subtitles exactly as before.
+
 ## Weekly schedule (one upload per day) — changed by Ayhan 2026-12-21 21:40: SPACE ONLY
 | Day | Format | Series |
 |---|---|---|
