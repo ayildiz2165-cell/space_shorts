@@ -1,0 +1,54 @@
+{
+ "total": 22.869791666666664,
+ "lines": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 4.414083333333333,
+   "cap": "Your file: PAID TIME OFF. You ask: VACATION DAYS.",
+   "tr": "Dosyanda \"ücretli izin\" yazıyor. Sen ise \"tatil günleri\"ni soruyorsun."
+  },
+  {
+   "i": 1,
+   "start": 4.534083333333333,
+   "end": 7.422208333333334,
+   "cap": "ZERO shared words. Ctrl+F finds NOTHING.",
+   "tr": "Ortak kelime sıfır. Ctrl+F hiçbir şey bulamaz."
+  },
+  {
+   "i": 2,
+   "start": 7.542208333333334,
+   "end": 11.799833333333334,
+   "cap": "AI turns text into NUMBERS. A point on a MAP of meaning.",
+   "tr": "Ama yapay zekâ her paragrafı sayılara çevirir: anlam haritasında bir nokta."
+  },
+  {
+   "i": 3,
+   "start": 11.919833333333333,
+   "end": 13.932749999999999,
+   "cap": "Similar meanings land SIDE BY SIDE.",
+   "tr": "Benzer anlamlar yan yana düşer."
+  },
+  {
+   "i": 4,
+   "start": 14.052749999999998,
+   "end": 15.838499999999998,
+   "cap": "PARKING rules? Way over THERE.",
+   "tr": "Otopark kuralları mı? Çok uzakta."
+  },
+  {
+   "i": 5,
+   "start": 15.958499999999997,
+   "end": 19.33,
+   "cap": "Your question lands next to the ANSWER. Page 42.",
+   "tr": "Sorun, cevabın tam yanına düşer: sayfa 42."
+  },
+  {
+   "i": 6,
+   "start": 19.45,
+   "end": 22.869791666666664,
+   "cap": "That's why AI still FINDS it, when your file only says…",
+   "tr": "Bu yüzden yapay zekâ yine de bulur, dosyanda sadece şu yazsa bile…"
+  }
+ ]
+}
