@@ -14,16 +14,24 @@ This file drives every scheduled production run. Read it fully before making a v
 - **privacy_status: public**  (Ayhan approved public publishing on 2026-12-20.)
 - Windsor plan limit: **1 YouTube upload per day** (resets midnight Pacific = 11:00 Istanbul). Never try a second upload the same day.
 
-## Weekly schedule (one upload per day)
+## Weekly schedule (one upload per day) — changed by Ayhan 2026-12-21
 | Day | Format | Series |
 |---|---|---|
-| Mon | Long video | AI Skills |
+| Mon | Long video | Space |
 | Tue | Short | Space |
-| Wed | Long video | Space |
-| Thu | Short | AI Skills |
-| Fri | Long video | AI Skills |
+| Wed | Long video | AI Skills |
+| Thu | Short | Space |
+| Fri | Long video | Space |
 | Sat | Short | Space |
-| Sun | Short | AI Skills |
+| Sun | Short | Space |
+All Shorts are Space. AI Skills appears only as the Wednesday long video.
+
+## AI-generated people (Ayhan, 2026-12-21)
+Every video should feature people created by AI (fictional only): e.g. an astronaut looking at Saturn, an astronomer under the Milky Way, a scientist at a screen, a viewer reacting. Use 1–3 shots per Short and 4–8 per long video, as hero/b-roll images with 2.5D motion (slow push-in, parallax), matched to the narration.
+- Generate with Gamma `generate_image` (type "photo"; sizePreset "story" for Shorts, "banner" for long videos), download the returned `cdn.gamma.app` URL. Prompt: photorealistic, cinematic light, 85 mm, shallow depth of field, "fictional person", "no text, no logos".
+- Never depict a real or famous person, never a real astronaut's name/likeness, no agency logos/patches. People must not appear to say something they didn't (no lip-synced fake speech); the narrator stays an off-screen voice.
+- Description must include: "Visuals include AI-generated imagery." Ayhan will tick YouTube's "Altered or synthetic content" box in Studio when the people look photorealistic (the upload API can't set it).
+- STATUS: blocked until Ayhan allows the host `cdn.gamma.app` in claude.ai Settings > Capabilities (the sandbox can't download Gamma images yet) and image credits are available (Gamma: 70 credits per image, 290 left on 2026-12-21). Until then, check once per run with a single curl to the image URL; if blocked or out of credits, produce the video without people and say so in the final Turkish message. Do not try other hosts.
 
 ## Series rules
 ### Space
