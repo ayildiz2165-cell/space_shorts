@@ -1,0 +1,675 @@
+{
+ "total": 374.18449999999945,
+ "lines": [
+  {
+   "g": 0,
+   "ch": 0,
+   "li": 0,
+   "start": 0.1,
+   "end": 1.8796666666666668,
+   "en": "Your AI never read your file.",
+   "tr": "Yapay zekân dosyanı aslında hiç okumadı."
+  },
+  {
+   "g": 1,
+   "ch": 0,
+   "li": 1,
+   "start": 2.199666666666667,
+   "end": 8.215541666666667,
+   "en": "You upload a three hundred page handbook, ask one question, and get a perfect answer in seconds.",
+   "tr": "300 sayfalık bir el kitabı yüklüyorsun, tek soru soruyorsun ve saniyeler içinde kusursuz bir cevap alıyorsun."
+  },
+  {
+   "g": 2,
+   "ch": 0,
+   "li": 2,
+   "start": 8.535541666666667,
+   "end": 12.2505,
+   "en": "But in many apps, the model only sees a few short snippets of it.",
+   "tr": "Ama birçok uygulamada model, dosyanın sadece birkaç kısa parçasını görür."
+  },
+  {
+   "g": 3,
+   "ch": 0,
+   "li": 3,
+   "start": 12.570500000000001,
+   "end": 15.4235,
+   "en": "The rest of the file never reached the model at all.",
+   "tr": "Dosyanın geri kalanı modele hiç ulaşmadı."
+  },
+  {
+   "g": 4,
+   "ch": 0,
+   "li": 4,
+   "start": 15.743500000000001,
+   "end": 20.028666666666666,
+   "en": "This trick is called RAG. Retrieval augmented generation.",
+   "tr": "Bu yöntemin adı RAG: Retrieval-Augmented Generation, yani geri getirmeyle güçlendirilmiş üretim."
+  },
+  {
+   "g": 5,
+   "ch": 0,
+   "li": 5,
+   "start": 20.348666666666666,
+   "end": 24.505208333333332,
+   "en": "In the next few minutes, you'll see all four steps, with real examples.",
+   "tr": "Birkaç dakika içinde dört adımın hepsini örneklerle göreceksin."
+  },
+  {
+   "g": 6,
+   "ch": 0,
+   "li": 6,
+   "start": 24.825208333333332,
+   "end": 30.62770833333333,
+   "en": "And step four explains why AI can quote your document with total confidence, and still be wrong.",
+   "tr": "Dördüncü adım ise yapay zekânın belgeni büyük bir güvenle alıntılayıp yine de nasıl yanılabildiğini açıklıyor."
+  },
+  {
+   "g": 7,
+   "ch": 1,
+   "li": 0,
+   "start": 33.077708333333334,
+   "end": 35.77341666666667,
+   "en": "First, why not just give the AI the whole file?",
+   "tr": "Önce şu soru: Neden dosyanın tamamını yapay zekâya vermiyoruz?"
+  },
+  {
+   "g": 8,
+   "ch": 1,
+   "li": 1,
+   "start": 36.09341666666667,
+   "end": 41.973125,
+   "en": "A language model learned from text up to a cutoff date. Your private files were never part of that.",
+   "tr": "Bir dil modeli belli bir tarihe kadarki metinlerden öğrendi. Senin özel dosyaların bunun parçası değildi."
+  },
+  {
+   "g": 9,
+   "ch": 1,
+   "li": 2,
+   "start": 42.293125,
+   "end": 47.68016666666667,
+   "en": "And everything you send it must fit in its context window. That's its limited working memory.",
+   "tr": "Ona gönderdiğin her şey bağlam penceresine sığmak zorunda. Bu, modelin sınırlı çalışma belleği."
+  },
+  {
+   "g": 10,
+   "ch": 1,
+   "li": 3,
+   "start": 48.00016666666667,
+   "end": 54.397875000000006,
+   "en": "It's measured in tokens, little pieces of words. A token is roughly three quarters of an English word.",
+   "tr": "Bu bellek token ile ölçülür; tokenler kelime parçacıklarıdır. Bir token, İngilizcede kabaca dörtte üç kelimeye denk gelir."
+  },
+  {
+   "g": 11,
+   "ch": 1,
+   "li": 4,
+   "start": 54.71787500000001,
+   "end": 60.48483333333334,
+   "en": "Some windows are huge now. But a company with ten thousand documents is still far too big.",
+   "tr": "Bazı pencereler artık devasa. Ama on bin belgesi olan bir şirket için yine de çok küçük kalır."
+  },
+  {
+   "g": 12,
+   "ch": 1,
+   "li": 5,
+   "start": 60.80483333333334,
+   "end": 66.43008333333334,
+   "en": "Stuffing everything in is also slow and expensive. And details in the middle can get lost.",
+   "tr": "Her şeyi doldurmak ayrıca yavaş ve pahalı. Üstelik ortadaki ayrıntılar gözden kaçabilir."
+  },
+  {
+   "g": 13,
+   "ch": 1,
+   "li": 6,
+   "start": 66.75008333333334,
+   "end": 69.72870833333333,
+   "en": "So RAG turns it into an open book exam.",
+   "tr": "Bu yüzden RAG, işi açık kitap sınavına çevirir."
+  },
+  {
+   "g": 14,
+   "ch": 1,
+   "li": 7,
+   "start": 70.04870833333332,
+   "end": 75.54208333333332,
+   "en": "Think of a student who didn't memorize the textbook, but is allowed to look things up during the test.",
+   "tr": "Ders kitabını ezberlememiş ama sınavda kitaba bakmasına izin verilen bir öğrenci düşün."
+  },
+  {
+   "g": 15,
+   "ch": 1,
+   "li": 8,
+   "start": 75.86208333333332,
+   "end": 82.18449999999999,
+   "en": "If they find the right page, they ace it. If they open the wrong page, they write a confident, wrong answer.",
+   "tr": "Doğru sayfayı bulursa sınavı geçer. Yanlış sayfayı açarsa, emin ama yanlış bir cevap yazar."
+  },
+  {
+   "g": 16,
+   "ch": 1,
+   "li": 9,
+   "start": 82.50449999999998,
+   "end": 88.77883333333331,
+   "en": "Before answering, the AI looks up the right pages, and answers with those pages open in front of it.",
+   "tr": "Cevap vermeden önce yapay zekâ doğru sayfaları bulur ve o sayfalar önünde açıkken cevaplar."
+  },
+  {
+   "g": 17,
+   "ch": 1,
+   "li": 10,
+   "start": 89.0988333333333,
+   "end": 94.06362499999997,
+   "en": "The idea got its name in a twenty twenty research paper led by Patrick Lewis.",
+   "tr": "Bu fikir adını, Patrick Lewis'in önderlik ettiği 2020 tarihli bir araştırma makalesinden aldı."
+  },
+  {
+   "g": 18,
+   "ch": 1,
+   "li": 11,
+   "start": 94.38362499999997,
+   "end": 98.4970833333333,
+   "en": "Keep that student in mind. Everything else in this video follows from it.",
+   "tr": "Bu öğrenciyi aklında tut. Videonun geri kalanı hep bundan çıkıyor."
+  },
+  {
+   "g": 19,
+   "ch": 1,
+   "li": 12,
+   "start": 98.81708333333329,
+   "end": 102.24770833333329,
+   "en": "Recap. The model doesn't know your files. It looks things up.",
+   "tr": "Özet: Model dosyalarını bilmez. Gidip onlara bakar."
+  },
+  {
+   "g": 20,
+   "ch": 2,
+   "li": 0,
+   "start": 104.6977083333333,
+   "end": 109.6224583333333,
+   "en": "Step one happens before you ever ask a question. The file gets cut into chunks.",
+   "tr": "Birinci adım daha soru sormadan gerçekleşir. Dosya parçalara bölünür."
+  },
+  {
+   "g": 21,
+   "ch": 2,
+   "li": 1,
+   "start": 109.94245833333329,
+   "end": 114.7723333333333,
+   "en": "A chunk is a small piece of text. Often a paragraph, or a few hundred words.",
+   "tr": "Parça, küçük bir metin bölümüdür. Genellikle bir paragraf ya da birkaç yüz kelime."
+  },
+  {
+   "g": 22,
+   "ch": 2,
+   "li": 2,
+   "start": 115.09233333333329,
+   "end": 121.61779166666662,
+   "en": "Our handbook becomes about six hundred chunks. Each one remembers where it came from, like page forty two.",
+   "tr": "El kitabımız yaklaşık 600 parçaya dönüşür. Her biri nereden geldiğini hatırlar, örneğin sayfa 42."
+  },
+  {
+   "g": 23,
+   "ch": 2,
+   "li": 3,
+   "start": 121.93779166666661,
+   "end": 129.08654166666662,
+   "en": "Imagine page forty two says: full time staff get twenty two days of paid time off after three years of service.",
+   "tr": "Diyelim ki 42. sayfada şu yazıyor: Tam zamanlı çalışanlar, üç yıllık hizmetten sonra 22 gün ücretli izin alır."
+  },
+  {
+   "g": 24,
+   "ch": 2,
+   "li": 4,
+   "start": 129.4065416666666,
+   "end": 134.51062499999995,
+   "en": "That sentence lives inside one chunk. Remember it, because we're going to hunt for it.",
+   "tr": "Bu cümle tek bir parçanın içinde. Aklında tut, çünkü onu arayacağız."
+  },
+  {
+   "g": 25,
+   "ch": 2,
+   "li": 5,
+   "start": 134.83062499999994,
+   "end": 139.95249999999993,
+   "en": "Chunks often overlap a little, so a sentence cut in half still appears whole in one of them.",
+   "tr": "Parçalar genelde biraz üst üste biner; böylece ikiye bölünen bir cümle en az birinde bütün kalır."
+  },
+  {
+   "g": 26,
+   "ch": 2,
+   "li": 6,
+   "start": 140.27249999999992,
+   "end": 147.3931666666666,
+   "en": "Size matters. Too small, and a chunk loses its context. Too big, and the useful sentence drowns in noise.",
+   "tr": "Boyut önemli. Çok küçükse parça bağlamını kaybeder. Çok büyükse işe yarayan cümle gürültüde boğulur."
+  },
+  {
+   "g": 27,
+   "ch": 2,
+   "li": 7,
+   "start": 147.71316666666658,
+   "end": 154.92370833333325,
+   "en": "Good apps also split on headings and tables, not just every few hundred words, so related facts stay together.",
+   "tr": "İyi uygulamalar sadece kelime sayısına göre değil, başlıklara ve tablolara göre de böler; ilgili bilgiler bir arada kalır."
+  },
+  {
+   "g": 28,
+   "ch": 2,
+   "li": 8,
+   "start": 155.24370833333325,
+   "end": 159.08637499999992,
+   "en": "Recap. One big file becomes hundreds of labeled pieces.",
+   "tr": "Özet: Tek büyük dosya, etiketli yüzlerce parçaya dönüşür."
+  },
+  {
+   "g": 29,
+   "ch": 3,
+   "li": 0,
+   "start": 161.5363749999999,
+   "end": 167.02433333333323,
+   "en": "Step two is the clever part. Each chunk is turned into a list of numbers, called an embedding.",
+   "tr": "İkinci adım işin akıllıca kısmı. Her parça, gömme (embedding) denen bir sayı listesine dönüştürülür."
+  },
+  {
+   "g": 30,
+   "ch": 3,
+   "li": 1,
+   "start": 167.34433333333322,
+   "end": 171.7558749999999,
+   "en": "This is done by a separate, smaller AI model, called an embedding model.",
+   "tr": "Bunu ayrı ve daha küçük bir yapay zekâ modeli yapar: gömme modeli."
+  },
+  {
+   "g": 31,
+   "ch": 3,
+   "li": 2,
+   "start": 172.07587499999988,
+   "end": 174.44170833333322,
+   "en": "Think of it as coordinates on a map of meaning.",
+   "tr": "Bunu bir anlam haritasındaki koordinatlar gibi düşün."
+  },
+  {
+   "g": 32,
+   "ch": 3,
+   "li": 3,
+   "start": 174.76170833333322,
+   "end": 183.94933333333321,
+   "en": "Picture a simple map with just two directions. One axis is how much a text is about money. The other, how much it is about time away from work.",
+   "tr": "Sadece iki yönü olan bir harita düşün. Bir eksen metnin parayla, diğeri işten uzak geçen zamanla ne kadar ilgili olduğunu gösterir."
+  },
+  {
+   "g": 33,
+   "ch": 3,
+   "li": 4,
+   "start": 184.2693333333332,
+   "end": 189.06291666666655,
+   "en": "Texts that mean similar things land close together, even when they share no words.",
+   "tr": "Benzer anlamdaki metinler, ortak kelimeleri olmasa bile birbirine yakın düşer."
+  },
+  {
+   "g": 34,
+   "ch": 3,
+   "li": 5,
+   "start": 189.38291666666655,
+   "end": 194.31924999999987,
+   "en": "Paid time off sits right next to vacation days. Parking rules sit far away.",
+   "tr": "\"Ücretli izin\", \"tatil günleri\"nin hemen yanında durur. Otopark kuralları ise çok uzakta."
+  },
+  {
+   "g": 35,
+   "ch": 3,
+   "li": 6,
+   "start": 194.63924999999986,
+   "end": 200.0627083333332,
+   "en": "Real embeddings don't use two numbers. They use hundreds, or even thousands of dimensions.",
+   "tr": "Gerçek gömmeler iki sayı kullanmaz. Yüzlerce, hatta binlerce boyut kullanır."
+  },
+  {
+   "g": 36,
+   "ch": 3,
+   "li": 7,
+   "start": 200.3827083333332,
+   "end": 205.6400833333332,
+   "en": "Each dimension captures some hidden aspect of meaning, that no human labeled by hand.",
+   "tr": "Her boyut anlamın gizli bir yönünü yakalar; bunları hiçbir insan elle etiketlemedi."
+  },
+  {
+   "g": 37,
+   "ch": 3,
+   "li": 8,
+   "start": 205.9600833333332,
+   "end": 210.0545833333332,
+   "en": "All these vectors are saved in a vector database, ready to be searched.",
+   "tr": "Bu vektörlerin hepsi, aranmaya hazır şekilde bir vektör veritabanına kaydedilir."
+  },
+  {
+   "g": 38,
+   "ch": 3,
+   "li": 9,
+   "start": 210.3745833333332,
+   "end": 213.74295833333318,
+   "en": "Recap. Every chunk now has an address on the map of meaning.",
+   "tr": "Özet: Artık her parçanın anlam haritasında bir adresi var."
+  },
+  {
+   "g": 39,
+   "ch": 4,
+   "li": 0,
+   "start": 216.19295833333317,
+   "end": 220.1715416666665,
+   "en": "Now you ask. How many vacation days do I get after three years?",
+   "tr": "Şimdi soruyorsun: Üç yıl sonra kaç gün tatil hakkım olur?"
+  },
+  {
+   "g": 40,
+   "ch": 4,
+   "li": 1,
+   "start": 220.4915416666665,
+   "end": 225.01495833333317,
+   "en": "Your question gets an embedding too. It becomes a new point on the same map.",
+   "tr": "Sorunun da bir gömmesi çıkarılır. Aynı haritada yeni bir nokta olur."
+  },
+  {
+   "g": 41,
+   "ch": 4,
+   "li": 2,
+   "start": 225.33495833333316,
+   "end": 232.2530416666665,
+   "en": "Notice. Your question says vacation days. The handbook says paid time off. A plain keyword search could miss it.",
+   "tr": "Dikkat et: Sorunda \"tatil günleri\" yazıyor, el kitabında ise \"ücretli izin\". Basit bir kelime araması bunu kaçırabilir."
+  },
+  {
+   "g": 42,
+   "ch": 4,
+   "li": 3,
+   "start": 232.57304166666648,
+   "end": 236.69349999999983,
+   "en": "Meaning search doesn't care. On the map, those two ideas are neighbors.",
+   "tr": "Anlam araması buna takılmaz. Haritada bu iki fikir komşudur."
+  },
+  {
+   "g": 43,
+   "ch": 4,
+   "li": 4,
+   "start": 237.01349999999982,
+   "end": 243.4161666666665,
+   "en": "The system measures which chunks point in the most similar direction. That score is called cosine similarity.",
+   "tr": "Sistem hangi parçaların en benzer yönü gösterdiğini ölçer. Bu skora kosinüs benzerliği denir."
+  },
+  {
+   "g": 44,
+   "ch": 4,
+   "li": 5,
+   "start": 243.7361666666665,
+   "end": 250.78899999999982,
+   "en": "Picture an arrow from the center of the map to each point. A small angle between two arrows means high similarity.",
+   "tr": "Haritanın merkezinden her noktaya bir ok çizdiğini düşün. İki ok arasındaki açı küçükse benzerlik yüksektir."
+  },
+  {
+   "g": 45,
+   "ch": 4,
+   "li": 6,
+   "start": 251.1089999999998,
+   "end": 254.5469999999998,
+   "en": "It keeps the top few, say the best four, and ignores the rest.",
+   "tr": "En iyi birkaçını, mesela ilk dördü tutar ve gerisini yok sayar."
+  },
+  {
+   "g": 46,
+   "ch": 4,
+   "li": 7,
+   "start": 254.8669999999998,
+   "end": 261.6158333333331,
+   "en": "Many systems also add a quick keyword search, and rerank the results, to catch exact names and numbers.",
+   "tr": "Birçok sistem ayrıca hızlı bir kelime araması ekler ve sonuçları yeniden sıralar; böylece tam isimleri ve sayıları da yakalar."
+  },
+  {
+   "g": 47,
+   "ch": 4,
+   "li": 8,
+   "start": 261.9358333333331,
+   "end": 271.0087083333331,
+   "en": "Here's the debatable part. Many so-called hallucinations about your documents aren't the model's fault. The search simply grabbed the wrong pages.",
+   "tr": "İşte tartışmalı kısım: Belgelerinle ilgili sözde halüsinasyonların çoğu modelin suçu değil. Arama sadece yanlış sayfaları getirdi."
+  },
+  {
+   "g": 48,
+   "ch": 4,
+   "li": 9,
+   "start": 271.3287083333331,
+   "end": 275.51999999999975,
+   "en": "Recap. Your question is matched by meaning, not by exact words.",
+   "tr": "Özet: Sorun, birebir kelimelerle değil, anlamla eşleştirilir."
+  },
+  {
+   "g": 49,
+   "ch": 5,
+   "li": 0,
+   "start": 277.96999999999974,
+   "end": 282.95345833333306,
+   "en": "Step four. The chosen chunks are pasted into the prompt, right above your question.",
+   "tr": "Dördüncü adım. Seçilen parçalar, sorunun hemen üstüne, isteme (prompt) yapıştırılır."
+  },
+  {
+   "g": 50,
+   "ch": 5,
+   "li": 1,
+   "start": 283.27345833333305,
+   "end": 288.46008333333305,
+   "en": "A hidden instruction says something like: answer using only these sources, and cite them.",
+   "tr": "Gizli bir talimat şuna benzer: Sadece bu kaynakları kullanarak cevap ver ve onları belirt."
+  },
+  {
+   "g": 51,
+   "ch": 5,
+   "li": 2,
+   "start": 288.78008333333304,
+   "end": 296.2756666666664,
+   "en": "Here's what the model actually receives. Source one, page forty two. Source two, page forty three. Then your question.",
+   "tr": "Modelin gerçekte aldığı şey bu: Kaynak bir, sayfa 42. Kaynak iki, sayfa 43. Ardından senin sorun."
+  },
+  {
+   "g": 52,
+   "ch": 5,
+   "li": 3,
+   "start": 296.5956666666664,
+   "end": 301.582208333333,
+   "en": "Then the model writes: after three years, you get twenty two days. Page forty two.",
+   "tr": "Sonra model yazar: Üç yıl sonra 22 gün hakkın olur. Sayfa 42."
+  },
+  {
+   "g": 53,
+   "ch": 5,
+   "li": 4,
+   "start": 301.902208333333,
+   "end": 307.3366249999997,
+   "en": "But if the table with the right number was split across two chunks, the model only sees half of it.",
+   "tr": "Ama doğru sayıyı içeren tablo iki parçaya bölündüyse, model onun sadece yarısını görür."
+  },
+  {
+   "g": 54,
+   "ch": 5,
+   "li": 5,
+   "start": 307.6566249999997,
+   "end": 313.509208333333,
+   "en": "Say the header row, years of service, lands in one chunk. And the numbers land in the next one.",
+   "tr": "Diyelim ki \"hizmet yılı\" başlık satırı bir parçaya, sayılar ise bir sonrakine düştü."
+  },
+  {
+   "g": 55,
+   "ch": 5,
+   "li": 6,
+   "start": 313.829208333333,
+   "end": 318.693958333333,
+   "en": "It fills the gap with a confident guess. And the citation makes it look trustworthy.",
+   "tr": "Boşluğu emin bir tahminle doldurur. Kaynak göstermesi de onu güvenilir gösterir."
+  },
+  {
+   "g": 56,
+   "ch": 5,
+   "li": 7,
+   "start": 319.013958333333,
+   "end": 323.04508333333297,
+   "en": "That's the loop from the start. The answer quotes your file, and is still wrong.",
+   "tr": "Baştaki durum tam olarak bu: Cevap dosyandan alıntı yapar ve yine de yanlıştır."
+  },
+  {
+   "g": 57,
+   "ch": 6,
+   "li": 0,
+   "start": 325.49508333333296,
+   "end": 327.32504166666627,
+   "en": "So, how do you get better answers?",
+   "tr": "Peki daha iyi cevapları nasıl alırsın?"
+  },
+  {
+   "g": 58,
+   "ch": 6,
+   "li": 1,
+   "start": 327.64504166666626,
+   "end": 333.8122916666663,
+   "en": "One. Use the words your document uses. Ask about paid time off, if that's what the handbook calls it.",
+   "tr": "Bir: Belgenin kullandığı kelimeleri kullan. El kitabı \"ücretli izin\" diyorsa öyle sor."
+  },
+  {
+   "g": 59,
+   "ch": 6,
+   "li": 2,
+   "start": 334.1322916666663,
+   "end": 338.0522916666663,
+   "en": "Two. Ask one specific question at a time, not five at once.",
+   "tr": "İki: Aynı anda beş soru değil, tek seferde tek ve net bir soru sor."
+  },
+  {
+   "g": 60,
+   "ch": 6,
+   "li": 3,
+   "start": 338.3722916666663,
+   "end": 342.3290416666663,
+   "en": "Three. Ask it to quote the exact sentence, and the page it came from.",
+   "tr": "Üç: Tam cümleyi ve geldiği sayfayı alıntılamasını iste."
+  },
+  {
+   "g": 61,
+   "ch": 6,
+   "li": 4,
+   "start": 342.6490416666663,
+   "end": 346.3138333333329,
+   "en": "Four. Tell it: if the sources don't say, tell me you couldn't find it.",
+   "tr": "Dört: Ona şunu yaz: Kaynaklarda yazmıyorsa, bulamadığını söyle."
+  },
+  {
+   "g": 62,
+   "ch": 6,
+   "li": 5,
+   "start": 346.6338333333329,
+   "end": 349.64962499999956,
+   "en": "Then check the quote yourself. It takes ten seconds.",
+   "tr": "Sonra alıntıyı kendin kontrol et. On saniye sürer."
+  },
+  {
+   "g": 63,
+   "ch": 6,
+   "li": 6,
+   "start": 349.96962499999955,
+   "end": 355.2123333333329,
+   "en": "And if you build these tools yourself, test them with questions where you already know the answer.",
+   "tr": "Bu araçları kendin geliştiriyorsan, cevabını zaten bildiğin sorularla test et."
+  },
+  {
+   "g": 64,
+   "ch": 6,
+   "li": 7,
+   "start": 355.5323333333329,
+   "end": 360.6022916666662,
+   "en": "Remember the student with the open book. Your job is to help it open the right page.",
+   "tr": "Açık kitaplı öğrenciyi hatırla. Senin işin, doğru sayfayı açmasına yardım etmek."
+  },
+  {
+   "g": 65,
+   "ch": 6,
+   "li": 8,
+   "start": 360.9222916666662,
+   "end": 364.05804166666616,
+   "en": "Chunk. Embed. Retrieve. Generate. That's RAG.",
+   "tr": "Parçala. Göm. Getir. Üret. İşte RAG bu."
+  },
+  {
+   "g": 66,
+   "ch": 6,
+   "li": 9,
+   "start": 364.37804166666615,
+   "end": 368.7672083333328,
+   "en": "Next, watch our short on why AI guesses instead of saying, I don't know.",
+   "tr": "Sırada, yapay zekânın neden \"bilmiyorum\" demek yerine tahmin ettiğini anlatan kısa videomuz var."
+  },
+  {
+   "g": 67,
+   "ch": 6,
+   "li": 10,
+   "start": 369.0872083333328,
+   "end": 372.78449999999947,
+   "en": "And subscribe for a new AI skill every Monday and Friday.",
+   "tr": "Her pazartesi ve cuma yeni bir yapay zekâ becerisi için abone ol."
+  }
+ ],
+ "chapters": [
+  {
+   "i": 0,
+   "card": null,
+   "title": "Intro",
+   "tr": "Giriş",
+   "start": 0.1,
+   "end": 30.82770833333333
+  },
+  {
+   "i": 1,
+   "card": 31.17770833333333,
+   "title": "The open-book exam",
+   "tr": "Açık kitap sınavı",
+   "start": 33.077708333333334,
+   "end": 102.4477083333333
+  },
+  {
+   "i": 2,
+   "card": 102.79770833333329,
+   "title": "Step 1 · Chunking",
+   "tr": "Adım 1 · Parçalama",
+   "start": 104.6977083333333,
+   "end": 159.2863749999999
+  },
+  {
+   "i": 3,
+   "card": 159.6363749999999,
+   "title": "Step 2 · Embeddings",
+   "tr": "Adım 2 · Gömmeler (embedding)",
+   "start": 161.5363749999999,
+   "end": 213.94295833333317
+  },
+  {
+   "i": 4,
+   "card": 214.29295833333316,
+   "title": "Step 3 · Retrieval",
+   "tr": "Adım 3 · Getirme (retrieval)",
+   "start": 216.19295833333317,
+   "end": 275.71999999999974
+  },
+  {
+   "i": 5,
+   "card": 276.06999999999977,
+   "title": "Step 4 · Augment & generate",
+   "tr": "Adım 4 · Ekle ve üret",
+   "start": 277.96999999999974,
+   "end": 323.24508333333296
+  },
+  {
+   "i": 6,
+   "card": 323.595083333333,
+   "title": "Better answers from your files",
+   "tr": "Dosyalarından daha iyi cevaplar",
+   "start": 325.49508333333296,
+   "end": 372.98449999999946
+  }
+ ]
+}
