@@ -31,7 +31,7 @@ Every video should feature people created by AI (fictional only): e.g. an astron
 - Generate with Gamma `generate_image` (type "photo"; sizePreset "story" for Shorts, "banner" for long videos), download the returned `cdn.gamma.app` URL. Prompt: photorealistic, cinematic light, 85 mm, shallow depth of field, "fictional person", "no text, no logos".
 - Never depict a real or famous person, never a real astronaut's name/likeness, no agency logos/patches. People must not appear to say something they didn't (no lip-synced fake speech); the narrator stays an off-screen voice.
 - Description must include: "Visuals include AI-generated imagery." Ayhan will tick YouTube's "Altered or synthetic content" box in Studio when the people look photorealistic (the upload API can't set it).
-- STATUS: blocked until Ayhan allows the host `cdn.gamma.app` in claude.ai Settings > Capabilities (the sandbox can't download Gamma images yet) and image credits are available (Gamma: 70 credits per image, 290 left on 2026-12-21). Until then, check once per run with a single curl to the image URL; if blocked or out of credits, produce the video without people and say so in the final Turkish message. Do not try other hosts.
+- STATUS (2026-12-21 16:10): `cdn.gamma.app` download WORKS (tested, 1536x2752 JPG). Credits are the limit: ~220 left after the test (70 per image ≈ 3 images). Spend at most 1 new image per Short and 2 per long video; reuse images in `brand/people/` (save every new one there with a descriptive name) when they fit. If Gamma reports insufficient credits, produce without new people, reuse a stock one if it fits, and tell Ayhan in the final message.
 
 ## Series rules
 ### Space
