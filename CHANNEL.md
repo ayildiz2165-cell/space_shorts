@@ -15,17 +15,17 @@ This file drives every scheduled production run. Read it fully before making a v
 - **privacy_status: public**  (Ayhan approved public publishing on 2026-12-20.)
 - Windsor plan limit: **1 YouTube upload per day** (resets midnight Pacific = 11:00 Istanbul). Never try a second upload the same day.
 
-## Weekly schedule (one upload per day) — changed by Ayhan 2026-12-21
+## Weekly schedule (one upload per day) — changed by Ayhan 2026-12-21 21:40: SPACE ONLY
 | Day | Format | Series |
 |---|---|---|
 | Mon | Long video | Space |
 | Tue | Short | Space |
-| Wed | Long video | AI Skills |
+| Wed | Long video | Space |
 | Thu | Short | Space |
 | Fri | Long video | Space |
 | Sat | Short | Space |
 | Sun | Short | Space |
-All Shorts are Space. AI Skills appears only as the Wednesday long video.
+**The AI Skills series is discontinued (Ayhan, 2026-12-21). Every video — Shorts and long — is Space.** Ignore any AI Skills rules, topic ideas or playlist below; they are kept only as history.
 
 ## AI-generated people (Ayhan, 2026-12-21)
 Every video should feature people created by AI (fictional only): e.g. an astronaut looking at Saturn, an astronomer under the Milky Way, a scientist at a screen, a viewer reacting. Use 1–3 shots per Short and 4–8 per long video, as hero/b-roll images with 2.5D motion (slow push-in, parallax), matched to the narration.
