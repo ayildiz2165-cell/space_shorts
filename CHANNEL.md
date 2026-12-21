@@ -5,7 +5,7 @@ This file drives every scheduled production run. Read it fully before making a v
 ## Channel
 - Brand: **Cosmos & Code** — space wonders & AI skills. (YouTube display name: "CosmosAndCode".)
 - Narration language: **English**. On-screen subtitles: **Turkish** (every video, every line). Shorts also keep big English keyword captions above the Turkish line.
-- **YouTube account (Windsor.ai, connector `youtube`): `242267`.** Channel: https://www.youtube.com/channel/UC4uaES0J5-PDlKVVRmzr5Cg ("Video Arena TV", 4,500 subscribers, 1.69M lifetime views; moved here 2026-12-21). Always pass `accounts: ["242267"]` to get_data and `account: "242267"` to every write.
+- **YouTube account (Windsor.ai, connector `youtube`): `242267`.** Channel: https://www.youtube.com/channel/UC4uaES0J5-PDlKVVRmzr5Cg (display name "Cosmos TV" since 2026-12-21, formerly "Video Arena TV"; 4,500 subscribers, 1.69M lifetime views; moved here 2026-12-21). Always pass `accounts: ["242267"]` to get_data and `account: "242267"` to every write.
 - Retired channel (do NOT upload): account `231619`, https://www.youtube.com/channel/UCCJb4P4MoM8EObGZZrTBFig (first 3 videos live there). Account `242257` is an empty duplicate — ignore.
 - Instagram account (Windsor.ai, connector `instagram`): `17841463785247888` (@cosmosandcode, Creator). Connected 2026-12-20; Ayhan asked for every Short to be shared there as a Reel.
 - Owner: Ayhan (writes in Turkish; report to him in Turkish).
