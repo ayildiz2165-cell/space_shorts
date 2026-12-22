@@ -1,0 +1,54 @@
+{
+ "total": 29.224,
+ "lines": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 3.266,
+   "en": "One teaspoon of this star weighs as much as Mount Everest.",
+   "tr": "Bu yıldızın tek bir çay kaşığı, Everest Dağı kadar ağır."
+  },
+  {
+   "i": 1,
+   "start": 3.386,
+   "end": 8.113,
+   "en": "It's a neutron star. The crushed core left behind when a giant star explodes.",
+   "tr": "Bu bir nötron yıldızı: dev bir yıldız patlayınca geriye kalan ezilmiş çekirdek."
+  },
+  {
+   "i": 2,
+   "start": 8.233,
+   "end": 12.883,
+   "en": "About one point four Suns, squeezed into a ball just twenty kilometers wide.",
+   "tr": "Yaklaşık 1,4 Güneş kütlesi, sadece 20 km genişliğinde bir topa sıkışmış."
+  },
+  {
+   "i": 3,
+   "start": 13.003,
+   "end": 17.249,
+   "en": "Gravity crushes its atoms until almost nothing is left but neutrons.",
+   "tr": "Kütleçekimi atomları öyle eziyor ki geriye neredeyse sadece nötronlar kalıyor."
+  },
+  {
+   "i": 4,
+   "start": 17.369,
+   "end": 21.869,
+   "en": "Some spin seven hundred sixteen times a second. Faster than a kitchen blender.",
+   "tr": "Bazıları saniyede 716 kez dönüyor. Mutfak blenderından bile hızlı."
+  },
+  {
+   "i": 5,
+   "start": 21.989,
+   "end": 26.019,
+   "en": "Technically, it's not even a real star anymore. It burns no fuel.",
+   "tr": "Aslında artık gerçek bir yıldız bile sayılmaz. Hiç yakıt yakmıyor."
+  },
+  {
+   "i": 6,
+   "start": 26.139,
+   "end": 29.224,
+   "en": "So please, don't try to scoop it up. Because one teaspoon",
+   "tr": "Yani sakın onu kaşıklamaya kalkma. Çünkü tek bir çay kaşığı…"
+  }
+ ]
+}
