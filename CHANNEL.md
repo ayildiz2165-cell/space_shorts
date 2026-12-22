@@ -90,6 +90,14 @@ Every Short is first shown to a small seed audience; YouTube widens distribution
 8. **Consistency:** stay in the two series; the seed audience gets better as YouTube learns who our viewers are.
 9. Views also come in later from long videos (search + suggested). Long-video titles must contain a searched keyword, and every long video ends by pointing to a related video.
 
+## Documentary & HD upgrade (2026-12-22, applies to every video)
+- **Resolution trick:** render long videos at **2560×1440** (not 1080p). YouTube serves 1440p+ uploads with its better codecs (VP9/AV1) at every playback size, so even 1080p viewers see a much sharper, less blocky image. Draw/compose natively at 1440p (scale Blender/NASA stills up only from sources ≥ 2560 px wide; never upscale small images). Shorts stay 1080×1920.
+- **Master encode:** x264 `-preset medium -crf 15 -tune film -pix_fmt yuv420p -g 60 -bf 2 -movflags +faststart`, AAC 320 kb/s 48 kHz. Keep the file < 95 MB; if over, raise CRF by 1 at a time (never below 1440p).
+- **Documentary grammar (long videos):** cold open with the most striking image and no music for 3–5 s; chapters open on a wide establishing shot, then move closer; slow camera only (push-in ≤ 8 %/10 s, gentle parallax with 2–3 depth layers, no fast zooms); hold key images 6–10 s while the narration breathes; 2.39:1 letterbox bars on the cinematic hero sequences (not on diagrams); one-second silent beat before every big reveal; music swells into chapter cards and ducks under voice.
+- **Image priority:** 1) real NASA/ESA/Webb imagery, 2) Blender hero renders, 3) AI-generated people (human moments: an astronomer looking up, an astronaut reacting), 4) procedural diagrams for explanation only.
+- **Narrator voice:** default `am_michael` for Shorts. For long videos use the documentary voice Ayhan picks from the sample (`bm_george` British, `am_onyx` deep US, or `bm_lewis`); until he picks, use `bm_george` at speed 0.95 with lang "en-gb".
+- **ESA/Hubble/Webb imagery (CC BY 4.0, credit "ESA/Webb" or "ESA/Hubble" + listed authors in the description):** STATUS pending — Ayhan must allow `esawebb.org`, `cdn.esawebb.org`, `esahubble.org`, `cdn.esahubble.org` in claude.ai Settings > Capabilities. Check once per run with one curl to `https://cdn.esawebb.org/`; if blocked, use NASA only.
+
 ## Growth targets (ambitious; review weekly)
 | By | Subscribers | Monthly views | Other |
 |---|---|---|---|
