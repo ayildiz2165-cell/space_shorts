@@ -93,7 +93,7 @@ Every Short is first shown to a small seed audience; YouTube widens distribution
 ## Growth targets (ambitious; review weekly)
 | By | Subscribers | Monthly views | Other |
 |---|---|---|---|
-| End of month 1 (2027-01-20) | 500 (read as **+500 net new over the 4,500 inherited base → 5,000**; the inherited subs are dormant Survivor viewers) | 50,000 | Avg. Shorts viewed-vs-swiped ≥ 70 %, long-video avg. view % ≥ 40 % |
+| End of month 1 (2027-01-20) | **at least +500 net new over the 4,500 inherited base → ≥ 5,000** (confirmed by Ayhan 2026-12-22; +500 is the minimum, aim higher) | 50,000 | Avg. Shorts viewed-vs-swiped ≥ 70 %, long-video avg. view % ≥ 40 % |
 | End of month 3 (2027-03-20) | 3,000 | 300,000 | ≥ 1 video over 100k views |
 | End of month 5 (2027-05-20) | 10,000 | 1,000,000 | YouTube Partner Program eligible (1,000 subs + 4,000 watch hours or 10M Shorts views in 90 days) |
 
