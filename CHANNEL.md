@@ -5,7 +5,7 @@ This file drives every scheduled production run. Read it fully before making a v
 ## Channel
 - Brand: **Cosmos & Code** — space wonders & AI skills. (YouTube display name: "CosmosAndCode".)
 - Narration language: **English**. On-screen subtitles: **Turkish** (every video, every line). Shorts also keep big English keyword captions above the Turkish line.
-- **YouTube account (Windsor.ai, connector `youtube`): `242267`.** Channel: https://www.youtube.com/channel/UC4uaES0J5-PDlKVVRmzr5Cg (display name "Cosmos TV" since 2026-12-21, formerly "Video Arena TV"; 4,500 subscribers, 1.69M lifetime views; moved here 2026-12-21). Always pass `accounts: ["242267"]` to get_data and `account: "242267"` to every write.
+- **YouTube account (Windsor.ai, connector `youtube`): `242267`.** Channel: https://www.youtube.com/channel/UC4uaES0J5-PDlKVVRmzr5Cg (display name "Cosmos TV" since 2026-12-21, formerly "Video Arena TV"; 4,500 subscribers inherited from an old Survivor TV channel; moved here 2026-12-21. Windsor on 2026-12-22: view_count 2,886, video_count 0 public videos, last-30-day views ~1–20/day, 100 % Türkiye). Always pass `accounts: ["242267"]` to get_data and `account: "242267"` to every write.
 - Retired channel (do NOT upload): account `231619`, https://www.youtube.com/channel/UCCJb4P4MoM8EObGZZrTBFig (first 3 videos live there). Account `242257` is an empty duplicate — ignore.
 - Instagram account (Windsor.ai, connector `instagram`): `17841463785247888` (@cosmosandcode, Creator). Connected 2026-12-20; Ayhan asked for every Short to be shared there as a Reel.
 - Owner: Ayhan (writes in Turkish; report to him in Turkish).
@@ -93,7 +93,7 @@ Every Short is first shown to a small seed audience; YouTube widens distribution
 ## Growth targets (ambitious; review weekly)
 | By | Subscribers | Monthly views | Other |
 |---|---|---|---|
-| End of month 1 (2027-01-20) | 500 | 50,000 | Avg. Shorts viewed-vs-swiped ≥ 70 %, long-video avg. view % ≥ 40 % |
+| End of month 1 (2027-01-20) | 500 (read as **+500 net new over the 4,500 inherited base → 5,000**; the inherited subs are dormant Survivor viewers) | 50,000 | Avg. Shorts viewed-vs-swiped ≥ 70 %, long-video avg. view % ≥ 40 % |
 | End of month 3 (2027-03-20) | 3,000 | 300,000 | ≥ 1 video over 100k views |
 | End of month 5 (2027-05-20) | 10,000 | 1,000,000 | YouTube Partner Program eligible (1,000 subs + 4,000 watch hours or 10M Shorts views in 90 days) |
 
@@ -105,50 +105,58 @@ A daily analytics run reads Windsor `youtube` data (fields: video, video_title, 
 |---|---|---|---|---|---|---|
 | 2026-12-20 | 1 | ~1,500 | ~1,059 | ~455 | — | day 1 |
 | 2026-12-21 | 3 | 1,960 (video counters: 2,167) | 1,245 / 17 likes | 922 / 8 likes | 1 (Venus Reel 136 views, 74 % skip) | 0 comments on YT and IG |
+| 2026-12-22 | **242267: 4,500** (old 231619: 3) | **242267: 2,886, 0 public videos** (231619: 2,173) | 1,246 / 17 (+1, stalled) | 947 / 8 (+25) | — (not pulled) | RAG long video: 5 views / 2 likes after 1 day. New channel: 0 subs gained in 30 days, 3 lost; no uploads yet; 0 comments |
 
 ### Active learnings (newest first; max 15, merge or retire old ones)
-_Last review: 2026-12-21 (day 2; n = 2 Shorts, 0 long videos — still hypotheses until ≥ 5 videos per series)._
-1. **(2026-12-21) Shorts get a second wave on day 2 — never judge a Short before 48 h.** AI Short (c8u1V7H9zbc) went 455 → 922 views (+467) in a day while Venus went 1,059 → 1,245 (+186). The "Space beats AI 2.3×" read from day 1 is retired: lifetime gap is now 1.35×. Keep both series at equal weight.
-2. **(2026-12-21) Instagram skip rate is our fastest retention signal — use it.** Venus Reel: 136 views, **74 % skip rate**, avg watch 6.7 s of 34 s. Same diagnosis as YouTube's 52 % viewed: the first second loses people. Check `media_reel_skip_rate` for every Reel the day after posting; target ≤ 50 %.
-3. **(2026-12-21) Frame 0 must pass the "mute + 2-second thumb test"** (YouTube Studio: viewed 52 % / swiped 48 %, target ≥ 70 %). Hook text ≤ 6 words, huge, high contrast, on a bright/saturated close-up that is already moving at frame 0. No dark empty starfields, no fade-ins, no title cards.
-4. **(2026-12-21) Subscriber conversion is the real gap: 3 subs from ~2,200 views (0.14 %).** Shorts alone won't hit 500 subs. Every long video must target a searched keyword in the title, and every Short should name a series ("Space Paradox #3", "AI Explained #2") so viewers see a reason to subscribe. Long videos end by pointing to a related video.
-5. **(2026-12-21) Zero comments on 2,167 views — add comment bait to every video.** Put one mildly debatable claim in the script, and end each description with a direct question in English + Turkish ("Did you know this? / Biliyor muydun?"). Ayhan can pin it in Studio (the API can't pin).
-6. **(2026-12-21) Like rate benchmark: Venus 1.4 %, AI 0.9 %.** Target ≥ 3 %. Payoffs that make viewers say "wait, what?" earn likes; plain explanations don't.
-7. **(2026-12-21) Windsor YouTube quota can be empty before 11:00 Istanbul.** The 10:37 run got "quota used up" until the midnight-Pacific reset (11:00 Istanbul). Run analytics after 11:05 Istanbul, don't use `force_refresh` unless needed, and remember uploads + title edits + replies draw from the same quota.
-8. **Windsor analytics lag 2–3 days.** Retention/traffic/country/comment tables were still empty on day 2; only `video_view_count` / `video_like_count` (Data - Video table) are live. Use those for day-over-day and judge retention only on videos ≥ 3 days old.
-9. **Counter-intuitive "X is longer/bigger than Y" paradox hooks work** for both series ("A day on Venus is longer than its year", "AI would rather guess than say I don't know"). State the paradox in the title AND the first spoken line.
-10. **Shorts are 22–30 s with a seamless loop and no CTA** (both 31–34 s Shorts with CTA endings stalled after the seed test). Apply the "Shorts distribution rules" section strictly.
-11. **Never label a video "Türkçe Altyazılı" unless the uploaded file really has Turkish subtitles.** The live Venus Short (Xcb5IHjt4PA) has English captions only. QA step: check a still with the Turkish box before upload.
-12. **Use timely, settled-astronomy hooks with a calendar reason to watch now** — upcoming: Venus greatest elongation (Jan 3), Quadrantids peak (Jan 4, ~03:25 UTC), annular eclipse (Feb 6), Jupiter opposition (Feb 11), Mars opposition (Feb 19). Publish 1–3 days before the event. Verify dates before scripting.
+_Last review: 2026-12-22 (day 3; first day on channel 242267 — still 0 videos there. Old-channel data: 2 Shorts + 1 long; hypotheses until ≥ 5 videos per format)._
+1. **(2026-12-22) The 4,500 inherited subscribers are a dormant Turkish Survivor-TV audience, not a space audience.** 242267 had 0 subs gained / 3 lost and ~1–20 views/day in 30 days, 100 % Türkiye. Expect most of them to ignore space videos — that hurts the first-hour CTR/retention YouTube uses to test a video. Do NOT design for them; design for the cold Shorts feed (the Venus Short reached US 38 %, Germany 15 %, Philippines 10 %, India 6 % — 95 % via the SHORTS feed). Track subscriber losses after every upload; a spike = old fans leaving (acceptable, cleans the base).
+2. **(2026-12-22) Win the Turkish subscribers' first click with a Turkish hook in the description's first line and on frame 0 (small Turkish line under the big English hook).** They see the upload in their subscription feed; a Turkish line tells them "this is for you too". Test: first 3 uploads on 242267 — compare SUBSCRIBER traffic views vs the 9 subscriber views/30 d baseline.
+3. **(2026-12-22) The looped Venus Short got 108 % average view percentage (40.9 s per 34 s view → rewatches) and 55 % engaged views, yet stalled at ~1,250.** The loop works; the swipe-away at frame 0 (52 % viewed) is what caps reach. Frame 0 is the #1 lever for every Short.
+4. **(2026-12-22) First long video (RAG, 6:14) got 5 views in 24 h on a 3-sub channel** — long videos get almost no browse traffic without an audience. On 242267 make long videos search-first (title = exact phrase people type, e.g. "How big is the universe", "What is inside a black hole") and promote each with a same-topic Short that ends pointing to it.
+5. **(2026-12-21) Shorts get a second wave on day 2 — never judge a Short before 48 h.** AI Short went 455 → 922 → 947; Venus 1,059 → 1,245 → 1,246. After day 3 a Short is basically done; growth must come from the next upload.
+6. **(2026-12-21) Frame 0 must pass the "mute + 2-second thumb test"** (viewed 52 % / swiped 48 %, target ≥ 70 %). Hook ≤ 6 words, huge, high contrast, bright saturated close-up already moving at frame 0. No dark empty starfields, fades or title cards.
+7. **(2026-12-21) Instagram skip rate is the fastest retention signal** (Venus Reel 74 % skip). Check `media_reel_skip_rate` the day after posting; target ≤ 50 %.
+8. **(2026-12-21) Subscriber conversion is the real gap: 3 subs from ~2,200 views (0.14 %).** Name a series in every Short title ("Space Paradox #3") and keep the channel 100 % Space so a sub knows what they get.
+9. **(2026-12-21) Zero comments on ~3,100 total views — every video needs comment bait.** One mildly debatable claim in the script + a closing question in the description in English AND Turkish ("Did you know this? / Biliyor muydun?"). Ayhan pins it in Studio.
+10. **(2026-12-21) Like rate: Venus 1.4 %, AI 0.9 %; target ≥ 3 %.** "Wait, what?" payoffs earn likes; plain explanations don't.
+11. **Counter-intuitive paradox hooks work** ("A day on Venus is longer than its year"). Paradox in the title AND the first spoken words.
+12. **Shorts are 22–30 s, seamless loop, no CTA** — apply the "Shorts distribution rules" strictly.
+13. **Never label a video "Türkçe Altyazılı" unless the file really has Turkish subtitles** — check a still with the Turkish box before upload.
+14. **Use timely, settled-astronomy hooks published 1–3 days before the event** (verified 2026-12-22, sterngucker.de / starwalk.space): perihelion Jan 3 (~147.1 M km), Venus greatest western elongation Jan 3 (47°), Quadrantids peak ~03:25 UTC Jan 4 (ZHR ~80, thin waning crescent — good sky; good from Turkey), only supermoon of 2027 Jan 22 (~357,600 km), annular eclipse Feb 6 (S. America + W. Africa), Jupiter opposition Feb 11, Mars opposition Feb 19 (most distant of the century, ~101 M km on Feb 20).
+15. **Windsor ops:** run analytics after 11:05 Istanbul (quota reset); retention/traffic/country tables lag 2–3 days; the trial reads only the last 30 days; the Data - Video table only lists videos published inside the date range.
 
 ### Experiments queue
-- **Running:** baseline = Venus Short (paradox hook, 34 s, CTA ending) vs AI Short (paradox hook, 31 s). Re-check retention + traffic source + country on 2026-12-23 (first day Windsor analytics should be filled).
-- **Next Short:** bright, saturated frame 0 + ≤ 6-word hook + 22–28 s + loop. Compare YouTube viewed-vs-swiped and Instagram skip rate against the baseline (52 % / 74 %).
-- **Next long video:** keyword title ("How X really works") vs number list — first two long videos, one of each. Track subscribers_gained per 1,000 views vs Shorts (Shorts baseline: ~1.4 subs / 1,000 views).
-- Series labels in Short titles ("Space Paradox #N") vs none — does subscriber conversion rise?
-- Description question (EN + TR) on every video; compare comment rate to the 0-comment baseline.
-- Test hook styles: paradox vs shocking number vs "what if" (log the style per video in the topic log, e.g. "[hook: number]").
-- Test Space vs AI Skills on views/subscriber — decide series weighting after 2 weeks (day 2: AI catching up, keep equal).
+- **Running (from 2026-12-22): first uploads on 242267.** Measure per video at 48 h: views, viewed-vs-swiped, avg view %, subs gained/lost, SUBSCRIBER vs SHORTS traffic, Türkiye share. Baseline = old-channel Venus Short (1,054 analytics views, 108 % AVP, 55 % engaged, 1 sub).
+- **Turkish-hook line test:** first line of description + small TR line on frame 0 vs none — does SUBSCRIBER-feed traffic and Turkish-viewer retention rise?
+- **Timely-event Short (Jan 1–2): Quadrantids or perihelion** vs evergreen paradox Short — compare 48 h views.
+- **Long video, search-first title** ("What Is Inside a Black Hole?" style) + feeder Short pointing to it vs RAG baseline (5 views / day 1).
+- Series label in Short titles ("Space Paradox #N") vs none — subscriber conversion per 1,000 views (baseline ~1 / 1,000).
+- Description question (EN + TR) on every video; compare comment rate with the 0-comment baseline.
+- Hook styles: paradox vs shocking number vs "what if" (log the style per video in the topic log).
+- (Retired: Space vs AI series test — AI Skills discontinued 2026-12-21.)
 
 ### Topic ideas (high-potential, not yet in the topic log)
-- [Space · Short · timely early Jan] Earth is closest to the Sun in January — so why is it winter? (perihelion ~Jan 3)
-- [Space · Short · timely Jan 3–4] The Quadrantids: a meteor shower from a "dead" comet/asteroid, with a peak only a few hours long (2027 peak ~03:25 UTC Jan 4, best from Europe/W. Asia — good for Turkey).
+_New 2026-12-22 (space only):_
+- [Space · Short · timely Jan 22] The only supermoon of 2027 — why the Moon looks up to ~14 % bigger (perigee vs apogee; verify %).
+- [Space · Long · search "how big is the universe"] How Big Is the Universe, Really? Zoom out from Earth to the observable edge (93 billion ly; verify) — scale cues every chapter.
+- [Space · Long · search "what is inside a black hole"] What's Actually Inside a Black Hole? (event horizon, singularity, time freezing for an outside observer) — paired with the spaghettification Short.
+- [Space · Short] Mars opposition Feb 19 is the farthest this century — Mars will look tiny (eccentric orbit; ~101 M km).
+- [Space · Short] Saturn would float in a bathtub — if one were big enough (density < water; verify 0.69 g/cm³).
+- [Space · Short] It rains iron on WASP-76b (paradox: a planet where it rains metal at night; verify).
+- [Space · Short] There are more stars in the universe than grains of sand on all Earth's beaches (verify estimates; comment bait: "do you believe it?").
+- [Space · Short] You'd be younger on the ISS: astronauts age slightly slower (time dilation, ~0.005 s per 6 months; verify).
+- [Space · Long] What Would Happen If the Sun Disappeared? (8-minute delay, darkness, cooling, orbits) — strong "what if" search term.
+_Earlier (still open):_
+- [Space · Short · timely early Jan] Earth is closest to the Sun in January — so why is it winter? (perihelion Jan 3)
+- [Space · Short · timely Jan 3–4] The Quadrantids: a meteor shower from a "dead" comet/asteroid, peak only a few hours long (~03:25 UTC Jan 4, good for Turkey).
 - [Space · Short · timely ~Jan 3] The brightest "star" before sunrise isn't a star — it's Venus at greatest western elongation.
-- [Space · Long · timely before Feb 6] Ring of fire: why the Moon sometimes can't cover the Sun (annular vs total eclipse, Feb 6 2027 path).
-- [Space · Short · timely before Feb 19] Mars is at opposition, yet looks smaller than in 2020 — why (eccentric orbit; farthest opposition of the century — verify).
+- [Space · Long · timely before Feb 6] Ring of fire: why the Moon sometimes can't cover the Sun (annular eclipse Feb 6 2027).
 - [Space · Long] 7 planets too weird to be real (diamond rain, glass rain, a planet hotter than some stars…).
 - [Space · Short] Neutron star: one teaspoon weighs about as much as a mountain.
 - [Space · Short] Sunlight you see is ~8 minutes old — but the energy is thousands of years old.
-- [Space · Short] You could cross a supermassive black hole's edge without noticing — but a small one would shred you (spaghettification paradox).
-- [Space · Short] If the Sun were a basketball, Earth would be a peppercorn ~26 m away (scale comparison; verify numbers).
-- [AI · Short] AI can't count the r's in "strawberry" — here's why (tokens).
-- [AI · Long] How ChatGPT-style models actually predict the next word (tokens explained simply).
-- [AI · Long] How AI reads your files: RAG explained simply.
-- [AI · Long] AI agents explained: what really happens when an AI "uses tools" (trending: agents doing real work).
-- [AI · Long] Why AI "forgets" the start of a long chat (context windows explained).
-- [AI · Short] How AI "sees" a photo: it cuts the image into tiny squares (multimodal / image patches).
-- [AI · Short] A tiny AI can beat a giant one — at one job (small vs large models; trending).
-- [AI · Short] One prompt trick: give the AI an example of the answer you want (few-shot), before/after cards.
+- [Space · Short] You could cross a supermassive black hole's edge without noticing — a small one would shred you (spaghettification).
+- [Space · Short] If the Sun were a basketball, Earth would be a peppercorn ~26 m away (verify numbers).
+- (AI Skills ideas removed 2026-12-22 — series discontinued.)
 
 ## Thumbnails (long videos) — every long video gets its own designed cover (Ayhan, 2026-12-21 — non-negotiable)
 Ayhan wants the cover itself to spark curiosity: a **custom-designed thumbnail made for that one video**, never a frame from the video and never the generic template alone. Plan it as part of the video, not as an afterthought.
