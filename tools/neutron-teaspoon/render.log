@@ -1,0 +1,21 @@
+0 / 877
+60 / 877
+120 / 877
+180 / 877
+240 / 877
+300 / 877
+360 / 877
+420 / 877
+480 / 877
+540 / 877
+600 / 877
+660 / 877
+720 / 877
+780 / 877
+840 / 877
+ffmpeg: this sandbox ran x264 at -preset veryfast -crf 15 instead of -preset medium -crf 18. That's much faster and keeps most of the picture quality, but the file is usually larger.
+done 877
+
+real	2m27.410s
+user	4m40.720s
+sys	0m7.366s

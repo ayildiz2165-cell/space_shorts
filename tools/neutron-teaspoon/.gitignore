@@ -1,0 +1,4 @@
+# build intermediates (final file lives in videos/; video_only.mp4 exceeds GitHub 100 MB limit)
+*.wav
+video_only.mp4
+final.mp4
