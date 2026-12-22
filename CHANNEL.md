@@ -94,8 +94,8 @@ Every Short is first shown to a small seed audience; YouTube widens distribution
 | By | Subscribers | Monthly views | Other |
 |---|---|---|---|
 | End of month 1 (2027-01-20) | **at least +500 net new over the 4,500 inherited base → ≥ 5,000** (confirmed by Ayhan 2026-12-22; +500 is the minimum, aim higher) | 50,000 | Avg. Shorts viewed-vs-swiped ≥ 70 %, long-video avg. view % ≥ 40 % |
-| End of month 3 (2027-03-20) | 3,000 | 300,000 | ≥ 1 video over 100k views |
-| End of month 5 (2027-05-20) | 10,000 | 1,000,000 | YouTube Partner Program eligible (1,000 subs + 4,000 watch hours or 10M Shorts views in 90 days) |
+| End of month 3 (2027-03-20) | **+3,000 net new → ≥ 7,500** (Ayhan 2026-12-22) | 300,000 | ≥ 1 video over 100k views |
+| End of month 5 (2027-05-20) | **+10,000 net new → ≥ 14,500** (Ayhan 2026-12-22) | 1,000,000 | YouTube Partner Program eligible (1,000 subs + 4,000 watch hours or 10M Shorts views in 90 days) |
 
 ## Analytics & learnings
 A daily analytics run reads Windsor `youtube` data (fields: video, video_title, published_at, views via video_view_count, average_view_duration, average_view_percentage, likes, comments, shares, subscribers_gained, engaged_views, traffic_source, country) **and Windsor `instagram` data for account `17841463785247888` (per-Reel plays/views, likes, comments, shares, saves, follower count; call get_fields first; reply to genuine Instagram comments too)**, compares YouTube vs Instagram per video, and writes conclusions here. **Production runs must apply every active learning below.**
