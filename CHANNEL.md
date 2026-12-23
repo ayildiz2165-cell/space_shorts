@@ -15,16 +15,24 @@ This file drives every scheduled production run. Read it fully before making a v
 - **privacy_status: public**  (Ayhan approved public publishing on 2026-12-20.)
 - Windsor plan limit: **1 YouTube upload per day** (resets midnight Pacific = 11:00 Istanbul). Never try a second upload the same day.
 
-## Weekly schedule (one upload per day) — changed by Ayhan 2026-12-21 21:40: SPACE ONLY
+## Weekly schedule (one upload per day) — changed by Ayhan 2026-12-23: MORE SHORTS (5 Shorts + 2 long), SPACE ONLY
+Reason: almost all views come from the Shorts feed; long videos get ~0 browse traffic until search builds up.
 | Day | Format | Series |
 |---|---|---|
-| Mon | Long video | Space |
+| Mon | Short | Space |
 | Tue | Short | Space |
-| Wed | Long video | Space |
+| Wed | Long video (+ Instagram Reel cut) | Space |
 | Thu | Short | Space |
-| Fri | Long video | Space |
-| Sat | Short | Space |
-| Sun | Short | Space |
+| Fri | Short | Space |
+| Sat | Long video (+ Instagram Reel cut) | Space |
+| Sun | **Short — Turkish narration test** (see below) | Space |
+Scheduled tasks: Shorts run Sun/Mon/Tue/Thu/Fri 14:47, long videos Wed/Sat 13:23 (Istanbul).
+
+### Turkish-narration Short test (every Sunday, from 2026-12-27; Ayhan 2026-12-23)
+- Goal: the 4,500 inherited subscribers are Turkish — test whether a Turkish voice wins their click and watch time. Compare 48 h views, viewed-vs-swiped, SUBSCRIBER traffic and Türkiye share with the English Shorts of the same week.
+- Format: same Shorts rules, but narration in **Turkish**, big **Turkish** keyword captions, Turkish title (≤ 45 chars + emoji + ` #shorts`), description first line Turkish, then one English line. Tags include "uzay", "bilim", "türkçe".
+- Voice: Kokoro has NO Turkish voice. Use Piper (`pip install --break-system-packages piper-tts`, voice `tr_TR-fahrettin-medium` or `tr_TR-dfki-medium`). STATUS (2026-12-23): BLOCKED — the voice files live on huggingface.co, which this sandbox cannot reach (403). Ayhan must allow `huggingface.co` in claude.ai Settings → Capabilities (allowed domains). Until then the Sunday Short is a **Turkish-first fallback**: English voice (`am_michael`), but Turkish title, Turkish big captions as the main text and Turkish description; say so in the final message.
+
 **The AI Skills series is discontinued (Ayhan, 2026-12-21). Every video — Shorts and long — is Space.** Ignore any AI Skills rules, topic ideas or playlist below; they are kept only as history.
 
 ## AI-generated people (Ayhan, 2026-12-21)
