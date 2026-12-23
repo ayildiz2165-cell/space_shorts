@@ -1,0 +1,697 @@
+{
+ "total": 382.289,
+ "chapters": [
+  {
+   "ch": 1,
+   "start": 21.512
+  },
+  {
+   "ch": 2,
+   "start": 89.484
+  },
+  {
+   "ch": 3,
+   "start": 145.582
+  },
+  {
+   "ch": 4,
+   "start": 204.033
+  },
+  {
+   "ch": 5,
+   "start": 262.752
+  },
+  {
+   "ch": 6,
+   "start": 320.955
+  }
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "ch": 0,
+   "scene": "hook_person",
+   "start": 0.35,
+   "end": 8.069,
+   "en": "Leave Earth today, on the fastest probe now leaving our solar system, and you would reach the nearest star in about seventy-three thousand years.",
+   "tr": "Bugün Güneş Sistemi'nden çıkan en hızlı sondayla yola çıksan, en yakın yıldıza yaklaşık 73.000 yılda varırdın."
+  },
+  {
+   "i": 1,
+   "ch": 0,
+   "scene": "hook_numbers",
+   "start": 8.799,
+   "end": 11.631,
+   "en": "By car, it would take forty-six million years.",
+   "tr": "Arabayla bu yolculuk 46 milyon yıl sürerdi."
+  },
+  {
+   "i": 2,
+   "ch": 0,
+   "scene": "hook_numbers",
+   "start": 12.111,
+   "end": 15.404,
+   "en": "But there is one idea that could get there in about twenty.",
+   "tr": "Ama oraya yaklaşık 20 yılda ulaşabilecek bir fikir var."
+  },
+  {
+   "i": 3,
+   "ch": 0,
+   "scene": "hook_numbers",
+   "start": 15.884,
+   "end": 20.782,
+   "en": "Today we travel there five different ways, and only the last one has a real chance.",
+   "tr": "Bugün oraya beş farklı yoldan gideceğiz; gerçek şansı olan sadece sonuncusu."
+  },
+  {
+   "i": 4,
+   "ch": 1,
+   "scene": "sun_and_alpha",
+   "start": 25.112,
+   "end": 29.657,
+   "en": "After the Sun, the nearest star is a small red one called Proxima Centauri.",
+   "tr": "Güneş'ten sonra bize en yakın yıldız, Proxima Centauri adında küçük, kırmızı bir yıldız."
+  },
+  {
+   "i": 5,
+   "ch": 1,
+   "scene": "sun_and_alpha",
+   "start": 30.387,
+   "end": 33.356,
+   "en": "It is about four point two four light-years away.",
+   "tr": "Yaklaşık 4,24 ışık yılı uzakta."
+  },
+  {
+   "i": 6,
+   "ch": 1,
+   "scene": "sun_and_alpha",
+   "start": 33.836,
+   "end": 36.248,
+   "en": "That's around forty trillion kilometers.",
+   "tr": "Bu da aşağı yukarı 40 trilyon kilometre demek."
+  },
+  {
+   "i": 7,
+   "ch": 1,
+   "scene": "sun_and_alpha",
+   "start": 36.728,
+   "end": 41.421,
+   "en": "If you counted one kilometer every second, you would need more than a million years.",
+   "tr": "Her saniye bir kilometre saysan, bir milyon yıldan fazla zamana ihtiyacın olurdu."
+  },
+  {
+   "i": 8,
+   "ch": 1,
+   "scene": "scale",
+   "start": 42.151,
+   "end": 45.996,
+   "en": "Numbers that big stop meaning anything. So let's shrink the universe.",
+   "tr": "Bu kadar büyük sayılar bir şey ifade etmiyor. O yüzden evreni küçültelim."
+  },
+  {
+   "i": 9,
+   "ch": 1,
+   "scene": "scale",
+   "start": 46.476,
+   "end": 52.072,
+   "en": "Imagine the distance from Earth to the Sun is just one centimeter. About the width of your fingernail.",
+   "tr": "Dünya ile Güneş arasındaki mesafenin sadece 1 santimetre olduğunu düşün. Aşağı yukarı bir tırnak genişliği."
+  },
+  {
+   "i": 10,
+   "ch": 1,
+   "scene": "scale",
+   "start": 52.802,
+   "end": 57.808,
+   "en": "On that scale, Neptune, the last planet, sits thirty centimeters away. A school ruler.",
+   "tr": "Bu ölçekte son gezegen Neptün 30 santimetre ötede. Bir okul cetveli kadar."
+  },
+  {
+   "i": 11,
+   "ch": 1,
+   "scene": "scale",
+   "start": 58.538,
+   "end": 62.238,
+   "en": "And Proxima Centauri? Almost two point seven kilometers.",
+   "tr": "Peki Proxima Centauri? Neredeyse 2,7 kilometre."
+  },
+  {
+   "i": 12,
+   "ch": 1,
+   "scene": "scale",
+   "start": 62.718,
+   "end": 66.288,
+   "en": "In between, there is almost nothing. Just dark, empty space.",
+   "tr": "Aradaki yerde neredeyse hiçbir şey yok. Sadece karanlık, boş uzay."
+  },
+  {
+   "i": 13,
+   "ch": 1,
+   "scene": "proxima",
+   "start": 66.768,
+   "end": 73.213,
+   "en": "And here's the strange part. You can't even see it. Proxima is far too faint for your eyes, even on a perfect night.",
+   "tr": "İşin tuhafı şu: onu göremezsin bile. Proxima, kusursuz bir gecede bile çıplak göz için fazla sönük."
+  },
+  {
+   "i": 14,
+   "ch": 1,
+   "scene": "proxima",
+   "start": 73.943,
+   "end": 77.547,
+   "en": "It's a red dwarf, with only about one eighth of the Sun's mass.",
+   "tr": "Güneş'in kütlesinin yalnızca sekizde biri kadar kütlesi olan bir kırmızı cüce."
+  },
+  {
+   "i": 15,
+   "ch": 1,
+   "scene": "astronomer",
+   "start": 78.027,
+   "end": 83.587,
+   "en": "Its two bright neighbors, Alpha Centauri A and B, are the ones you can spot from the southern sky.",
+   "tr": "Güney gökyüzünden görebildiğin parlak ikili ise komşuları Alpha Centauri A ve B."
+  },
+  {
+   "i": 16,
+   "ch": 1,
+   "scene": "recap1",
+   "start": 84.317,
+   "end": 88.754,
+   "en": "So: four light-years. Forty trillion kilometers. Now let's try to get there.",
+   "tr": "Özetle: 4 ışık yılı, 40 trilyon kilometre. Şimdi oraya gitmeyi deneyelim."
+  },
+  {
+   "i": 17,
+   "ch": 2,
+   "scene": "car",
+   "start": 93.084,
+   "end": 98.616,
+   "en": "Start with something familiar. A car, on an endless highway, at one hundred kilometers per hour.",
+   "tr": "Tanıdık bir şeyle başlayalım: sonsuz bir otoyolda, saatte 100 kilometreyle giden bir araba."
+  },
+  {
+   "i": 18,
+   "ch": 2,
+   "scene": "car",
+   "start": 99.346,
+   "end": 101.817,
+   "en": "No stops. No sleep. No traffic.",
+   "tr": "Mola yok. Uyku yok. Trafik yok."
+  },
+  {
+   "i": 19,
+   "ch": 2,
+   "scene": "car",
+   "start": 102.297,
+   "end": 104.718,
+   "en": "Just you, the road, and a lot of snacks.",
+   "tr": "Sadece sen, yol ve bolca atıştırmalık."
+  },
+  {
+   "i": 20,
+   "ch": 2,
+   "scene": "car",
+   "start": 105.198,
+   "end": 108.114,
+   "en": "You would arrive in about forty-six million years.",
+   "tr": "Yaklaşık 46 milyon yılda varırdın."
+  },
+  {
+   "i": 21,
+   "ch": 2,
+   "scene": "timeline",
+   "start": 108.594,
+   "end": 111.844,
+   "en": "Forty-six million years ago, there were no humans at all.",
+   "tr": "46 milyon yıl önce yeryüzünde tek bir insan bile yoktu."
+  },
+  {
+   "i": 22,
+   "ch": 2,
+   "scene": "plane",
+   "start": 112.324,
+   "end": 116.87,
+   "en": "Fine. Take a passenger jet instead, at nine hundred kilometers per hour.",
+   "tr": "Peki, onun yerine saatte 900 kilometreyle uçan bir yolcu uçağına bin."
+  },
+  {
+   "i": 23,
+   "ch": 2,
+   "scene": "plane",
+   "start": 117.6,
+   "end": 120.383,
+   "en": "Now the trip takes about five million years.",
+   "tr": "Şimdi yolculuk yaklaşık 5 milyon yıl sürüyor."
+  },
+  {
+   "i": 24,
+   "ch": 2,
+   "scene": "plane",
+   "start": 120.863,
+   "end": 125.74,
+   "en": "That's about two hundred thousand generations of passengers, born and buried on board.",
+   "tr": "Bu, uçakta doğup uçakta ölen yaklaşık 200.000 yolcu kuşağı demek."
+  },
+  {
+   "i": 25,
+   "ch": 2,
+   "scene": "light",
+   "start": 126.47,
+   "end": 129.178,
+   "en": "Sunlight reaches us in about eight minutes.",
+   "tr": "Güneş ışığı bize yaklaşık 8 dakikada ulaşır."
+  },
+  {
+   "i": 26,
+   "ch": 2,
+   "scene": "light",
+   "start": 129.658,
+   "end": 134.191,
+   "en": "But even light, the fastest thing in the universe, needs four years and three months.",
+   "tr": "Ama evrendeki en hızlı şey olan ışık bile Proxima'dan bize 4 yıl 3 ayda geliyor."
+  },
+  {
+   "i": 27,
+   "ch": 2,
+   "scene": "light",
+   "start": 134.921,
+   "end": 139.301,
+   "en": "So every picture of Proxima shows it as it was more than four years ago.",
+   "tr": "Yani Proxima'nın her fotoğrafı, onu 4 yıldan daha eski haliyle gösteriyor."
+  },
+  {
+   "i": 28,
+   "ch": 2,
+   "scene": "recap2",
+   "start": 140.031,
+   "end": 144.852,
+   "en": "Car: forty-six million years. Plane: five million. We need something much faster.",
+   "tr": "Araba: 46 milyon yıl. Uçak: 5 milyon. Çok daha hızlı bir şeye ihtiyacımız var."
+  },
+  {
+   "i": 29,
+   "ch": 3,
+   "scene": "voyager",
+   "start": 149.182,
+   "end": 153.292,
+   "en": "In September nineteen seventy-seven, NASA launched Voyager 1.",
+   "tr": "Eylül 1977'de NASA, Voyager 1'i fırlattı."
+  },
+  {
+   "i": 30,
+   "ch": 3,
+   "scene": "voyager",
+   "start": 153.772,
+   "end": 157.384,
+   "en": "It flew past Jupiter and Saturn, and then it simply kept going.",
+   "tr": "Jüpiter ve Satürn'ün yanından geçti, sonra da yoluna devam etti."
+  },
+  {
+   "i": 31,
+   "ch": 3,
+   "scene": "voyager",
+   "start": 157.864,
+   "end": 163.484,
+   "en": "On board is a golden record, with sounds and pictures of Earth, for anyone who might find it one day.",
+   "tr": "İçinde, bir gün onu bulabilecek herkes için Dünya'nın seslerini ve görüntülerini taşıyan altın bir plak var."
+  },
+  {
+   "i": 32,
+   "ch": 3,
+   "scene": "voyager",
+   "start": 164.214,
+   "end": 167.903,
+   "en": "Today it moves at about sixty-one thousand kilometers per hour.",
+   "tr": "Bugün saatte yaklaşık 61.000 kilometre hızla ilerliyor."
+  },
+  {
+   "i": 33,
+   "ch": 3,
+   "scene": "lightday",
+   "start": 168.383,
+   "end": 172.638,
+   "en": "Nearly fifty years later, it is the most distant human-made object ever.",
+   "tr": "Neredeyse 50 yıl sonra, insan yapımı en uzak cisim o."
+  },
+  {
+   "i": 34,
+   "ch": 3,
+   "scene": "lightday",
+   "start": 173.368,
+   "end": 179.099,
+   "en": "On November eighteenth, twenty twenty-six, it became the first spacecraft to reach one light-day from Earth.",
+   "tr": "18 Kasım 2026'da Dünya'dan bir ışık günü uzaklığa ulaşan ilk uzay aracı oldu."
+  },
+  {
+   "i": 35,
+   "ch": 3,
+   "scene": "lightday",
+   "start": 179.829,
+   "end": 183.387,
+   "en": "A radio message from us now needs a full day to reach it.",
+   "tr": "Artık bizden gönderilen bir radyo mesajının ona ulaşması tam bir gün sürüyor."
+  },
+  {
+   "i": 36,
+   "ch": 3,
+   "scene": "lightbar",
+   "start": 183.867,
+   "end": 188.349,
+   "en": "That sounds far. But one light-day is a tiny step next to four light-years.",
+   "tr": "Kulağa uzak geliyor. Ama 4 ışık yılının yanında bir ışık günü minicik bir adım."
+  },
+  {
+   "i": 37,
+   "ch": 3,
+   "scene": "lightbar",
+   "start": 189.079,
+   "end": 194.94,
+   "en": "At its speed, Voyager would need more than seventy-three thousand years to cover the distance to Proxima.",
+   "tr": "Bu hızla Voyager'ın Proxima'ya olan mesafeyi kat etmesi 73.000 yıldan fazla sürerdi."
+  },
+  {
+   "i": 38,
+   "ch": 3,
+   "scene": "lightbar",
+   "start": 195.67,
+   "end": 197.532,
+   "en": "And it isn't even heading that way.",
+   "tr": "Üstelik o yöne gitmiyor bile."
+  },
+  {
+   "i": 39,
+   "ch": 3,
+   "scene": "recap3",
+   "start": 198.012,
+   "end": 203.303,
+   "en": "Seventy-three thousand years. That's longer than all of human civilization, many times over.",
+   "tr": "73.000 yıl. Bu, insan uygarlığının tüm tarihinden kat kat daha uzun."
+  },
+  {
+   "i": 40,
+   "ch": 4,
+   "scene": "parker_launch",
+   "start": 207.633,
+   "end": 212.651,
+   "en": "But Voyager isn't our fastest machine. That record belongs to Parker Solar Probe.",
+   "tr": "Ama en hızlı makinemiz Voyager değil. O rekor Parker Güneş Sondası'na ait."
+  },
+  {
+   "i": 41,
+   "ch": 4,
+   "scene": "parker_launch",
+   "start": 213.381,
+   "end": 216.679,
+   "en": "It launched in twenty eighteen, on a mission to touch the Sun.",
+   "tr": "2018'de, Güneş'e dokunma göreviyle fırlatıldı."
+  },
+  {
+   "i": 42,
+   "ch": 4,
+   "scene": "parker_orbit",
+   "start": 217.159,
+   "end": 223.506,
+   "en": "On Christmas Eve, twenty twenty-four, it dived to just six point one million kilometers above the Sun's surface.",
+   "tr": "2024 Noel arifesinde, Güneş'in yüzeyine sadece 6,1 milyon kilometre kadar yaklaştı."
+  },
+  {
+   "i": 43,
+   "ch": 4,
+   "scene": "parker_orbit",
+   "start": 224.236,
+   "end": 228.76,
+   "en": "At that moment, it was moving at six hundred ninety-two thousand kilometers per hour.",
+   "tr": "O anda saatte 692.000 kilometre hızla ilerliyordu."
+  },
+  {
+   "i": 44,
+   "ch": 4,
+   "scene": "parker_orbit",
+   "start": 229.49,
+   "end": 232.701,
+   "en": "That's about one hundred ninety kilometers every second.",
+   "tr": "Bu, her saniye yaklaşık 190 kilometre demek."
+  },
+  {
+   "i": 45,
+   "ch": 4,
+   "scene": "istanbul",
+   "start": 233.181,
+   "end": 237.059,
+   "en": "That's fast enough to fly from Istanbul to New York in under a minute.",
+   "tr": "Bu, İstanbul'dan New York'a bir dakikadan kısa sürede gidecek kadar hızlı."
+  },
+  {
+   "i": 46,
+   "ch": 4,
+   "scene": "istanbul",
+   "start": 237.539,
+   "end": 241.772,
+   "en": "At that speed, Proxima would be about six thousand six hundred years away.",
+   "tr": "Bu hızla Proxima yaklaşık 6.600 yıl uzakta olurdu."
+  },
+  {
+   "i": 47,
+   "ch": 4,
+   "scene": "istanbul",
+   "start": 242.502,
+   "end": 245.177,
+   "en": "Better. But still longer than all of written history.",
+   "tr": "Daha iyi. Ama yine de yazılı tarihin tamamından daha uzun."
+  },
+  {
+   "i": 48,
+   "ch": 4,
+   "scene": "rocket",
+   "start": 245.657,
+   "end": 251.984,
+   "en": "And there's a catch. Parker only reaches that speed because it falls toward the Sun. It can't keep it on the way out.",
+   "tr": "Ama bir sorun var: Parker bu hıza sadece Güneş'e doğru düşerken ulaşıyor. Dışarı çıkarken bu hızı koruyamaz."
+  },
+  {
+   "i": 49,
+   "ch": 4,
+   "scene": "rocket",
+   "start": 252.714,
+   "end": 258.123,
+   "en": "With rockets, every extra bit of speed needs more fuel. And that fuel has to be carried, too.",
+   "tr": "Roketlerde her ek hız için daha fazla yakıt gerekir. Ve o yakıtı da taşımak zorundasın."
+  },
+  {
+   "i": 50,
+   "ch": 4,
+   "scene": "recap4",
+   "start": 258.853,
+   "end": 262.272,
+   "en": "Even our fastest machine is thousands of years too slow.",
+   "tr": "En hızlı makinemiz bile binlerce yıl fazla yavaş."
+  },
+  {
+   "i": 51,
+   "ch": 5,
+   "scene": "engineer",
+   "start": 266.352,
+   "end": 268.584,
+   "en": "So what if we left the fuel at home?",
+   "tr": "Peki ya yakıtı evde bıraksaydık?"
+  },
+  {
+   "i": 52,
+   "ch": 5,
+   "scene": "engineer",
+   "start": 269.064,
+   "end": 273.666,
+   "en": "In twenty sixteen, a project called Breakthrough Starshot proposed exactly that.",
+   "tr": "2016'da Breakthrough Starshot adlı bir proje tam olarak bunu önerdi."
+  },
+  {
+   "i": 53,
+   "ch": 5,
+   "scene": "engineer",
+   "start": 274.396,
+   "end": 279.026,
+   "en": "Instead of one big spacecraft, send tiny probes that weigh only a few grams.",
+   "tr": "Tek bir büyük uzay aracı yerine, sadece birkaç gram ağırlığında minik sondalar göndermek."
+  },
+  {
+   "i": 54,
+   "ch": 5,
+   "scene": "laser",
+   "start": 279.756,
+   "end": 282.84,
+   "en": "Each one rides on a sail just a few meters wide.",
+   "tr": "Her biri sadece birkaç metre genişliğinde bir yelkenle yol alıyor."
+  },
+  {
+   "i": 55,
+   "ch": 5,
+   "scene": "laser",
+   "start": 283.32,
+   "end": 286.645,
+   "en": "No engine. No fuel tank. Just a sail and a chip.",
+   "tr": "Motor yok. Yakıt deposu yok. Sadece bir yelken ve bir çip."
+  },
+  {
+   "i": 56,
+   "ch": 5,
+   "scene": "laser",
+   "start": 287.125,
+   "end": 293.017,
+   "en": "Then, from the ground, a huge array of lasers, around one hundred gigawatts, pushes the sail with pure light.",
+   "tr": "Sonra yerdeki dev bir lazer dizisi, yaklaşık 100 gigavatlık güçle, yelkeni saf ışıkla itiyor."
+  },
+  {
+   "i": 57,
+   "ch": 5,
+   "scene": "laser",
+   "start": 293.747,
+   "end": 297.602,
+   "en": "In about four minutes, the probe would reach twenty percent of the speed of light.",
+   "tr": "Yaklaşık 4 dakikada sonda, ışık hızının yüzde 20'sine ulaşırdı."
+  },
+  {
+   "i": 58,
+   "ch": 5,
+   "scene": "laser",
+   "start": 298.332,
+   "end": 301.552,
+   "en": "At that speed, it would pass the Moon in about six seconds.",
+   "tr": "Bu hızla Ay'ın yanından yaklaşık 6 saniyede geçerdi."
+  },
+  {
+   "i": 59,
+   "ch": 5,
+   "scene": "trip20",
+   "start": 302.032,
+   "end": 304.353,
+   "en": "The trip would take about twenty years.",
+   "tr": "Yolculuk yaklaşık 20 yıl sürerdi."
+  },
+  {
+   "i": 60,
+   "ch": 5,
+   "scene": "trip20",
+   "start": 304.833,
+   "end": 308.313,
+   "en": "Then another four years for its pictures to travel back home.",
+   "tr": "Fotoğraflarının eve geri ulaşması için de 4 yıl daha."
+  },
+  {
+   "i": 61,
+   "ch": 5,
+   "scene": "trip20",
+   "start": 308.793,
+   "end": 314.998,
+   "en": "None of it is built yet. The lasers, the sail, surviving sixty thousand g's: each is a giant challenge.",
+   "tr": "Bunların hiçbiri henüz yapılmadı. Lazerler, yelken, 60.000 g'ye dayanmak: her biri dev bir zorluk."
+  },
+  {
+   "i": 62,
+   "ch": 5,
+   "scene": "recap5",
+   "start": 315.728,
+   "end": 320.225,
+   "en": "But for the first time, the nearest star is a goal you could see in your own lifetime.",
+   "tr": "Ama ilk kez, en yakın yıldız kendi ömrümüzde görebileceğimiz bir hedef."
+  },
+  {
+   "i": 63,
+   "ch": 6,
+   "scene": "planet",
+   "start": 324.555,
+   "end": 326.366,
+   "en": "And there is a reason to go.",
+   "tr": "Ve oraya gitmek için bir nedenimiz var."
+  },
+  {
+   "i": 64,
+   "ch": 6,
+   "scene": "planet",
+   "start": 326.846,
+   "end": 332.446,
+   "en": "In twenty sixteen, astronomers found a planet orbiting Proxima. They named it Proxima b.",
+   "tr": "2016'da gökbilimciler Proxima'nın etrafında dönen bir gezegen buldu. Adını Proxima b koydular."
+  },
+  {
+   "i": 65,
+   "ch": 6,
+   "scene": "planet",
+   "start": 333.176,
+   "end": 339.014,
+   "en": "It's at least about one point three times the mass of Earth, and its year lasts only about eleven days.",
+   "tr": "Kütlesi en az Dünya'nın yaklaşık 1,3 katı ve bir yılı sadece 11 gün kadar sürüyor."
+  },
+  {
+   "i": 66,
+   "ch": 6,
+   "scene": "planet",
+   "start": 339.744,
+   "end": 343.608,
+   "en": "It orbits much closer to its star than Mercury does to our Sun.",
+   "tr": "Yıldızının etrafında, Merkür'ün Güneş'e olduğundan çok daha yakın bir yörüngede dönüyor."
+  },
+  {
+   "i": 67,
+   "ch": 6,
+   "scene": "planet",
+   "start": 344.088,
+   "end": 347.91,
+   "en": "It sits in the zone where liquid water could exist on the surface.",
+   "tr": "Yüzeyinde sıvı suyun bulunabileceği bölgede yer alıyor."
+  },
+  {
+   "i": 68,
+   "ch": 6,
+   "scene": "flare",
+   "start": 348.39,
+   "end": 353.383,
+   "en": "But Proxima is a flare star. Its outbursts can blast the planet with radiation.",
+   "tr": "Ama Proxima bir parlama yıldızı. Patlamaları gezegeni radyasyonla bombalayabilir."
+  },
+  {
+   "i": 69,
+   "ch": 6,
+   "scene": "flare",
+   "start": 354.113,
+   "end": 356.939,
+   "en": "So is there air? Water? Life? No one knows yet.",
+   "tr": "Peki orada hava var mı? Su? Yaşam? Henüz kimse bilmiyor."
+  },
+  {
+   "i": 70,
+   "ch": 6,
+   "scene": "flare",
+   "start": 357.419,
+   "end": 361.334,
+   "en": "Future telescopes, and maybe one day a tiny probe, could find out.",
+   "tr": "Geleceğin teleskopları, belki de bir gün minik bir sonda, bunu öğrenebilir."
+  },
+  {
+   "i": 71,
+   "ch": 6,
+   "scene": "final",
+   "start": 361.814,
+   "end": 367.642,
+   "en": "Forty-six million years by car. Seventy-three thousand by Voyager. Twenty, riding on light.",
+   "tr": "Arabayla 46 milyon yıl. Voyager'la 73.000. Işığa binerek 20."
+  },
+  {
+   "i": 72,
+   "ch": 6,
+   "scene": "question",
+   "start": 368.372,
+   "end": 373.34,
+   "en": "Would you sign up for a one-way trip to Proxima b? Tell me in the comments: yes, or no.",
+   "tr": "Proxima b'ye tek yönlü bir yolculuğa yazılır mıydın? Yorumlarda söyle: evet mi, hayır mı?"
+  },
+  {
+   "i": 73,
+   "ch": 6,
+   "scene": "teaser",
+   "start": 374.07,
+   "end": 379.059,
+   "en": "Next, we zoom out much further: how big is the universe, really? Subscribe, so you don't miss it.",
+   "tr": "Sırada çok daha uzağa açılıyoruz: evren gerçekte ne kadar büyük? Kaçırmamak için abone ol."
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+0.0 8.5 hook_person
+8.5 21.36 hook_numbers
+21.36 24.96 CARD 1
+24.96 41.85 sun_and_alpha
+41.85 66.47 scale
+66.47 77.73 proxima
+77.73 84.02 astronomer
+84.02 89.33 recap1
+89.33 92.93 CARD 2
+92.93 108.29 car
+108.29 112.02 timeline
+112.02 126.17 plane
+126.17 139.73 light
+139.73 145.43 recap2
+145.43 149.03 CARD 3
+149.03 168.08 voyager
+168.08 183.57 lightday
+183.57 197.71 lightbar
+197.71 203.88 recap3
+203.88 207.48 CARD 4
+207.48 216.86 parker_launch
+216.86 232.88 parker_orbit
+232.88 245.36 istanbul
+245.36 258.55 rocket
+258.55 262.6 recap4
+262.6 266.2 CARD 5
+266.2 279.46 engineer
+279.46 301.73 laser
+301.73 315.43 trip20
+315.43 320.81 recap5
+320.81 324.41 CARD 6
+324.41 348.09 planet
+348.09 361.51 flare
+361.51 368.07 final
+368.07 373.77 question
+373.77 383.29 teaser
