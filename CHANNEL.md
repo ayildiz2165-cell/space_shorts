@@ -162,6 +162,38 @@ _Last review: 2026-12-23 (day 4; 1 video on 242267 — the neutron-star Short. S
 - Hook styles: paradox vs shocking number vs "what if" vs "your body" (log the style per video in the topic log).
 - (Retired: Space vs AI series test — AI Skills discontinued 2026-12-21.)
 
+### Curiosity playbook (researched 2026-12-23 at Ayhan's request — apply to EVERY video)
+Research: question lists people actually ask (Live Science "top 3 questions people ask an astrophysicist", Wired "most-searched space questions" via astronauts, Space.com AMAs, Astronomy magazine "40 cosmic questions", Turkish "uzay hakkında merak edilenler" pages) + view data of similar channels (What If, Kurzgesagt, AstroKobi, Mysteries of the Universe, Spaceflightpedia). YouTube comment pages themselves can't be read from the sandbox; re-do this research monthly.
+**What people ask most (ranked):** 1) black holes — "what happens if I fall in?", are they dangerous to Earth; 2) aliens — "are we alone? where is everybody?"; 3) the universe's edge — "does space ever end? what's outside? how big/old is it?"; 4) the Sun/Earth's fate — "will the Sun explode?"; 5) astronaut life — helmet off in space, why they can't walk after landing, pay, toilets; 6) wormholes / interstellar travel; 7) planet oddities (Venus spins backwards, Saturn's rings vanish, Uranus on its side); 8) is Pluto a planet / the Moon drifting away.
+**What gets the most views:** "What if YOU…" survival/doom POV (What If: 11–16 M per video), extreme size comparisons (Kurzgesagt "largest star/black hole": 33–35 M), superlatives (AstroKobi "The Fastest Star Ever Discovered": 3.1 M Short), "Scientists just found…" real discoveries (1–2 M), "Something strange is happening on X" mystery framing (0.9–8.5 M), simple "Why astronauts…" questions (Mysteries: 485 k top Short). Low: "How much would you weigh on other planets?" (92 k, lowest in AstroKobi's sample) — avoid textbook questions.
+**Rules:**
+1. Every topic must answer a question people already ask (list above) OR be a superlative/size/doom POV. If you can't phrase the topic as a question a 14-year-old would ask a friend, pick another.
+2. Title formulas (rotate): "What If You…", "What Happens If…", "Something Strange Is Happening on/inside X", "The Fastest/Largest/Oldest X Ever Found", "Why Astronauts…", "Scientists Just Found…" (ONLY for a real discovery ≤ 30 days old, verified).
+3. Open the curiosity gap with the question in the first 2 s, answer it only at the end (Shorts: last 3 s; long: last chapter). Second person ("you") and one scale comparison with a familiar object in every video.
+4. Prefer a surprising twist answer ("the Sun can't explode — it'll do something worse") over a plain fact.
+5. Long videos: search-phrase titles from the question list (e.g. "What Happens If You Fall Into a Black Hole?"); 1 long video per question cluster, then 3–5 Shorts that feed it.
+6. Binary comment question at the end tied to the topic ("Would you jump in? YES/NO").
+
+### Priority backlog (use in this order; verify every number before production)
+Long videos (Wed/Sat):
+- [Sat 2026-12-26 — already teased at the end of the nearest-star video] How Big Is the Universe, Really? / Does space ever end? (observable universe ~93 billion ly; what "outside" means)
+- What Happens If You Fall Into a Black Hole? (small vs supermassive, spaghettification, time freezing for observers)
+- Where Are All the Aliens? The Fermi Paradox in 7 Minutes
+- The Largest Star in the Universe — Size Comparison (Earth → Sun → Betelgeuse → largest known stars; check current record holder)
+- What If the Sun Exploded Tomorrow? (twist: it can't — red giant in ~5 billion years; 8-minute delay)
+- What If You Spent One Day on Every Planet?
+Shorts (Sun–Fri):
+- What happens if you take your helmet off in space? (≈15 s of consciousness — verify NASA source)
+- Why astronauts can't walk after landing
+- The fastest star ever found (check current record, e.g. S-stars near Sgr A*)
+- How much do NASA astronauts get paid? (verify current NASA pay grade) — comment bait "would you go for that?"
+- Can a telescope see the flags on the Moon? (no — but LRO sees the landing sites)
+- Saturn's rings are disappearing (ring-plane crossing 2025; rings are temporary, ~100s of Myr — verify)
+- Uranus is tipped on its side: 42 years of daylight (already in ideas — merge)
+- What's left of your house in 7 billion years? (Sun as red giant)
+- Black holes aren't vacuum cleaners: if the Sun became a black hole, Earth's orbit wouldn't change
+- [Sunday TR-voice test 2026-12-27] Ay her yıl 3,8 cm uzaklaşıyor — tırnağın kadar hızlı (familiar object, simple Turkish)
+
 ### Topic ideas (high-potential, not yet in the topic log)
 _New 2026-12-23 (familiar-object-first hooks; verify every number):_
 - [Space · Short · hook "your body"] Your body is made of dead stars — the calcium in your bones and iron in your blood were forged in stars/supernovae. Frame 0: a glowing hand. Comment bait: "So are you a star? 👍/👎".
