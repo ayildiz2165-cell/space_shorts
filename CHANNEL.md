@@ -194,6 +194,35 @@ Shorts (Sun–Fri):
 - Black holes aren't vacuum cleaners: if the Sun became a black hole, Earth's orbit wouldn't change
 - [Sunday TR-voice test 2026-12-27] Ay her yıl 3,8 cm uzaklaşıyor — tırnağın kadar hızlı (familiar object, simple Turkish)
 
+### Content pillars (Ayhan, 2026-12-23) — rotate so no pillar runs twice in a row
+1. **Big questions** (black holes, aliens, edge of the universe) — the curiosity playbook above.
+2. **Space & money / riches** (new): treasure, precious metals and gems in space, what space things cost. Max ~1 in 4 videos. Rules: be honest about hype numbers (say "the famous $10-quadrillion figure is a fantasy price — here's why"), never give investment/crypto/financial advice, never promise anyone will get rich, no "buy this" calls.
+3. **The future & the end of Earth** (new): how and when Earth/Sun/galaxy/universe end, what Earth looks like in the far future. Science-based, no fear-mongering: always give the real timescale ("in about 1 billion years…") and end on wonder, not panic. "You are alive to see…" only for real, dated events.
+4. **Second Earths** (new): Earth-like planets, habitable zones, could we live there.
+5. **Astronaut life & space tech** (helmets, toilets, pay, landing).
+Always research first (every run): before picking a topic, do 2–3 web searches for what people currently ask/watch on that pillar (question lists, similar channels' top videos, Turkish searches), and prefer the topic with the clearest real question. Log the pillar in the topic log.
+
+### Pillar backlog (leads found 2026-12-23 — verify every number before production)
+Space & money:
+- [Short] The asteroid "worth $10,000 quadrillion" — 16 Psyche (NASA's Psyche probe arrives 2029; the price is a fantasy: mining it would crash metal prices) — comment bait "Would you mine it?"
+- [Short] All the gold on Earth was made by colliding dead stars (kilonova GW170817, 2017, made several Earth-masses of heavy elements incl. gold — check the gold figure)
+- [Short] It rains diamonds inside Neptune and Uranus (lab experiments; verify)
+- [Short] NASA's $23 million space toilet (UWMS, 2020; also flies on Artemis)
+- [Short] A dead star that's a giant diamond — white dwarf BPM 37093 "Lucy" (crystallised carbon core; verify)
+- [Short] A Moon rock is worth more than gold — why you legally can't buy one (verify)
+- [Long] The Richest Places in the Universe (Psyche, diamond rain, gold factories, platinum asteroids) — honest "what's it really worth" framing
+- [Long] How Much Does Space Really Cost? (ISS, JWST, a spacesuit, a ticket to space — verify current figures)
+Future & end of Earth:
+- [Short] Earth's oceans will boil away in about 1 billion years — the Sun is slowly brightening (verify timescale)
+- [Short] The Milky Way may NOT crash into Andromeda after all — ~50/50 chance in the next 10 billion years (Hubble + Gaia study, 2025; ESA heic2508)
+- [Short] What Earth will look like in 250 million years — a new supercontinent (verify name/timescale)
+- [Long] How Will the Earth End? (Sun brightening → red giant → white dwarf; timescales; can we escape?)
+- [Long] The Last Day of the Universe (heat death, Big Rip, Big Crunch — clearly labelled as possibilities)
+Second Earths:
+- [Long] Is There Another Earth Out There? (Kepler-452b, TRAPPIST-1, how many Earth-size habitable-zone planets the Milky Way may hold — verify estimate)
+- [Short] The planet where a year is shorter than your work day (ultra-short-period exoplanets; verify)
+- [Short] TRAPPIST-1: seven Earth-size planets around one star (verify how many in the habitable zone)
+
 ### Topic ideas (high-potential, not yet in the topic log)
 _New 2026-12-23 (familiar-object-first hooks; verify every number):_
 - [Space · Short · hook "your body"] Your body is made of dead stars — the calcium in your bones and iron in your blood were forged in stars/supernovae. Frame 0: a glowing hand. Comment bait: "So are you a star? 👍/👎".
