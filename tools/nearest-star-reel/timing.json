@@ -1,0 +1,71 @@
+{
+ "total": 23.092,
+ "lines": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 4.075,
+   "en": "Seventy-three thousand years. That's how far the nearest star is from Earth.",
+   "tr": "73.000 yıl. En yakın yıldız Dünya'dan bu kadar uzak.",
+   "kw": [
+    "73,000",
+    "YEARS"
+   ]
+  },
+  {
+   "i": 1,
+   "start": 4.195,
+   "end": 8.16,
+   "en": "At Voyager 1's speed: sixty-one thousand kilometers per hour.",
+   "tr": "Voyager 1'in hızıyla: saatte 61.000 kilometre.",
+   "kw": [
+    "VOYAGER 1",
+    "61,000 km/h"
+   ]
+  },
+  {
+   "i": 2,
+   "start": 8.28,
+   "end": 10.302,
+   "en": "By car? Forty-six million years.",
+   "tr": "Arabayla mı? 46 milyon yıl.",
+   "kw": [
+    "BY CAR?",
+    "46 MILLION"
+   ]
+  },
+  {
+   "i": 3,
+   "start": 10.422,
+   "end": 16.048,
+   "en": "Our fastest machine ever, Parker Solar Probe, at top speed? About six thousand six hundred.",
+   "tr": "En hızlı makinemiz Parker Güneş Sondası, tam hızda? Yaklaşık 6.600 yıl.",
+   "kw": [
+    "FASTEST EVER",
+    "6,600"
+   ]
+  },
+  {
+   "i": 4,
+   "start": 16.168,
+   "end": 20.437,
+   "en": "But tiny sails pushed by giant lasers could make it in about twenty years.",
+   "tr": "Ama dev lazerlerle itilen minik yelkenler bunu yaklaşık 20 yılda başarabilir.",
+   "kw": [
+    "LASER SAILS",
+    "20 YEARS"
+   ]
+  },
+  {
+   "i": 5,
+   "start": 20.557,
+   "end": 23.092,
+   "en": "None of them are built yet. So for now, it's still",
+   "tr": "Henüz hiçbiri yapılmadı. Yani şimdilik hâlâ…",
+   "kw": [
+    "NOT BUILT",
+    "YET"
+   ]
+  }
+ ]
+}
