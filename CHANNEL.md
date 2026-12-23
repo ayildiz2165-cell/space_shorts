@@ -98,6 +98,15 @@ Every Short is first shown to a small seed audience; YouTube widens distribution
 - **Narrator voice:** Ayhan picked **`am_onyx`** (deep US documentary voice) on 2026-12-22 — use it for long videos at speed ~0.95, lang "en-us". Shorts keep `am_michael` (faster, brighter) unless analytics say otherwise.
 - **ESA/Hubble/Webb imagery (CC BY 4.0, credit "ESA/Webb" or "ESA/Hubble" + listed authors in the description):** STATUS (2026-12-22 18:40): WORKS — all four hosts allowed and tested (e.g. `https://cdn.esawebb.org/archives/images/large/weic2216a.jpg`). Image sizes: `/archives/images/large/<id>.jpg` (~1200–2000 px), `/archives/images/publicationjpg/<id>.jpg` or `/archives/images/original/<id>.tif` for full resolution — use the full-resolution file for 1440p hero shots. Find ids on `https://esawebb.org/images/` and `https://esahubble.org/images/` (each image page lists credit and licence).
 
+## Time budget (2026-12-23 — the first 1440p long video took > 3 h; never again)
+The sandbox has 2 CPU cores and no GPU. A long-video run must finish in **≤ 90 min total** (Shorts ≤ 30 min). Plan the render before starting it:
+- Estimate first: render 30 frames of the busiest scene, time it, multiply. If the full render would take > 40 min, simplify before rendering (fewer layers, more held stills, cheaper effects) — never start a render you can't finish.
+- Blender: max 4 stills per long video (2 per Short), ≤ 32 samples, denoiser on; no Blender animation sequences in long videos.
+- Per-frame work in OpenCV on uint8 (warpAffine for push-ins/parallax, addWeighted, LUT for the grade); glow/bloom at quarter size; grain from a pre-generated loop of 30 noise frames; static layers drawn once. No numpy float math or PIL filters per frame.
+- Render scenes as separate files with 2 parallel ffmpeg/encode processes; `-preset medium` only for the final concat-free master encode of each scene.
+- Commit the script and a progress note to the repo every ~30 min (`render-log.md`), so a stalled run can be diagnosed.
+- If the run is at 75 min without a finished master, ship a shorter, simpler cut (≥ 6 min) rather than nothing, and say so in the final message.
+
 ## Growth targets (ambitious; review weekly)
 | By | Subscribers | Monthly views | Other |
 |---|---|---|---|
