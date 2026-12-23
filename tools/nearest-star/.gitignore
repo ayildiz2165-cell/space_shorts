@@ -1,0 +1,5 @@
+*.wav
+stills/*
+!stills/s_006.38.jpg
+!stills/s_231.00.jpg
+!stills/s_371.00.jpg
