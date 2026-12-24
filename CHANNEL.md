@@ -58,12 +58,12 @@ Every video should feature people created by AI (fictional only): e.g. an astron
 - 1080x1920, 30 fps, 28–45 s, one idea, hook in the first 2 seconds.
 - Script 5–7 short lines (~60–85 words, 22–30 s). NO "follow/subscribe" line at the end — the last line must flow back into the first line so the Short loops (see "Shorts distribution rules").
 - Visuals: procedural cairo animation (reuse drawing helpers from `tools/short01/`, but NOT its fade-in opening or CTA ending — those break the Shorts distribution rules), animated diagram per line, top badge ("SPACE FACT" gold or "AI SKILL" mint), English keyword captions at y≈1375 (key numbers/terms highlighted), Turkish subtitle box from y≈1450 (39 px, ≤2 lines). Nothing in the bottom 350 px or right 150 px.
-- Title: hook ≤ 55 chars + emoji + ` | Türkçe Altyazılı #shorts`. Category 28. made_for_kids false. Description: first line `🇹🇷 Türkçe altyazılı · English narration`, then English hook, one Turkish line, hashtags incl. #türkçealtyazılı #uzay #yapayzeka #bilim. Tags include "türkçe altyazılı" and "turkish subtitles".
+- Title: hook ≤ 60 chars + emoji + ` #shorts` — **English only, no "Türkçe Altyazılı" in the title** (Ayhan 2026-12-24: mixed-language titles confuse YouTube's audience targeting; the Turkish label lives in description line 1). Category 28. made_for_kids false. Description: first line `🇹🇷 Türkçe altyazılı · English narration`, then English hook, one Turkish line, hashtags incl. #türkçealtyazılı #uzay #yapayzeka #bilim. Tags include "türkçe altyazılı" and "turkish subtitles".
 
 ### Long video
 - 1920x1080, 30 fps, 6–9 minutes, 5–7 chapters with title cards, animated diagrams per chapter.
 - Script ~900–1300 words. Turkish subtitles bottom-center (full sentences, ≤2 lines, dark box) — no English captions.
-- Title ends with ` | Türkçe Altyazılı` (keep the hook part ≤ 65 chars). Description: first line `🇹🇷 Türkçe altyazılı · English narration`, English summary, Turkish summary, chapter timestamps, hashtags incl. #türkçealtyazılı; tags include "türkçe altyazılı" and "turkish subtitles".
+- Title: English only, ≤ 65 chars, searched keyword first — **no "Türkçe Altyazılı" in the title** (Ayhan 2026-12-24). Description: first line `🇹🇷 Türkçe altyazılı · English narration`, English summary, Turkish summary, chapter timestamps, hashtags incl. #türkçealtyazılı; tags include "türkçe altyazılı" and "turkish subtitles".
 
 ## Professional production standard (non-negotiable)
 Ayhan expects top-tier, professional videos. Every video must meet all of these:
@@ -149,7 +149,7 @@ _Last review: 2026-12-24 (day 5; 2 videos on 242267. Still hypotheses until ≥ 
 11. **(2026-12-21) Subscriber conversion ~1 sub / 1,000 views.** Name a series in every Short title ("Space Paradox #N") and keep the channel 100 % Space.
 12. **(2026-12-21) Zero comments on ~3,600 views across 6 videos, even with "Would you go? YES/NO" in the Reel caption.** The question must be ON SCREEN in the last 2 s, personal and binary, plus in the description (EN + TR); Ayhan pins it. A mildly debatable claim ("Pluto is a planet again?") beats a neutral one.
 13. **(2026-12-21) Like rate target ≥ 3 % (Venus 1.4 %, AI 0.9 %, neutron 1.6 %).** "Wait, what?" paradox payoffs earn likes; paradox in the title AND the first spoken words.
-14. **Shorts are 22–30 s, seamless loop, no CTA**; never label "Türkçe Altyazılı" unless the file really has Turkish subtitles. Timely, settled hooks 1–3 days before the event: perihelion Jan 3 (~147.1 M km), Venus greatest western elongation Jan 3, Quadrantids peak ~03:25 UTC Jan 4, only supermoon of 2027 Jan 22, annular eclipse Feb 6, Jupiter opposition Feb 11, Mars opposition Feb 19.
+14. **Shorts are 22–30 s, seamless loop, no CTA**; never label Turkish subtitles (description line 1) unless the file really has Turkish subtitles. Timely, settled hooks 1–3 days before the event: perihelion Jan 3 (~147.1 M km), Venus greatest western elongation Jan 3, Quadrantids peak ~03:25 UTC Jan 4, only supermoon of 2027 Jan 22, annular eclipse Feb 6, Jupiter opposition Feb 11, Mars opposition Feb 19.
 15. **Windsor ops:** run analytics after 11:05 Istanbul; Video/traffic/country/retention tables lag 3+ days (on 12-24 they still ended at 12-21); per-video lifetime counters (video_view_count) are current — use them for day-1/2 reads; trial reads only the last 30 days; no on-demand refresh on this plan.
 
 ### Experiments queue
