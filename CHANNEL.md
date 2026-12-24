@@ -267,6 +267,9 @@ _Earlier (still open):_
 - [Space · Short] If the Sun were a basketball, Earth would be a peppercorn ~26 m away (verify numbers).
 - (AI Skills ideas removed 2026-12-22 — series discontinued.)
 
+## Tag rules (2026-12-24)
+15–20 tags per video, in this order: 1) the exact search phrase people type ("what happens if you take your helmet off in space"), 2) the main subject and close variants (neutron star, pulsar, magnetar), 3) related searched questions, 4) broad niche tags (space facts, astronomy, universe, space, science), 5) `shorts` for Shorts, `cosmos tv`, then 2–3 Turkish tags (uzay, bilim, + the subject in Turkish). No "turkish subtitles"/"türkçe altyazılı" tags (they tell YouTube nothing about the topic). Tags help little; title, cover and the first 2 seconds matter far more.
+
 ## Thumbnails (long videos) — every long video gets its own designed cover (Ayhan, 2026-12-21 — non-negotiable)
 Ayhan wants the cover itself to spark curiosity: a **custom-designed thumbnail made for that one video**, never a frame from the video and never the generic template alone. Plan it as part of the video, not as an afterthought.
 1. **Plan the cover at the script stage.** Before writing narration, write down the thumbnail concept next to the title: (a) the one surprising claim/number, (b) one big visual metaphor that shows it (e.g. RAG → a 300-page stack where an AI eye lights up ONE snippet), (c) what the viewer must wonder ("how can it skip 99% and still answer?"). Title and cover must complement each other, not repeat the same words.
