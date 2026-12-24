@@ -1,0 +1,54 @@
+{
+ "total": 26.531,
+ "lines": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 3.226,
+   "en": "Take off your helmet in space, and you have fifteen seconds.",
+   "tr": "Uzayda kaskını çıkarırsan, 15 saniyen var."
+  },
+  {
+   "i": 1,
+   "start": 3.326,
+   "end": 5.925,
+   "en": "You won't explode. Your skin holds you together.",
+   "tr": "Patlamazsın. Derin seni bir arada tutar."
+  },
+  {
+   "i": 2,
+   "start": 6.025,
+   "end": 7.66,
+   "en": "You won't freeze instantly, either.",
+   "tr": "Anında donmazsın da."
+  },
+  {
+   "i": 3,
+   "start": 7.76,
+   "end": 10.634,
+   "en": "But don't hold your breath. That air would tear your lungs.",
+   "tr": "Ama sakın nefesini tutma. O hava ciğerlerini yırtar."
+  },
+  {
+   "i": 4,
+   "start": 10.734,
+   "end": 17.528,
+   "en": "In a NASA test in the sixties, a suit leaked in a vacuum. The man's last memory? The spit boiling on his tongue.",
+   "tr": "1960'larda bir NASA testinde giysi vakumda sızdırdı. Son hatırladığı: dilindeki tükürüğün kaynaması."
+  },
+  {
+   "i": 5,
+   "start": 17.628,
+   "end": 23.709,
+   "en": "Fifteen seconds is how long you stay awake. Get air back within about ninety, and you'd probably live.",
+   "tr": "15 saniye, bilinçli kalabildiğin süre. Yaklaşık 90 saniye içinde havaya kavuşursan büyük ihtimalle yaşarsın."
+  },
+  {
+   "i": 6,
+   "start": 23.809,
+   "end": 26.531,
+   "en": "Any longer, and, well, that's why astronauts never",
+   "tr": "Daha uzun sürerse… işte bu yüzden astronotlar asla—"
+  }
+ ]
+}
