@@ -1,0 +1,54 @@
+{
+ "total": 24.426,
+ "lines": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 2.691,
+   "en": "Six months in space, and you can't even stand up.",
+   "tr": "Uzayda altı ay kal, ayağa bile kalkamazsın."
+  },
+  {
+   "i": 1,
+   "start": 2.791,
+   "end": 5.704,
+   "en": "Your bones lose up to one and a half percent every month.",
+   "tr": "Kemiklerin her ay yüzde 1,5'e kadar yoğunluk kaybeder."
+  },
+  {
+   "i": 2,
+   "start": 5.804,
+   "end": 9.455,
+   "en": "Six months up there is almost twenty years of bone loss on Earth.",
+   "tr": "Orada altı ay, Dünya'da neredeyse 20 yıllık kemik kaybı demek."
+  },
+  {
+   "i": 3,
+   "start": 9.555,
+   "end": 15.133,
+   "en": "Your blood volume shrinks about fifteen percent. Stand up, and it sinks into your legs. You could faint.",
+   "tr": "Kan hacmin yaklaşık yüzde 15 azalır. Ayağa kalkınca kan bacaklarına çöker; bayılabilirsin."
+  },
+  {
+   "i": 4,
+   "start": 15.233,
+   "end": 17.411,
+   "en": "But the real reason is inside your ear.",
+   "tr": "Ama asıl sebep kulağının içinde."
+  },
+  {
+   "i": 5,
+   "start": 17.511,
+   "end": 21.763,
+   "en": "Your inner ear stopped feeling gravity. Your brain forgot which way is down.",
+   "tr": "İç kulağın yerçekimini hissetmeyi bıraktı. Beynin aşağının neresi olduğunu unuttu."
+  },
+  {
+   "i": 6,
+   "start": 21.863,
+   "end": 24.426,
+   "en": "That's why astronauts get carried to a chair, because",
+   "tr": "İşte bu yüzden astronotlar sandalyeye taşınır, çünkü…"
+  }
+ ]
+}
