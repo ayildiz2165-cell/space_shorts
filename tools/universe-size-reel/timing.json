@@ -1,0 +1,71 @@
+{
+ "total": 22.478,
+ "lines": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 3.819,
+   "en": "Ninety-four percent of the galaxies you can see, you can never reach.",
+   "tr": "Görebildiğin galaksilerin yüzde 94'üne asla ulaşamazsın.",
+   "kw": [
+    "94%",
+    "NEVER REACH"
+   ]
+  },
+  {
+   "i": 1,
+   "start": 4.069,
+   "end": 7.701,
+   "en": "A grain of sand held up to the sky hides thousands of galaxies.",
+   "tr": "Gökyüzüne tuttuğun bir kum tanesi binlerce galaksiyi saklar.",
+   "kw": [
+    "GRAIN OF SAND",
+    "1,000s"
+   ]
+  },
+  {
+   "i": 2,
+   "start": 7.951,
+   "end": 11.362,
+   "en": "The part we can see is ninety-three billion light-years wide.",
+   "tr": "Görebildiğimiz kısım 93 milyar ışık-yılı genişliğinde.",
+   "kw": [
+    "WE CAN SEE",
+    "93 BILLION"
+   ]
+  },
+  {
+   "i": 3,
+   "start": 11.612,
+   "end": 14.182,
+   "en": "But space keeps stretching, faster and faster.",
+   "tr": "Ama uzay giderek daha hızlı genişliyor.",
+   "kw": [
+    "SPACE",
+    "STRETCHES"
+   ]
+  },
+  {
+   "i": 4,
+   "start": 14.432,
+   "end": 18.119,
+   "en": "Past eighteen billion light-years, even light could never get there.",
+   "tr": "18 milyar ışık-yılının ötesine ışık bile asla varamaz.",
+   "kw": [
+    "18 BILLION",
+    "OUT OF REACH"
+   ]
+  },
+  {
+   "i": 5,
+   "start": 18.369,
+   "end": 22.478,
+   "en": "And every year, a hundred and sixty billion more stars slip away. So",
+   "tr": "Ve her yıl 160 milyar yıldız daha uzaklaşıyor. Yani…",
+   "kw": [
+    "EVERY YEAR",
+    "160 BILLION"
+   ]
+  }
+ ]
+}
