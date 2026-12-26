@@ -1,0 +1,715 @@
+{
+ "total": 396.462,
+ "chapters": [
+  {
+   "ch": 1,
+   "start": 34.49
+  },
+  {
+   "ch": 2,
+   "start": 81.781
+  },
+  {
+   "ch": 3,
+   "start": 135.587
+  },
+  {
+   "ch": 4,
+   "start": 202.499
+  },
+  {
+   "ch": 5,
+   "start": 270.773
+  },
+  {
+   "ch": 6,
+   "start": 332.685
+  }
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "ch": 0,
+   "scene": "sand",
+   "start": 0.35,
+   "end": 3.909,
+   "en": "Hold a grain of sand at arm's length, up against the night sky.",
+   "tr": "Bir kum tanesini kolunu uzatıp gece gökyüzüne doğru tut."
+  },
+  {
+   "i": 1,
+   "ch": 0,
+   "scene": "sand",
+   "start": 4.46,
+   "end": 7.315,
+   "en": "That tiny patch of darkness is not empty.",
+   "tr": "O minicik karanlık parça boş değil."
+  },
+  {
+   "i": 2,
+   "ch": 0,
+   "scene": "deep",
+   "start": 7.865,
+   "end": 13.441,
+   "en": "When the James Webb Space Telescope stared at a patch that size, it found thousands of galaxies.",
+   "tr": "James Webb Uzay Teleskobu o büyüklükte bir parçaya baktığında binlerce galaksi buldu."
+  },
+  {
+   "i": 3,
+   "ch": 0,
+   "scene": "deep",
+   "start": 14.242,
+   "end": 16.6,
+   "en": "Each one holding billions of stars.",
+   "tr": "Her biri milyarlarca yıldız barındırıyor."
+  },
+  {
+   "i": 4,
+   "ch": 0,
+   "scene": "hill",
+   "start": 17.15,
+   "end": 19.426,
+   "en": "So how big is the universe, really?",
+   "tr": "Peki evren gerçekten ne kadar büyük?"
+  },
+  {
+   "i": 5,
+   "ch": 0,
+   "scene": "hill",
+   "start": 19.976,
+   "end": 22.862,
+   "en": "And does space ever end, or does it go on forever?",
+   "tr": "Ve uzayın bir sonu var mı, yoksa sonsuza dek mi sürüyor?"
+  },
+  {
+   "i": 6,
+   "ch": 0,
+   "scene": "hill",
+   "start": 23.412,
+   "end": 28.016,
+   "en": "Stay to the last chapter, because the real answer is stranger than either option.",
+   "tr": "Son bölüme kadar kal, çünkü gerçek cevap iki seçenekten de tuhaf."
+  },
+  {
+   "i": 7,
+   "ch": 0,
+   "scene": "hill",
+   "start": 28.816,
+   "end": 33.69,
+   "en": "Today we'll zoom out, step by step, from your street to the edge of everything we can see.",
+   "tr": "Bugün adım adım uzaklaşacağız: sokağından, görebildiğimiz her şeyin sınırına kadar."
+  },
+  {
+   "i": 8,
+   "ch": 1,
+   "scene": "earth",
+   "start": 38.09,
+   "end": 40.479,
+   "en": "Let's start with something you know: Earth.",
+   "tr": "Bildiğin bir şeyle başlayalım: Dünya."
+  },
+  {
+   "i": 9,
+   "ch": 1,
+   "scene": "earth",
+   "start": 41.029,
+   "end": 44.283,
+   "en": "It's about twelve thousand seven hundred kilometres wide.",
+   "tr": "Dünya yaklaşık 12.700 kilometre genişliğinde."
+  },
+  {
+   "i": 10,
+   "ch": 1,
+   "scene": "earth",
+   "start": 44.833,
+   "end": 48.805,
+   "en": "A beam of light could circle it seven and a half times in a single second.",
+   "tr": "Bir ışık demeti onun etrafını tek bir saniyede yedi buçuk kez dolaşabilir."
+  },
+  {
+   "i": 11,
+   "ch": 1,
+   "scene": "earth",
+   "start": 49.605,
+   "end": 53.157,
+   "en": "Light is the fastest thing there is, so we'll use it as our ruler.",
+   "tr": "Işık var olan en hızlı şey, bu yüzden onu cetvelimiz yapacağız."
+  },
+  {
+   "i": 12,
+   "ch": 1,
+   "scene": "earth",
+   "start": 53.707,
+   "end": 56.301,
+   "en": "The Moon is just over one light-second away.",
+   "tr": "Ay, bir ışık-saniyesinden biraz daha uzakta."
+  },
+  {
+   "i": 13,
+   "ch": 1,
+   "scene": "sunline",
+   "start": 56.851,
+   "end": 59.492,
+   "en": "Sunlight takes about eight minutes to reach you.",
+   "tr": "Güneş ışığının sana ulaşması yaklaşık sekiz dakika sürer."
+  },
+  {
+   "i": 14,
+   "ch": 1,
+   "scene": "sunline",
+   "start": 60.042,
+   "end": 62.326,
+   "en": "So the Sun is eight light-minutes away.",
+   "tr": "Yani Güneş sekiz ışık-dakikası uzakta."
+  },
+  {
+   "i": 15,
+   "ch": 1,
+   "scene": "sunline",
+   "start": 62.876,
+   "end": 66.191,
+   "en": "The nearest other star is more than four light-years away.",
+   "tr": "Bize en yakın diğer yıldız dört ışık-yılından daha uzakta."
+  },
+  {
+   "i": 16,
+   "ch": 1,
+   "scene": "sunline",
+   "start": 66.741,
+   "end": 70.068,
+   "en": "At Voyager's speed, that's more than seventy thousand years.",
+   "tr": "Voyager'ın hızıyla bu, yetmiş bin yıldan fazla sürer."
+  },
+  {
+   "i": 17,
+   "ch": 1,
+   "scene": "sunline",
+   "start": 70.618,
+   "end": 78.567,
+   "en": "Voyager 1 is the most distant object humans have ever built, and after almost fifty years it has only just reached one light-day from home.",
+   "tr": "Voyager 1 insanlığın yaptığı en uzak cisim; neredeyse elli yıl sonra evden ancak bir ışık-günü uzağa varabildi."
+  },
+  {
+   "i": 18,
+   "ch": 1,
+   "scene": "sunline",
+   "start": 79.367,
+   "end": 81.231,
+   "en": "And that's just next door.",
+   "tr": "Ve bu sadece yan komşumuz."
+  },
+  {
+   "i": 19,
+   "ch": 2,
+   "scene": "milky",
+   "start": 85.381,
+   "end": 90.604,
+   "en": "The Sun is one of somewhere between one hundred and four hundred billion stars in the Milky Way.",
+   "tr": "Güneş, Samanyolu'ndaki yüz ile dört yüz milyar arası yıldızdan sadece biri."
+  },
+  {
+   "i": 20,
+   "ch": 2,
+   "scene": "milky",
+   "start": 91.404,
+   "end": 95.779,
+   "en": "Our galaxy is a spinning disc about one hundred thousand light-years across.",
+   "tr": "Galaksimiz yaklaşık yüz bin ışık-yılı genişliğinde, dönen bir disk."
+  },
+  {
+   "i": 21,
+   "ch": 2,
+   "scene": "milky",
+   "start": 96.579,
+   "end": 100.311,
+   "en": "Crossing it at the speed of light would take one hundred thousand years.",
+   "tr": "Onu ışık hızıyla geçmek yüz bin yıl sürerdi."
+  },
+  {
+   "i": 22,
+   "ch": 2,
+   "scene": "coin",
+   "start": 101.111,
+   "end": 105.752,
+   "en": "Now shrink the whole Solar System, out to Neptune, down to the size of a coin.",
+   "tr": "Şimdi bütün Güneş Sistemi'ni, Neptün'e kadar, bir bozuk para boyutuna küçült."
+  },
+  {
+   "i": 23,
+   "ch": 2,
+   "scene": "coin",
+   "start": 106.552,
+   "end": 110.975,
+   "en": "On that scale, the Milky Way would still be wider than Türkiye, from end to end.",
+   "tr": "O ölçekte bile Samanyolu, Türkiye'nin bir ucundan öbür ucuna olan mesafeden daha geniş olurdu."
+  },
+  {
+   "i": 24,
+   "ch": 2,
+   "scene": "coin",
+   "start": 111.775,
+   "end": 114.898,
+   "en": "And the nearest star would sit about a football pitch away.",
+   "tr": "En yakın yıldız ise yaklaşık bir futbol sahası ötede olurdu."
+  },
+  {
+   "i": 25,
+   "ch": 2,
+   "scene": "milky2",
+   "start": 115.448,
+   "end": 119.127,
+   "en": "And we live in a quiet suburb, about halfway out from the centre.",
+   "tr": "Biz de merkezden yaklaşık yarı yolda, sakin bir banliyöde yaşıyoruz."
+  },
+  {
+   "i": 26,
+   "ch": 2,
+   "scene": "milky2",
+   "start": 119.677,
+   "end": 123.585,
+   "en": "For centuries, people thought this galaxy was the entire universe.",
+   "tr": "Yüzyıllarca insanlar bu galaksinin evrenin tamamı olduğunu düşündü."
+  },
+  {
+   "i": 27,
+   "ch": 2,
+   "scene": "milky2",
+   "start": 124.135,
+   "end": 130.121,
+   "en": "Then, in the nineteen-twenties, Edwin Hubble showed that some fuzzy smudges in the sky were other galaxies.",
+   "tr": "Sonra 1920'lerde Edwin Hubble, gökteki bazı bulanık lekelerin başka galaksiler olduğunu gösterdi."
+  },
+  {
+   "i": 28,
+   "ch": 2,
+   "scene": "recap2",
+   "start": 130.921,
+   "end": 135.037,
+   "en": "So far: Earth, a dot. The Sun, one star. Our galaxy, one island.",
+   "tr": "Şimdiye kadar: Dünya bir nokta. Güneş tek bir yıldız. Galaksimiz tek bir ada."
+  },
+  {
+   "i": 29,
+   "ch": 3,
+   "scene": "andromeda",
+   "start": 139.187,
+   "end": 144.125,
+   "en": "The nearest big galaxy, Andromeda, is about two and a half million light-years away.",
+   "tr": "En yakın büyük galaksi Andromeda, yaklaşık iki buçuk milyon ışık-yılı uzakta."
+  },
+  {
+   "i": 30,
+   "ch": 3,
+   "scene": "andromeda",
+   "start": 144.925,
+   "end": 149.114,
+   "en": "The light you see from it tonight left long before modern humans existed.",
+   "tr": "Bu gece ondan gördüğün ışık, modern insanlar ortaya çıkmadan çok önce yola çıktı."
+  },
+  {
+   "i": 31,
+   "ch": 3,
+   "scene": "andromeda",
+   "start": 149.914,
+   "end": 157.92,
+   "en": "It is moving towards us, and in several billion years the two galaxies might collide, though recent studies put the odds at about fifty-fifty.",
+   "tr": "Andromeda bize doğru geliyor; birkaç milyar yıl içinde iki galaksi çarpışabilir, ama yeni çalışmalar ihtimali yarı yarıya görüyor."
+  },
+  {
+   "i": 32,
+   "ch": 3,
+   "scene": "web",
+   "start": 158.72,
+   "end": 164.605,
+   "en": "Andromeda and the Milky Way belong to a small group, which is part of a giant structure called Laniakea.",
+   "tr": "Andromeda ve Samanyolu küçük bir gruba ait; o grup da Laniakea adlı devasa bir yapının parçası."
+  },
+  {
+   "i": 33,
+   "ch": 3,
+   "scene": "web",
+   "start": 165.405,
+   "end": 168.335,
+   "en": "Laniakea means immense heaven in Hawaiian.",
+   "tr": "Laniakea, Hawaii dilinde 'uçsuz bucaksız gök' demek."
+  },
+  {
+   "i": 34,
+   "ch": 3,
+   "scene": "web",
+   "start": 168.885,
+   "end": 174.514,
+   "en": "It is about five hundred million light-years wide and holds around one hundred thousand galaxies.",
+   "tr": "Yaklaşık beş yüz milyon ışık-yılı genişliğinde ve yüz bin kadar galaksi barındırıyor."
+  },
+  {
+   "i": 35,
+   "ch": 3,
+   "scene": "web",
+   "start": 175.314,
+   "end": 179.412,
+   "en": "And even that is just one thread in a vast cosmic web of galaxies.",
+   "tr": "Ve o bile, galaksilerden örülü dev bir kozmik ağın yalnızca bir ipliği."
+  },
+  {
+   "i": 36,
+   "ch": 3,
+   "scene": "count",
+   "start": 179.962,
+   "end": 182.572,
+   "en": "So how many galaxies are out there in total?",
+   "tr": "Peki toplamda kaç galaksi var?"
+  },
+  {
+   "i": 37,
+   "ch": 3,
+   "scene": "count",
+   "start": 183.122,
+   "end": 186.885,
+   "en": "Estimates range from a few hundred billion to about two trillion.",
+   "tr": "Tahminler birkaç yüz milyardan iki trilyona kadar uzanıyor."
+  },
+  {
+   "i": 38,
+   "ch": 3,
+   "scene": "count",
+   "start": 187.435,
+   "end": 192.856,
+   "en": "If you counted one galaxy every second, two trillion would take you more than sixty thousand years.",
+   "tr": "Her saniye bir galaksi saysan, iki trilyonu saymak altmış bin yıldan uzun sürerdi."
+  },
+  {
+   "i": 39,
+   "ch": 3,
+   "scene": "count",
+   "start": 193.656,
+   "end": 198.312,
+   "en": "Remember that grain of sand? Almost every speck in Webb's picture is a galaxy.",
+   "tr": "O kum tanesini hatırlıyor musun? Webb'in fotoğrafındaki neredeyse her zerre bir galaksi."
+  },
+  {
+   "i": 40,
+   "ch": 3,
+   "scene": "count",
+   "start": 199.112,
+   "end": 201.949,
+   "en": "And yet, there is a limit to how far we can see.",
+   "tr": "Yine de ne kadar uzağı görebileceğimizin bir sınırı var."
+  },
+  {
+   "i": 41,
+   "ch": 4,
+   "scene": "age",
+   "start": 206.099,
+   "end": 209.483,
+   "en": "The universe is about thirteen point eight billion years old.",
+   "tr": "Evren yaklaşık 13,8 milyar yaşında."
+  },
+  {
+   "i": 42,
+   "ch": 4,
+   "scene": "age",
+   "start": 210.033,
+   "end": 214.824,
+   "en": "Light from the most distant galaxies has been travelling for almost that entire time.",
+   "tr": "En uzak galaksilerden gelen ışık neredeyse bu sürenin tamamı boyunca yol aldı."
+  },
+  {
+   "i": 43,
+   "ch": 4,
+   "scene": "age",
+   "start": 215.624,
+   "end": 220.431,
+   "en": "So you might guess we can see thirteen point eight billion light-years in every direction.",
+   "tr": "Bu yüzden her yöne 13,8 milyar ışık-yılı uzağı görebildiğimizi sanabilirsin."
+  },
+  {
+   "i": 44,
+   "ch": 4,
+   "scene": "age",
+   "start": 221.231,
+   "end": 224.993,
+   "en": "But space has been stretching the whole time that light was travelling.",
+   "tr": "Ama o ışık yol alırken uzay da durmadan genişliyordu."
+  },
+  {
+   "i": 45,
+   "ch": 4,
+   "scene": "balloon",
+   "start": 225.793,
+   "end": 229.757,
+   "en": "Imagine an ant walking across a balloon that someone keeps inflating.",
+   "tr": "Birinin durmadan şişirdiği bir balonun üzerinde yürüyen bir karınca düşün."
+  },
+  {
+   "i": 46,
+   "ch": 4,
+   "scene": "balloon",
+   "start": 230.307,
+   "end": 234.829,
+   "en": "When it arrives, its starting point is much farther away than the distance it walked.",
+   "tr": "Karınca vardığında, başladığı nokta yürüdüğü mesafeden çok daha uzakta kalmıştır."
+  },
+  {
+   "i": 47,
+   "ch": 4,
+   "scene": "sphere",
+   "start": 235.629,
+   "end": 241.022,
+   "en": "That's why the most distant matter we can see is now about forty-six billion light-years away.",
+   "tr": "Bu yüzden görebildiğimiz en uzak madde şu an yaklaşık kırk altı milyar ışık-yılı uzakta."
+  },
+  {
+   "i": 48,
+   "ch": 4,
+   "scene": "sphere",
+   "start": 241.822,
+   "end": 243.411,
+   "en": "In every direction.",
+   "tr": "Her yönde."
+  },
+  {
+   "i": 49,
+   "ch": 4,
+   "scene": "sphere",
+   "start": 243.961,
+   "end": 250.085,
+   "en": "So the observable universe is a sphere about ninety-three billion light-years across, with you at the centre.",
+   "tr": "Yani gözlemlenebilir evren, merkezinde senin olduğun, yaklaşık 93 milyar ışık-yılı çapında bir küre."
+  },
+  {
+   "i": 50,
+   "ch": 4,
+   "scene": "cmb",
+   "start": 250.885,
+   "end": 256.803,
+   "en": "Its edge is not a wall. It's the oldest light there is, a faint glow from when the universe was a hot fog.",
+   "tr": "Sınırı bir duvar değil. Var olan en eski ışık: evrenin sıcak bir sis olduğu zamandan kalan sönük bir parıltı."
+  },
+  {
+   "i": 51,
+   "ch": 4,
+   "scene": "cmb",
+   "start": 257.603,
+   "end": 261.763,
+   "en": "We call it the cosmic microwave background, and we cannot see past it.",
+   "tr": "Buna kozmik mikrodalga arka plan diyoruz ve onun ötesini göremiyoruz."
+  },
+  {
+   "i": 52,
+   "ch": 4,
+   "scene": "cmb",
+   "start": 262.313,
+   "end": 269.973,
+   "en": "It was released about three hundred and eighty thousand years after the Big Bang, and today it is less than three degrees above absolute zero.",
+   "tr": "Büyük Patlama'dan yaklaşık 380 bin yıl sonra serbest kaldı ve bugün mutlak sıfırın üç dereceden az üstünde."
+  },
+  {
+   "i": 53,
+   "ch": 5,
+   "scene": "horizon",
+   "start": 274.373,
+   "end": 277.696,
+   "en": "Here's the thing: you're at the centre only because everyone is.",
+   "tr": "İşin aslı şu: merkezdesin, çünkü herkes kendi merkezinde."
+  },
+  {
+   "i": 54,
+   "ch": 5,
+   "scene": "horizon",
+   "start": 278.246,
+   "end": 283.228,
+   "en": "Someone in a galaxy far away has their own observable universe, centred on them.",
+   "tr": "Çok uzak bir galaksideki biri de, kendini merkez alan kendi gözlemlenebilir evrenine sahip."
+  },
+  {
+   "i": 55,
+   "ch": 5,
+   "scene": "horizon",
+   "start": 284.028,
+   "end": 288.846,
+   "en": "Like a ship at sea, we only see as far as our horizon. The ocean doesn't stop there.",
+   "tr": "Denizdeki bir gemi gibi, yalnızca ufkumuza kadar görürüz. Ama okyanus orada bitmez."
+  },
+  {
+   "i": 56,
+   "ch": 5,
+   "scene": "x250",
+   "start": 289.646,
+   "end": 294.512,
+   "en": "Measurements show that space is almost perfectly flat, to within a fraction of a percent.",
+   "tr": "Ölçümler uzayın neredeyse kusursuz biçimde düz olduğunu, binde birkaç hassasiyetle gösteriyor."
+  },
+  {
+   "i": 57,
+   "ch": 5,
+   "scene": "x250",
+   "start": 295.312,
+   "end": 302.511,
+   "en": "One study used that to estimate that the whole universe is at least two hundred and fifty times larger than the part we can see.",
+   "tr": "Bir çalışma buna dayanarak evrenin tamamının, görebildiğimiz kısımdan en az 250 kat büyük olduğunu hesapladı."
+  },
+  {
+   "i": 58,
+   "ch": 5,
+   "scene": "x250",
+   "start": 303.311,
+   "end": 305.277,
+   "en": "And it could be much bigger than that.",
+   "tr": "Ve bundan çok daha büyük olabilir."
+  },
+  {
+   "i": 59,
+   "ch": 5,
+   "scene": "reach",
+   "start": 305.827,
+   "end": 310.176,
+   "en": "Now the twist. Because the expansion is speeding up, we are losing parts of it.",
+   "tr": "Şimdi işin şaşırtıcı kısmı: genişleme hızlandığı için evrenin parçalarını kaybediyoruz."
+  },
+  {
+   "i": 60,
+   "ch": 5,
+   "scene": "reach",
+   "start": 310.976,
+   "end": 315.488,
+   "en": "Galaxies more than about eighteen billion light-years away are out of reach forever.",
+   "tr": "Yaklaşık 18 milyar ışık-yılından uzaktaki galaksilere sonsuza dek ulaşılamaz."
+  },
+  {
+   "i": 61,
+   "ch": 5,
+   "scene": "reach",
+   "start": 316.288,
+   "end": 320.503,
+   "en": "We still see their old light, but a message we send today would never arrive.",
+   "tr": "Eski ışıklarını hâlâ görüyoruz, ama bugün göndereceğimiz bir mesaj onlara asla ulaşmaz."
+  },
+  {
+   "i": 62,
+   "ch": 5,
+   "scene": "reach",
+   "start": 321.303,
+   "end": 327.259,
+   "en": "Even at the speed of light, you could never get there. That's about ninety-four percent of the galaxies we can see.",
+   "tr": "Işık hızıyla bile oraya asla varamazsın. Bu, görebildiğimiz galaksilerin yaklaşık yüzde 94'ü."
+  },
+  {
+   "i": 63,
+   "ch": 5,
+   "scene": "reach",
+   "start": 328.059,
+   "end": 331.885,
+   "en": "We can see a huge bubble, but we can only ever reach a small part of it.",
+   "tr": "Dev bir baloncuğu görebiliyoruz, ama yalnızca küçük bir kısmına ulaşabiliriz."
+  },
+  {
+   "i": 64,
+   "ch": 6,
+   "scene": "answer",
+   "start": 336.285,
+   "end": 338.757,
+   "en": "So, back to the question from the start.",
+   "tr": "O halde baştaki soruya dönelim."
+  },
+  {
+   "i": 65,
+   "ch": 6,
+   "scene": "answer",
+   "start": 339.307,
+   "end": 342.221,
+   "en": "Does space ever end? Honestly, no one knows yet.",
+   "tr": "Uzayın bir sonu var mı? Dürüst olmak gerekirse, henüz kimse bilmiyor."
+  },
+  {
+   "i": 66,
+   "ch": 6,
+   "scene": "answer",
+   "start": 342.771,
+   "end": 346.076,
+   "en": "But here's what we do know: it has no edge you could fly to.",
+   "tr": "Ama şunu biliyoruz: uçarak varabileceğin bir kenarı yok."
+  },
+  {
+   "i": 67,
+   "ch": 6,
+   "scene": "shapes",
+   "start": 346.626,
+   "end": 353.896,
+   "en": "Either it's infinite and goes on forever, or it's finite but curves back on itself, like the surface of a ball, with no edge at all.",
+   "tr": "Ya sonsuz ve sonsuza dek sürüyor, ya da sonlu ama bir topun yüzeyi gibi kendi üzerine kıvrılıyor; hiç kenarı olmadan."
+  },
+  {
+   "i": 68,
+   "ch": 6,
+   "scene": "shapes",
+   "start": 354.696,
+   "end": 357.877,
+   "en": "Either way, there is no outside where the universe stops.",
+   "tr": "Her iki durumda da evrenin bittiği bir 'dışarısı' yok."
+  },
+  {
+   "i": 69,
+   "ch": 6,
+   "scene": "shapes",
+   "start": 358.427,
+   "end": 362.731,
+   "en": "Scientists are still measuring the shape of space to find out which one is true.",
+   "tr": "Bilim insanları hangisinin doğru olduğunu bulmak için uzayın şeklini hâlâ ölçüyor."
+  },
+  {
+   "i": 70,
+   "ch": 6,
+   "scene": "goodbye",
+   "start": 363.531,
+   "end": 369.66,
+   "en": "And every year, another galaxy's worth of stars, about one hundred and sixty billion, slips beyond our reach.",
+   "tr": "Ve her yıl bir galaksi dolusu yıldız, yaklaşık 160 milyar tane, erişimimizin ötesine kayıyor."
+  },
+  {
+   "i": 71,
+   "ch": 6,
+   "scene": "goodbye",
+   "start": 370.46,
+   "end": 376.511,
+   "en": "In the very distant future, astronomers here might see nothing but their own galaxy against a dark sky.",
+   "tr": "Çok uzak bir gelecekte buradaki gökbilimciler, karanlık bir gökte kendi galaksilerinden başka bir şey göremeyebilir."
+  },
+  {
+   "i": 72,
+   "ch": 6,
+   "scene": "goodbye",
+   "start": 377.311,
+   "end": 381.299,
+   "en": "So look up tonight. You're seeing a universe that is slowly saying goodbye.",
+   "tr": "O yüzden bu gece gökyüzüne bak. Yavaşça veda eden bir evreni görüyorsun."
+  },
+  {
+   "i": 73,
+   "ch": 6,
+   "scene": "question",
+   "start": 382.099,
+   "end": 385.931,
+   "en": "Do you think space goes on forever? Tell me yes or no in the comments.",
+   "tr": "Sence uzay sonsuza dek sürüyor mu? Yorumlara evet ya da hayır yaz."
+  },
+  {
+   "i": 74,
+   "ch": 6,
+   "scene": "teaser",
+   "start": 386.481,
+   "end": 390.618,
+   "en": "Next, we'll fall into a black hole, and find out what really happens to you.",
+   "tr": "Sırada bir kara deliğe düşmek ve sana gerçekte ne olacağını öğrenmek var."
+  },
+  {
+   "i": 75,
+   "ch": 6,
+   "scene": "teaser",
+   "start": 391.418,
+   "end": 393.412,
+   "en": "Subscribe, so you don't miss it.",
+   "tr": "Kaçırmamak için abone ol."
+  }
+ ]
+}
