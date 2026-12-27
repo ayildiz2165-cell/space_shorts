@@ -1,0 +1,82 @@
+{
+ "total": 24.505,
+ "lines": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 2.995,
+   "tr": "Ay, her yıl senden üç virgül sekiz santim kaçıyor.",
+   "cap": [
+    "AY KAÇIYOR",
+    "3,8 CM / YIL"
+   ],
+   "en": "The Moon runs away from you 3.8 cm every year."
+  },
+  {
+   "i": 1,
+   "start": 3.115,
+   "end": 4.743,
+   "tr": "Tam tırnağının uzadığı hızda.",
+   "cap": [
+    "TIRNAĞIN",
+    "KADAR HIZLI"
+   ],
+   "en": "Exactly as fast as your fingernails grow."
+  },
+  {
+   "i": 2,
+   "start": 4.863,
+   "end": 8.576,
+   "tr": "Astronotlar Ay'a ayna bıraktı. Lazerle hâlâ ölçüyoruz.",
+   "cap": [
+    "AYNA",
+    "+ LAZER"
+   ],
+   "en": "Astronauts left mirrors on the Moon. We still measure it with lasers."
+  },
+  {
+   "i": 3,
+   "start": 8.696,
+   "end": 12.248,
+   "tr": "Bin dokuz yüz altmış dokuzdan beri, yaklaşık iki metre uzaklaştı.",
+   "cap": [
+    "1969'DAN BERİ",
+    "+2 METRE"
+   ],
+   "en": "Since 1969 it has drifted about two meters farther away."
+  },
+  {
+   "i": 4,
+   "start": 12.368,
+   "end": 17.369,
+   "tr": "Bir virgül dört milyar yıl önce Ay daha yakındı. Bir gün, sadece on sekiz saatti.",
+   "cap": [
+    "1,4 MİLYAR YIL",
+    "GÜN = 18 SAAT"
+   ],
+   "en": "1.4 billion years ago the Moon was closer. A day lasted just 18 hours."
+  },
+  {
+   "i": 5,
+   "start": 17.489,
+   "end": 22.934,
+   "tr": "Peki Ay bizi terk edecek mi? Hayır. Ondan önce Güneş şişip, ikimizi de yutacak.",
+   "cap": [
+    "TERK EDER Mİ?",
+    "HAYIR"
+   ],
+   "en": "So will the Moon ever leave us? No. The Sun will swell and swallow us both first."
+  },
+  {
+   "i": 6,
+   "start": 23.054,
+   "end": 24.505,
+   "tr": "Ama o güne kadar, her yıl...",
+   "cap": [
+    "O GÜNE",
+    "KADAR…"
+   ],
+   "en": "But until that day, every year…"
+  }
+ ]
+}
