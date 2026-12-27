@@ -4,7 +4,7 @@ This file drives every scheduled production run. Read it fully before making a v
 
 ## Channel
 - Brand: **Cosmos & Code** — space wonders & AI skills. (YouTube display name: "CosmosAndCode".)
-- Narration language: **English**. On-screen subtitles: **Turkish** (every video, every line). Shorts also keep big English keyword captions above the Turkish line.
+- Narration language: **mostly Turkish since 2026-12-27** (see the weekly language plan: Shorts 3 TR + 2 EN, long 1 TR + 1 EN). Turkish videos: Turkish voice + ENGLISH subtitles; English videos: English voice + Turkish subtitles. Every line is always subtitled.
 - **YouTube account (Windsor.ai, connector `youtube`): `242267`.** Channel: https://www.youtube.com/channel/UC4uaES0J5-PDlKVVRmzr5Cg (display name "Cosmos TV" since 2026-12-21, formerly "Video Arena TV"; 4,500 subscribers inherited from an old Survivor TV channel; moved here 2026-12-21. Ayhan removed all old Survivor videos himself (confirmed 2026-12-22), so the channel starts from 0 public videos; Windsor on 2026-12-22: view_count 2,886, video_count 0, last-30-day views ~1–20/day, 100 % Türkiye). Always pass `accounts: ["242267"]` to get_data and `account: "242267"` to every write.
 - Retired channel (do NOT upload): account `231619`, https://www.youtube.com/channel/UCCJb4P4MoM8EObGZZrTBFig (first 3 videos live there). Account `242257` is an empty duplicate — ignore.
 - Instagram account (Windsor.ai, connector `instagram`): `17841463785247888` — handle **@cosmostvzyx** (display name "Cosmos Tv", Creator; confirmed by Ayhan + Windsor 2026-12-25 — the old "@cosmosandcode" in captions was WRONG and sent viewers to another account; never write @cosmosandcode). Connected 2026-12-20; Ayhan asked for every Short to be shared there as a Reel.
@@ -15,24 +15,28 @@ This file drives every scheduled production run. Read it fully before making a v
 - **privacy_status: public**  (Ayhan approved public publishing on 2026-12-20.)
 - Windsor plan limit: **1 YouTube upload per day** (resets midnight Pacific = 11:00 Istanbul). Never try a second upload the same day.
 
-## Weekly schedule (one upload per day) — changed by Ayhan 2026-12-23: MORE SHORTS (5 Shorts + 2 long), SPACE ONLY
-Reason: almost all views come from the Shorts feed; long videos get ~0 browse traffic until search builds up.
-| Day | Format | Series |
-|---|---|---|
-| Mon | Short | Space |
-| Tue | Short | Space |
-| Wed | Long video (+ Instagram Reel cut) | Space |
-| Thu | Short | Space |
-| Fri | Short | Space |
-| Sat | Long video (+ Instagram Reel cut) | Space |
-| Sun | **Short — Turkish narration test** (see below) | Space |
-Scheduled tasks: Shorts run Sun/Mon/Tue/Thu/Fri 14:47, long videos Wed/Sat 13:23 (Istanbul).
+## Weekly schedule (one upload per day) — LANGUAGE PLAN changed by Ayhan 2026-12-27: MAJORITY TURKISH
+Ayhan 2026-12-27: the first Turkish-narration Short (12-27) got more views than the English ones on BOTH YouTube and Instagram → from now on most videos are Turkish-narrated with ENGLISH subtitles. Per week: **Shorts 3 Turkish + 2 English; long videos 1 Turkish + 1 English.** (Space only, 5 Shorts + 2 long, as decided 2026-12-23.)
+| Day | Format | Language | Series |
+|---|---|---|---|
+| Sun | Short | **TÜRKÇE** (Turkish voice, English subtitles) | Space |
+| Mon | Short | English (English voice, Turkish subtitles) | Space |
+| Tue | Short | **TÜRKÇE** | Space |
+| Wed | Long video (+ Instagram Reel cut) | English (keeps the English teaser chain: universe → black hole) | Space |
+| Thu | Short | English | Space |
+| Fri | Short | **TÜRKÇE** | Space |
+| Sat | Long video (+ Instagram Reel cut) | **TÜRKÇE** (first one 2027-01-02) | Space |
+Scheduled tasks: Shorts run Sun/Mon/Tue/Thu/Fri 14:47, long videos Wed/Sat 13:23 (Istanbul). Each run checks today's weekday in Istanbul against this table to pick the language.
+- **Turkish videos (Shorts and long):** Turkish narration (Piper `tr_TR-dfki-medium`, see below), big keyword captions in Turkish (Shorts), subtitle box in **ENGLISH** (translation of every line), Turkish title, description line 1 `🇹🇷 Türkçe anlatım · English subtitles`, then Turkish text, then one English line; tags include "uzay", "bilim", "türkçe" plus Turkish search phrases ("ay neden uzaklaşıyor"). Instagram caption Turkish-first with the same label line.
+- **English videos:** unchanged: English voice (`am_michael` Shorts / `am_onyx` long), Turkish subtitles, English title (rules under Formats).
+- **Turkish long videos:** Turkish search-phrase title (≤ 65 chars, e.g. "Kara Deliğe Düşersen Ne Olur?"), English subtitles bottom-centre (same box rules as the Turkish subtitles of English long videos), cover text in Turkish, Piper length-scale ~1.0 (calmer than Shorts' 0.85), synthesize line by line (one call per sentence). The Reel cut of a Turkish long video is also Turkish with English subtitles. A Turkish long video may cover a topic already done in English (different audience), but prefer new backlog topics.
+- Compare every week: Turkish vs English per format (24/48 h views, viewed-vs-swiped, AVP, subs gained, Türkiye share, IG skip). Report the split in the Sunday weekly report.
 
-### Turkish-narration Short test (every Sunday, from 2026-12-27; Ayhan 2026-12-23)
+### Turkish-narration rules (originally the Sunday test from 2026-12-27; since 2026-12-27 they apply to EVERY Turkish video in the table above)
 - Goal: the 4,500 inherited subscribers are Turkish — test whether a Turkish voice wins their click and watch time. Compare 48 h views, viewed-vs-swiped, SUBSCRIBER traffic and Türkiye share with the English Shorts of the same week.
 - Format: same Shorts rules, but narration in **Turkish**, big **Turkish** keyword captions, Turkish title (≤ 45 chars + emoji + ` #shorts`), description first line Turkish, then one English line. Tags include "uzay", "bilim", "türkçe".
-- **Subtitles = ENGLISH on EVERY Sunday Turkish Short (Ayhan, 2026-12-26; confirmed for all future Sundays):** the subtitle box under the captions shows the English translation of every Turkish line (same box position and size rules), NOT Turkish. Big keyword captions stay Turkish. Description first line: `🇹🇷 Türkçe anlatım · English subtitles`. Only post to Instagram with these English subtitles.
-- Voice: Kokoro has NO Turkish voice. Use Piper (`pip install --break-system-packages piper-tts`); the only Turkish Piper voice is **`tr_TR-dfki-medium`** (`https://huggingface.co/rhasspy/piper-voices/resolve/main/tr/tr_TR/dfki/medium/tr_TR-dfki-medium.onnx` + `.onnx.json`; synthesize with `python3 -m piper -m tr_TR-dfki-medium.onnx -f out.wav`). STATUS (2026-12-23 18:17): WORKS — Ayhan allowed huggingface.co + the CDN; model downloaded (63 MB) and tested (clear Turkish male voice). Download it fresh in each run (sandbox is reset). If the download ever fails again, fall back to the Turkish-first version (English `am_michael` voice, Turkish title, captions and description) and say so in the final message.
+- **Subtitles = ENGLISH on EVERY Turkish video (Ayhan, 2026-12-26, extended to all Turkish videos 2026-12-27):** the subtitle box under the captions shows the English translation of every Turkish line (same box position and size rules), NOT Turkish. Big keyword captions stay Turkish. Description first line: `🇹🇷 Türkçe anlatım · English subtitles`. Only post to Instagram with these English subtitles.
+- Voice: Kokoro has NO Turkish voice. Use Piper (`pip install --break-system-packages piper-tts`); the only Turkish Piper voice is **`tr_TR-dfki-medium`** (`https://huggingface.co/rhasspy/piper-voices/resolve/main/tr/tr_TR/dfki/medium/tr_TR-dfki-medium.onnx` + `.onnx.json`; synthesize with `python3 -m piper -m tr_TR-dfki-medium.onnx -f out.wav`). STATUS (2026-12-27): WORKS in production (moon Short, `--length-scale 0.85`; write numbers as words, e.g. "üç virgül sekiz"). Earlier 2026-12-23 18:17: WORKS — Ayhan allowed huggingface.co + the CDN; model downloaded (63 MB) and tested (clear Turkish male voice). Download it fresh in each run (sandbox is reset). If the download ever fails again, fall back to the Turkish-first version (English `am_michael` voice, Turkish title, captions and description) and say so in the final message.
 
 **The AI Skills series is discontinued (Ayhan, 2026-12-21). Every video — Shorts and long — is Space.** Ignore any AI Skills rules, topic ideas or playlist below; they are kept only as history.
 
@@ -59,12 +63,12 @@ Every video should feature people created by AI (fictional only): e.g. an astron
 - 1080x1920, 30 fps, 28–45 s, one idea, hook in the first 2 seconds.
 - Script 5–7 short lines (~60–85 words, 22–30 s). NO "follow/subscribe" line at the end — the last line must flow back into the first line so the Short loops (see "Shorts distribution rules").
 - Visuals: procedural cairo animation (reuse drawing helpers from `tools/short01/`, but NOT its fade-in opening or CTA ending — those break the Shorts distribution rules), animated diagram per line, top badge ("SPACE FACT" gold or "AI SKILL" mint), English keyword captions at y≈1375 (key numbers/terms highlighted), Turkish subtitle box from y≈1450 (39 px, ≤2 lines). Nothing in the bottom 350 px or right 150 px.
-- Title: hook ≤ 60 chars + emoji + ` #shorts` — **English only, no "Türkçe Altyazılı" in the title** (Ayhan 2026-12-24: mixed-language titles confuse YouTube's audience targeting; the Turkish label lives in description line 1). Category 28. made_for_kids false. Description: first line `🇹🇷 Türkçe altyazılı · English narration`, then English hook, one Turkish line, hashtags incl. #türkçealtyazılı #uzay #yapayzeka #bilim. Tags include "türkçe altyazılı" and "turkish subtitles".
+- (Turkish Shorts: see the language plan — Turkish title ≤ 45 chars + emoji + ` #shorts`, English subtitle box.) English Shorts — Title: hook ≤ 60 chars + emoji + ` #shorts` — **English only, no "Türkçe Altyazılı" in the title** (Ayhan 2026-12-24: mixed-language titles confuse YouTube's audience targeting; the Turkish label lives in description line 1). Category 28. made_for_kids false. Description: first line `🇹🇷 Türkçe altyazılı · English narration`, then English hook, one Turkish line, hashtags incl. #türkçealtyazılı #uzay #yapayzeka #bilim. Tags include "türkçe altyazılı" and "turkish subtitles".
 
 ### Long video
 - 1920x1080, 30 fps, 6–9 minutes, 5–7 chapters with title cards, animated diagrams per chapter.
 - Script ~900–1300 words. Turkish subtitles bottom-center (full sentences, ≤2 lines, dark box) — no English captions.
-- Title: English only, ≤ 65 chars, searched keyword first — **no "Türkçe Altyazılı" in the title** (Ayhan 2026-12-24). Description: first line `🇹🇷 Türkçe altyazılı · English narration`, English summary, Turkish summary, chapter timestamps, hashtags incl. #türkçealtyazılı; tags include "türkçe altyazılı" and "turkish subtitles".
+- (Turkish long videos: see the language plan.) English long videos — Title: English only, ≤ 65 chars, searched keyword first — **no "Türkçe Altyazılı" in the title** (Ayhan 2026-12-24). Description: first line `🇹🇷 Türkçe altyazılı · English narration`, English summary, Turkish summary, chapter timestamps, hashtags incl. #türkçealtyazılı; tags include "türkçe altyazılı" and "turkish subtitles".
 
 ## Professional production standard (non-negotiable)
 Ayhan expects top-tier, professional videos. Every video must meet all of these:
@@ -145,7 +149,7 @@ _Last review: 2026-12-27 (day 8, first weekly review; 5 videos on 242267 — 3 S
 3. **(2026-12-26) Frame 0 must look unmistakably like SPACE.** Earth-bound chair shot → 9 views + 89.7 % IG skip (worst ever). Frame 0 = black sky + a glowing space object or an astronaut IN space, bright on dark, moving in the first 0.5 s; Earth-bound human shots only after second 3.
 4. **(2026-12-27) Helmet Short proves the loop works (AVP 138 % = viewers rewatch) but reach died at 42 feed views → the swipe at frame 0, not the story, is the bottleneck.** Spend 80 % of Short effort on frame 0 + line 1; keep the loop/story-clock format.
 5. **(2026-12-26) Day-1 Short views falling 203 → 71 → 9.** If today's Turkish Short AND the next English Short both get < 50 views in 24 h, run the radical-template test (experiments) and ask Ayhan to check Studio "viewed vs swiped" + Checks.
-6. **(2026-12-27) The audience shift is real but tiny: 14-day country rows US 25 / India 23 / Türkiye 20 views; 98 % of Short views from the SHORTS feed or non-subscribers, ≤ 5 SUBSCRIBER views per video.** The 4,500 Survivor subscribers are effectively zero; plan as a new channel. Keep English titles; the Sunday Turkish-voice Short is the only test aimed at them.
+6. **(2026-12-27) The audience shift is real but tiny: 14-day country rows US 25 / India 23 / Türkiye 20 views; 98 % of Short views from the SHORTS feed or non-subscribers, ≤ 5 SUBSCRIBER views per video.** The 4,500 Survivor subscribers are effectively zero; plan as a new channel. UPDATE 2026-12-27 (Ayhan): the Turkish-voice Short beat the English ones on YouTube and Instagram → majority-Turkish plan; English titles only on English videos.
 7. **(2026-12-25/26) "What happens to YOUR body" astronaut topics hold viewers** (helmet IG avg 18.5–21 s of 26.5 s, 4 shares, 3 saves; YT AVP 138 %). Keep the pillar, but with an astronaut IN space at frame 0.
 8. **(2026-12-25) Frame 0 = ONE familiar space object + ONE number, ≤ 4 words, no question mark.** Best IG hook still Earth + "73,000 YEARS" (skip 57 %); text-heavy/abstract frames ("94% UNREACHABLE" on a deep field) skip 79 %.
 9. **(2026-12-27) Instagram normal Reels reach ~100 people anyway** (Venus 126, neutron 106, nearest-star 105, universe 102 normal; helmet 18 was the outlier). Keep trying trial_params, but don't expect it to change reach; IG skip rate ≤ 60 % is the real frame-0 test.
@@ -160,7 +164,7 @@ _Last review: 2026-12-27 (day 8, first weekly review; 5 videos on 242267 — 3 S
 - **NEW (2026-12-27): Long-video teaser chain** — universe → black hole (Wed 12-30): measure black-hole day-1 views vs universe 17 / nearest-star 9, and how many views come from YT_CHANNEL/related (end-screen + description link + pinned comment to the previous video).
 - **NEW (2026-12-27): Long-video retention fix** — black-hole video uses a numbered structure ("3 ways to die / 1 way to survive") + 15-s payoff promise; target AVP ≥ 40 % (nearest-star 36.7 %).
 - **Running (from 2026-12-26): Space-spectacle frame 0.** Next 3 English Shorts open on a bright space object or astronaut in space, moving from frame 0, + one number, no "?". Baselines at 24 h: neutron 203, helmet 71, can't-stand 9. Success = ≥ 300 views in 24 h and IG skip ≤ 60 %.
-- **Running: Sunday Turkish-narration Short (first 2026-12-27)** vs the week's English Shorts: 24/48 h views, SUBSCRIBER traffic, Türkiye share, IG skip. Read on 12-28 and 12-29.
+- **Decided (2026-12-27, Ayhan): Turkish narration won the first test (more views on YouTube + Instagram) → majority-Turkish plan.** Keep measuring Turkish vs English weekly (see the language plan).
 - **Armed: Radical-template fallback** — triggers if today's Turkish Short and the next English Short each get < 50 views/24 h: full-screen NASA image + one number, no Turkish box, no badge.
 - **Running: Timely-event Shorts (Jan 1–3): perihelion "closest to the Sun in winter" / Quadrantids** vs evergreen — 48 h views + YT_SEARCH share.
 - **Running: Astronaut-life pillar** (helmet ✓ retention, can't-stand ✗ frame 0) — next one ("+5 cm taller" or "drinking recycled pee") with an astronaut IN space at frame 0.
