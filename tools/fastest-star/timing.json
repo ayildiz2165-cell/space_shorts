@@ -1,0 +1,54 @@
+{
+ "total": 27.795,
+ "lines": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 3.503,
+   "en": "This star is moving at twenty-four thousand kilometers per second.",
+   "tr": "Bu yıldız saniyede 24.000 kilometre hızla gidiyor."
+  },
+  {
+   "i": 1,
+   "start": 3.603,
+   "end": 5.735,
+   "en": "That's Earth to the Moon in sixteen seconds.",
+   "tr": "Yani Dünya'dan Ay'a 16 saniyede."
+  },
+  {
+   "i": 2,
+   "start": 5.835,
+   "end": 11.549,
+   "en": "It's called S forty-seven fourteen, the fastest star ever seen. Eight percent of light speed.",
+   "tr": "Adı S4714: görülmüş en hızlı yıldız. Işık hızının yüzde 8'i."
+  },
+  {
+   "i": 3,
+   "start": 11.649,
+   "end": 14.845,
+   "en": "And it can't escape. Something keeps swinging it, like a sling.",
+   "tr": "Ve kaçamıyor. Bir şey onu sapan gibi savuruyor."
+  },
+  {
+   "i": 4,
+   "start": 14.945,
+   "end": 19.199,
+   "en": "It dives in closer than Uranus is to our Sun, then gets flung back out.",
+   "tr": "Uranüs'ün Güneş'e uzaklığından daha yakına dalıyor, sonra geri fırlatılıyor."
+  },
+  {
+   "i": 5,
+   "start": 19.299,
+   "end": 24.91,
+   "en": "The something? A black hole, four million times heavier than the Sun, at the heart of our galaxy.",
+   "tr": "O şey mi? Güneş'ten 4 milyon kat ağır bir kara delik, galaksimizin tam merkezinde."
+  },
+  {
+   "i": 6,
+   "start": 25.01,
+   "end": 27.795,
+   "en": "Every twelve years it falls back in, and once again,",
+   "tr": "Her 12 yılda bir yeniden düşüyor ve yine—"
+  }
+ ]
+}
