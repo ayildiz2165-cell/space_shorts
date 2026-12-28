@@ -163,6 +163,7 @@ _Last review: 2026-12-28 (day 9; 6 videos on 242267 — 4 Shorts (3 EN, 1 TR), 2
 15. **Timely hooks + ops:** perihelion Jan 3 (~147.1 M km), Quadrantids peak night Jan 3–4 (Turkish media: "saatte 110 meteor, Türkiye'den izlenebilecek"), Wolf supermoon Jan 22, annular eclipse Feb 6, Mars opposition Feb 19, total solar eclipse Aug 2 2027 (partial from Türkiye). Zero genuine viewer comments on 10 videos → put the EVET/HAYIR question ON SCREEN in the last 2 s. Windsor: run after 11:05 Istanbul; analytics tables lag ~3 days; public sub count rounded → use subscribers_gained/lost_channel.
 
 ### Experiments queue
+- **NEW (2026-12-28, Ayhan): "Doğru bilinen yanlışlar" hooks this week (Turkish).** Tue 12-29 Moon far side → "Ay'ın Karanlık Yüzü Karanlık Değil 🌗" (it gets as much sunlight as the near side; we just never see it). Fri 01-01 gold → keep the gold Short with a myth card "Altın Dünya'da oluştu: YANLIŞ". Sun 01-03 Quadrantids → "Yıldız Kayması Yıldız Değil ☄️" (sand-grain-sized dust burning ~100 km up; verify) + perihelion second fact "Kışın Güneş'ten uzaktayız: YANLIŞ". Compare with the moon breakout (plain fact): 24 h views, IG skip, comments.
 - **NEW (2026-12-28, Ayhan: "para konusu özellikle Türkçe videolarda önemli"): Space & money pillar, first videos.** It was in the pillars + backlog since 2026-12-23 but never produced (0 videos). **Fri 01-01 Turkish Short = "Yüzüğündeki Altın Ölü Yıldızlardan Geldi 💍"** (neutron-star collision GW170817 / kilonova made Earth-masses of heavy elements incl. gold; verify the gold amount; frame 0: a gold ring glowing against a kilonova flash + "ÖLÜ YILDIZ ALTINI"; EVET/HAYIR "Yüzüğünü şimdi farklı görüyor musun?"). This replaces the perihelion Short; mention perihelion (Jan 3, ~147.1 M km) as a second fact in the Sun 01-03 Quadrantids Short instead. **Thu 12-31 English Short = "This Asteroid Is 'Worth' $10,000 Quadrillion 💰"** (16 Psyche; the price is a fantasy, mining it would crash metal prices; NASA Psyche arrives 2029; verify) = the English control for the same pillar, so we can compare money-in-Turkish vs money-in-English. Measure 24/48 h views, IG skip, subs per 1,000 vs the moon Short.
 - **NEW (2026-12-28): Turkish "Ay / Gökyüzü" mini-series** — Tue 12-29 TR Short = Moon follow-up (far side / "Ay asfalt kadar karanlık"), Sun 01-03 TR = Quadrantids "bu gece saatte 110 meteor" (+ perihelion as second fact). Fri 01-01 TR is now the money/gold Short (see above). Success = each ≥ 500 YT views in 24 h and IG skip ≤ 50 %.
 - **NEW (2026-12-28): Language test, week 1 (12-27 → 01-02) interim:** TR Shorts so far: moon 1,361 / 23 h. EN Shorts baseline at 24 h: 203 / 71 / 9. Keep the planned EN Shorts (Mon 12-28, Thu 12-31) exactly to plan so the comparison is fair; apply all frame-0 rules to them too.
@@ -192,6 +193,14 @@ Research: question lists people actually ask (Live Science "top 3 questions peop
 4. Prefer a surprising twist answer ("the Sun can't explode — it'll do something worse") over a plain fact.
 5. Long videos: search-phrase titles from the question list (e.g. "What Happens If You Fall Into a Black Hole?"); 1 long video per question cluster, then 3–5 Shorts that feed it.
 6. Binary comment question at the end tied to the topic ("Would you jump in? YES/NO").
+
+### "Doğru bilinen yanlışlar" format (Ayhan 2026-12-28 — apply especially to Turkish videos)
+Myth-busting hooks: open on a belief most viewers hold, then break it. It fits our twist-answer rule and makes people comment ("ben de öyle sanıyordum" / "hayır, doğrusu bu").
+- **Shorts frame 0:** the myth in ≤ 4 words with a big red **"YANLIŞ ❌"** stamp already on it at full opacity (e.g. "AY'IN KARANLIK YÜZÜ" + YANLIŞ). Never show the myth without the stamp: a viewer who swipes after 1 s must still leave with the correct fact. Line 1 says it straight: "Ay'ın karanlık yüzü diye bir şey yok." The proof comes in the middle and the real reason in the last 3 s, then the loop.
+- **Badge + title:** top badge "DOĞRU BİLİNEN YANLIŞ #N" (this also tests the series-label idea). Title example: "Ay'ın Karanlık Yüzü Karanlık Değil 🌗 #shorts". English videos: "Everyone Gets This Wrong About X" / "Myth: …".
+- **Long videos:** a "Doğru bilinen yanlış" card (red stamp, 4–6 s) at 2–3 chapter changes as a pattern interrupt (helps the retention problem), plus a numbered list video later ("Uzay Hakkında Doğru Bilinen 7 Yanlış").
+- **Honesty rules:** only myths that really are widely believed (check with a Turkish search, e.g. "doğru bilinen yanlışlar uzay"); verify the correct fact with a primary source (NASA/ESA/university); no "bilim insanları yalan söylüyor" or conspiracy framing; respect the viewer ("çoğumuz böyle öğrendik").
+- **Measure:** "doğru bilinen yanlış" Shorts vs plain-fact Shorts on 24/48 h views, IG skip and comments.
 
 ### Priority backlog (use in this order; verify every number before production)
 Long videos (Wed/Sat):
@@ -244,6 +253,12 @@ Second Earths:
 
 ### Topic ideas (high-potential, not yet in the topic log)
 _New 2026-12-28 (Turkish-first, built on the moon breakout + Turkish searches; verify every number with a primary source before production):_
+- [Space · TR Short · doğru bilinen yanlış] "Mevsimler Güneş'e yaklaşınca olur — YANLIŞ" (Earth is closest to the Sun on Jan 3; seasons come from the 23.4° tilt; verify). Frame 0: winter Türkiye scene + Sun + "YANLIŞ ❌".
+- [Space · TR Short · doğru bilinen yanlış] "Uzayda yerçekimi yok — YANLIŞ" (at the ISS gravity is ~90 % of Earth's; astronauts float because they are falling around Earth; verify). Frame 0: floating astronaut + "%90 YERÇEKİMİ".
+- [Space · TR Short · doğru bilinen yanlış] "Çin Seddi uzaydan görülür — YANLIŞ" (not visible to the naked eye from the Moon, barely or not from low orbit; astronaut statements; verify). Frame 0: Earth from orbit + "GÖRÜNMÜYOR".
+- [Space · TR Short · doğru bilinen yanlış] "Güneş sarıdır — YANLIŞ, aslında beyaz" (sunlight is white; the atmosphere makes it look yellow; verify). Frame 0: white Sun from space + "BEYAZ".
+- [Space · TR Short · doğru bilinen yanlış] "Kutup Yıldızı en parlak yıldızdır — YANLIŞ" (Sirius is the brightest; Polaris is around the 50th; verify rank). Frame 0: night sky with both stars circled.
+- [Space · TR Long · numbered] "Uzay Hakkında Doğru Bilinen 7 Yanlış" (the myths above + black holes don't suck everything in + helmet-off explosion) — numbered structure for retention; each item gets a red-stamp card.
 - [Space · TR Short · para] "Ay'dan getirilen bir taş altından değerli — ama satın alamazsın" (Apollo samples are US government property, not for sale; verify the legal status + famous auction cases). Frame 0: a Moon rock next to a gold bar + "SATILMAZ".
 - [Space · TR Short · para] "Uzay istasyonundaki tuvalet 23 milyon dolar" (NASA UWMS, 2020; verify) — Turkish astronaut-life × money crossover. Frame 0: the toilet in the ISS + "23 MİLYON $".
 - [Space · TR Long · para, search "uzayın en değerli yerleri"] "Uzaydaki En Değerli 5 Hazine" (Psyche, diamond rain, kilonova gold, diamond white dwarf, moon rock) — honest "what's it really worth" framing; feeder Shorts above.
