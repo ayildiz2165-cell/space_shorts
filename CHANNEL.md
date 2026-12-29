@@ -72,6 +72,15 @@ Every video should feature people created by AI (fictional only): e.g. an astron
 - Script ~900–1300 words. Turkish subtitles bottom-center (full sentences, ≤2 lines, dark box) — no English captions.
 - (Turkish long videos: see the language plan.) English long videos — Title: English only, ≤ 65 chars, searched keyword first — **no "Türkçe Altyazılı" in the title** (Ayhan 2026-12-24). Description: first line `🇹🇷 Türkçe altyazılı · English narration`, English summary, Turkish summary, chapter timestamps, hashtags incl. #türkçealtyazılı; tags include "türkçe altyazılı" and "turkish subtitles".
 
+### Long videos — viewer-question comment prompt (Ayhan 2026-12-29; every long video, from the Turkish black-hole video 2026-12-30)
+Goal: real viewer comments (0 genuine comments on the first 11 videos) + a topic list from the audience.
+- **Where:** right AFTER the payoff chapter, 20–30 s before the end (NOT at the very end — retention drops there), ≤ 8 s of narration.
+- **What:** give 2 concrete options + an open door, e.g. TR: "Sıradaki video ne olsun: Güneş patlarsa ne olur, yoksa uzaylılar neden ortada yok? Yorumlara yaz, ya da kendi sorunu sor; en çok isteneni bu kanalda bilimsel olarak cevaplayalım." EN: "What should be next: what if the Sun exploded, or where are all the aliens? Tell me in the comments, or ask your own question." Pick the 2 options from the backlog.
+- **On screen:** a 2-option card (A / B, brand style) during that line; no extra end card.
+- **Pinned comment:** right after upload, post the same question as the first comment and pin it — the API can't pin: post it with Windsor if a comment tool exists, otherwise ask Ayhan to post + pin it (put the exact text in the final message).
+- **Close the loop:** when a viewer's question becomes a video, say it in the first 15 s ("Bu videoyu @kullanıcı sordu") and mention it in the description. Track viewer-requested topics in the experiments queue.
+- Don't name the channel in the line until the new Turkish channel name is set (use "bu kanalda"). No pressure/misleading phrasing ("yorum yapmazsan…"). Never in Shorts (loop rule — Shorts keep the on-screen EVET/HAYIR question).
+
 ## Professional production standard (non-negotiable)
 Ayhan expects top-tier, professional videos. Every video must meet all of these:
 - **Hook (0–2 s):** open on the most surprising claim/visual, no intro, no logo sting. Long videos: state the payoff in the first 15 s and open a loop ("…and number 1 breaks physics").
