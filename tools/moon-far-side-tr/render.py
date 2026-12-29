@@ -296,17 +296,29 @@ def fit_text(c, s, x, y, size, rgb, a, stroke, scale=1.0, maxw=820):
     text(c, s, x, y, size, rgb, a, stroke=stroke, scale=scale)
 
 def stamp(c, x, y, a, pop=1.0):
-    c.save(); c.translate(x, y); c.rotate(math.radians(-9)); c.scale(pop, pop)
-    font(c, 118); s = "YANLIŞ"; tw = c.text_extents(s)[4]
-    bw = tw + 190; bh = 160
-    rrect(c, -bw / 2, -bh / 2, bw, bh, 22); c.set_source_rgba(0.55, 0.0, 0.0, 0.35 * a); c.fill_preserve()
-    c.set_source_rgba(*RED, a); c.set_line_width(12); c.stroke()
-    # X mark
-    xx = -bw / 2 + 80; c.set_line_width(16); c.set_line_cap(cairo.LINE_CAP_ROUND)
-    c.move_to(xx - 32, -32); c.line_to(xx + 32, 32); c.move_to(xx + 32, -32); c.line_to(xx - 32, 32); c.stroke()
-    c.move_to(-bw / 2 + 150, 42); c.text_path(s)
-    c.set_source_rgba(0, 0, 0, 0.6 * a); c.set_line_width(8); c.stroke_preserve()
-    c.set_source_rgba(*RED, a); c.fill()
+    """solid red 'YANLIS' card with a white-circle X icon, everything measured to fit inside the card"""
+    c.save(); c.translate(x, y); c.rotate(math.radians(-6)); c.scale(pop, pop)
+    font(c, 112); s = "YANLIŞ"; e = c.text_extents(s); tw = e[4]
+    ic = 92; padl, gap, padr = 34, 28, 44; bh = 150
+    bw = padl + ic + gap + tw + padr; x0 = -bw / 2
+    # drop shadow + solid card
+    rrect(c, x0 + 8, -bh / 2 + 10, bw, bh, 24); c.set_source_rgba(0, 0, 0, 0.45 * a); c.fill()
+    rrect(c, x0, -bh / 2, bw, bh, 24)
+    g = cairo.LinearGradient(0, -bh / 2, 0, bh / 2)
+    g.add_color_stop_rgba(0, 0.93, 0.16, 0.14, a); g.add_color_stop_rgba(1, 0.70, 0.04, 0.05, a)
+    c.set_source(g); c.fill_preserve()
+    c.set_source_rgba(1, 1, 1, 0.95 * a); c.set_line_width(7); c.stroke()
+    # X icon: white circle with a red X
+    cx = x0 + padl + ic / 2
+    c.arc(cx, 0, ic / 2, 0, 2 * math.pi); c.set_source_rgba(1, 1, 1, a); c.fill()
+    c.set_source_rgba(0.80, 0.06, 0.06, a); c.set_line_width(13); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    d = ic * 0.22
+    c.move_to(cx - d, -d); c.line_to(cx + d, d); c.move_to(cx + d, -d); c.line_to(cx - d, d); c.stroke()
+    # text, vertically centred on the card
+    ty = -(e[1] + e[3] / 2)
+    c.move_to(x0 + padl + ic + gap - e[0], ty); c.text_path(s)
+    c.set_source_rgba(0, 0, 0, 0.35 * a); c.set_line_width(6); c.stroke_preserve()
+    c.set_source_rgba(1, 1, 1, a); c.fill()
     c.restore()
 
 def hook(c, a, pop=1.0, st=1.0):
