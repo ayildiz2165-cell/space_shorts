@@ -1,0 +1,81 @@
+{
+ "total": 26.334,
+ "lines": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 2.091,
+   "tr": "Ay'ın karanlık yüzü diye bir şey yok.",
+   "cap": [
+    "KARANLIK YÜZ",
+    "YANLIŞ"
+   ],
+   "en": "There is no such thing as the dark side of the Moon."
+  },
+  {
+   "i": 1,
+   "start": 2.211,
+   "end": 4.776,
+   "tr": "Arka yüzü de, tam ön yüzü kadar güneş alıyor.",
+   "cap": [
+    "ARKA YÜZ",
+    "AYNI GÜNEŞ"
+   ],
+   "en": "Its far side gets just as much sunlight as the near side."
+  },
+  {
+   "i": 2,
+   "start": 4.896,
+   "end": 8.536,
+   "tr": "Ay'ı hiç göremediğin yeni ay gecelerinde, arka yüzü pırıl pırıl gündüz.",
+   "cap": [
+    "YENİ AY GECESİ",
+    "ARKASI GÜNDÜZ"
+   ],
+   "en": "On new-moon nights, when you can't see the Moon at all, its far side is in bright daylight."
+  },
+  {
+   "i": 3,
+   "start": 8.656,
+   "end": 13.922,
+   "tr": "Çünkü Ay kendi etrafında yirmi yedi günde döner. Dünya'nın etrafında da, yirmi yedi günde.",
+   "cap": [
+    "KENDİ ETRAFINDA 27,3 GÜN",
+    "DÜNYA ETRAFINDA 27,3 GÜN"
+   ],
+   "en": "Because the Moon spins once every 27 days, and it circles Earth every 27 days too."
+  },
+  {
+   "i": 4,
+   "start": 14.042,
+   "end": 20.527,
+   "tr": "Bu yüzden bize hep aynı yüzünü gösterir. Arkasını ilk kez, bin dokuz yüz elli dokuzda bir uzay aracı fotoğrafladı.",
+   "cap": [
+    "HEP AYNI YÜZ",
+    "İLK FOTOĞRAF: 1959"
+   ],
+   "en": "So it always shows us the same face. A spacecraft first photographed the other side in 1959."
+  },
+  {
+   "i": 5,
+   "start": 20.647,
+   "end": 24.839,
+   "tr": "Yani ona karanlık dememizin sebebi ışık değil. Onu hiç görmememiz.",
+   "cap": [
+    "SEBEP IŞIK DEĞİL",
+    "HİÇ GÖRMEMEMİZ"
+   ],
+   "en": "So we call it dark not because of light, but because we never get to see it."
+  },
+  {
+   "i": 6,
+   "start": 24.959,
+   "end": 26.334,
+   "tr": "Ama hâlâ herkes der ki...",
+   "cap": [
+    "AMA HERKES DER Kİ…"
+   ],
+   "en": "But everyone still says…"
+  }
+ ]
+}
