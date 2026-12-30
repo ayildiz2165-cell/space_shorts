@@ -1,0 +1,101 @@
+{
+ "total": 40.138,
+ "chapters": [
+  {
+   "ch": 1,
+   "start": 23.588
+  }
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "ch": 0,
+   "scene": "open",
+   "start": 0.2,
+   "end": 2.393,
+   "tr": "Şu an, bir kara deliğe doğru düşüyorsun.",
+   "en": "Right now, you are falling toward a black hole."
+  },
+  {
+   "i": 1,
+   "ch": 0,
+   "scene": "open",
+   "start": 3.293,
+   "end": 4.296,
+   "tr": "Geri dönüş yok.",
+   "en": "There is no way back."
+  },
+  {
+   "i": 2,
+   "ch": 0,
+   "scene": "hook",
+   "start": 5.296,
+   "end": 8.852,
+   "tr": "Birkaç saniye sonra ya spagetti gibi uzayıp parçalanacaksın...",
+   "en": "In a few seconds, you'll either be stretched like spaghetti and torn apart..."
+  },
+  {
+   "i": 3,
+   "ch": 0,
+   "scene": "hook",
+   "start": 9.202,
+   "end": 11.551,
+   "tr": "ya da sınırı geçtiğini hiç fark etmeyeceksin.",
+   "en": "or you'll never even notice crossing the edge."
+  },
+  {
+   "i": 4,
+   "ch": 0,
+   "scene": "hook",
+   "start": 12.251,
+   "end": 15.469,
+   "tr": "Hangisi olacak? Bunu tek bir şey belirliyor.",
+   "en": "Which one? Only one thing decides."
+  },
+  {
+   "i": 5,
+   "ch": 0,
+   "scene": "hook",
+   "start": 15.969,
+   "end": 19.876,
+   "tr": "Ve son bölümde, içeride seni bekleyen en korkunç gerçeği göreceksin.",
+   "en": "And in the last chapter, you'll see the most terrifying truth waiting inside."
+  },
+  {
+   "i": 6,
+   "ch": 0,
+   "scene": "hook",
+   "start": 20.476,
+   "end": 23.188,
+   "tr": "Oradan kaçmak zor değil. İmkânsız.",
+   "en": "Escaping isn't hard. It's impossible."
+  },
+  {
+   "i": 7,
+   "ch": 1,
+   "scene": "what",
+   "start": 27.188,
+   "end": 30.764,
+   "tr": "Kara delik, ölmüş dev bir yıldızın kendi içine çöktüğü yerdir.",
+   "en": "A black hole is where a dead giant star has collapsed into itself."
+  },
+  {
+   "i": 8,
+   "ch": 1,
+   "scene": "what",
+   "start": 31.064,
+   "end": 35.435,
+   "tr": "Çekimi o kadar güçlü ki, belli bir sınırı geçtikten sonra ışık bile kaçamaz.",
+   "en": "Its gravity is so strong that past a certain boundary, not even light can escape."
+  },
+  {
+   "i": 9,
+   "ch": 1,
+   "scene": "what",
+   "start": 36.035,
+   "end": 37.938,
+   "tr": "Bu sınırın adı: olay ufku.",
+   "en": "The name of that boundary: the event horizon."
+  }
+ ]
+}
