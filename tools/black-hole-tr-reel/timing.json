@@ -1,0 +1,59 @@
+{
+ "total": 22.03,
+ "lines": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 4.959,
+   "tr": "Bir kara deliğe düşersen, ufku geçtikten sonra sadece on iki virgül sekiz saniyen kalır.",
+   "cap": "12,8 SANİYE",
+   "scene": "open",
+   "en": "Fall into a black hole, and after the horizon you have only 12.8 seconds left."
+  },
+  {
+   "i": 1,
+   "start": 5.079,
+   "end": 8.714,
+   "tr": "Küçük bir kara delik seni daha ufka varmadan spagetti gibi uzatır.",
+   "cap": "SPAGETTİ",
+   "scene": "spag",
+   "en": "A small black hole stretches you like spaghetti before you even reach the horizon."
+  },
+  {
+   "i": 2,
+   "start": 8.834,
+   "end": 12.195,
+   "tr": "Galaksimizin merkezindeki dev ise, Güneş'in dört milyon katı.",
+   "cap": "4 MİLYON × GÜNEŞ",
+   "scene": "sgra",
+   "en": "The giant at the centre of our galaxy is four million times the Sun's mass."
+  },
+  {
+   "i": 3,
+   "start": 12.315,
+   "end": 14.853,
+   "tr": "Onun ufkunu geçerken hiçbir şey hissetmezsin.",
+   "cap": "HİÇBİR ŞEY HİSSETMEZSİN",
+   "scene": "zoom",
+   "en": "Crossing its horizon, you feel nothing."
+  },
+  {
+   "i": 4,
+   "start": 14.973,
+   "end": 17.96,
+   "tr": "Dışarıdaki arkadaşın ise seni ufukta donmuş görür.",
+   "cap": "UFUKTA DONARSIN",
+   "scene": "frozen",
+   "en": "Your friend outside sees you frozen at the edge."
+  },
+  {
+   "i": 5,
+   "start": 18.08,
+   "end": 22.03,
+   "tr": "İçeride her yol merkeze çıkar. Yani bir kara deliğe düşersen,",
+   "cap": "HER YOL MERKEZE",
+   "scene": "inside",
+   "en": "Inside, every path leads to the centre. So if you fall into a black hole,"
+  }
+ ]
+}

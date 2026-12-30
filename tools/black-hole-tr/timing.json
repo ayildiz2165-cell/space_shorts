@@ -1,0 +1,657 @@
+{
+ "total": 366.085,
+ "chapters": [
+  {
+   "ch": 1,
+   "start": 30.411
+  },
+  {
+   "ch": 2,
+   "start": 86.041
+  },
+  {
+   "ch": 3,
+   "start": 148.801
+  },
+  {
+   "ch": 4,
+   "start": 226.862
+  },
+  {
+   "ch": 5,
+   "start": 285.707
+  }
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "ch": 0,
+   "scene": "open",
+   "start": 0.3,
+   "end": 2.859,
+   "tr": "Bir kara deliğe doğru düştüğünü hayal et.",
+   "en": "Imagine you are falling toward a black hole."
+  },
+  {
+   "i": 1,
+   "ch": 0,
+   "scene": "open",
+   "start": 3.309,
+   "end": 6.999,
+   "tr": "Ya birkaç saniye içinde spagetti gibi uzayıp parçalanırsın,",
+   "en": "Either you get stretched like spaghetti and torn apart within seconds,"
+  },
+  {
+   "i": 2,
+   "ch": 0,
+   "scene": "hook",
+   "start": 7.449,
+   "end": 9.862,
+   "tr": "ya da sınırı geçtiğini hiç fark etmezsin.",
+   "en": "or you never even notice crossing the edge."
+  },
+  {
+   "i": 3,
+   "ch": 0,
+   "scene": "hook",
+   "start": 10.312,
+   "end": 14.247,
+   "tr": "Hangisinin olacağı tek bir şeye bağlı: kara deliğin büyüklüğüne.",
+   "en": "Which one happens depends on one thing: the size of the black hole."
+  },
+  {
+   "i": 4,
+   "ch": 0,
+   "scene": "hook",
+   "start": 14.697,
+   "end": 18.108,
+   "tr": "Bugün düşüşü adım adım, en sona kadar izleyeceğiz.",
+   "en": "Today we'll follow the fall, step by step, all the way to the end."
+  },
+  {
+   "i": 5,
+   "ch": 0,
+   "scene": "hook",
+   "start": 18.558,
+   "end": 21.69,
+   "tr": "Yani bu video, aslında bir hayatta kalma rehberi.",
+   "en": "So this video is really a survival guide."
+  },
+  {
+   "i": 6,
+   "ch": 0,
+   "scene": "hook",
+   "start": 22.14,
+   "end": 29.761,
+   "tr": "Ve son bölümde, içeride seni bekleyen en tuhaf gerçeği anlatacağım: oradan kaçmak neden sadece zor değil, imkânsız.",
+   "en": "And in the last chapter, the strangest truth waiting inside: why escaping isn't just hard, it's impossible."
+  },
+  {
+   "i": 7,
+   "ch": 1,
+   "scene": "what",
+   "start": 34.011,
+   "end": 38.585,
+   "tr": "Kara delik, çok büyük bir kütlenin çok küçük bir alana sıkıştığı yerdir.",
+   "en": "A black hole is a huge mass squeezed into a tiny space."
+  },
+  {
+   "i": 8,
+   "ch": 1,
+   "scene": "what",
+   "start": 39.235,
+   "end": 43.613,
+   "tr": "Çekimi o kadar güçlüdür ki, belli bir sınırdan sonra ışık bile kaçamaz.",
+   "en": "Its gravity is so strong that past a certain boundary, not even light can escape."
+  },
+  {
+   "i": 9,
+   "ch": 1,
+   "scene": "what",
+   "start": 44.263,
+   "end": 45.894,
+   "tr": "Bu sınıra olay ufku denir.",
+   "en": "That boundary is called the event horizon."
+  },
+  {
+   "i": 10,
+   "ch": 1,
+   "scene": "what",
+   "start": 46.344,
+   "end": 52.652,
+   "tr": "Çoğu kara delik, Güneş'ten çok daha büyük bir yıldız, ömrünün sonunda kendi üstüne çöktüğünde doğar.",
+   "en": "Most black holes are born when a star much bigger than the Sun collapses on itself at the end of its life."
+  },
+  {
+   "i": 11,
+   "ch": 1,
+   "scene": "myth",
+   "start": 53.302,
+   "end": 59.158,
+   "tr": "Şimdi, çoğumuzun öğrendiği bir yanlış var: kara delikler her şeyi elektrik süpürgesi gibi emer.",
+   "en": "Now, there's a myth most of us learned: black holes suck everything in, like a vacuum cleaner."
+  },
+  {
+   "i": 12,
+   "ch": 1,
+   "scene": "myth",
+   "start": 59.808,
+   "end": 60.644,
+   "tr": "Bu doğru değil.",
+   "en": "That isn't true."
+  },
+  {
+   "i": 13,
+   "ch": 1,
+   "scene": "sunbh",
+   "start": 61.094,
+   "end": 67.24,
+   "tr": "Güneş'i aynı kütlede bir kara delikle değiştirseydik, sadece altı kilometre genişliğinde olurdu.",
+   "en": "If we swapped the Sun for a black hole of the same mass, it would be only about 6 km wide."
+  },
+  {
+   "i": 14,
+   "ch": 1,
+   "scene": "sunbh",
+   "start": 67.89,
+   "end": 70.911,
+   "tr": "Ama Dünya, aynı yörüngede dönmeye devam ederdi.",
+   "en": "But Earth would keep circling in exactly the same orbit."
+  },
+  {
+   "i": 15,
+   "ch": 1,
+   "scene": "sunbh",
+   "start": 71.361,
+   "end": 73.912,
+   "tr": "Sadece karanlıkta kalır ve donardık.",
+   "en": "We'd just be left in the dark, freezing."
+  },
+  {
+   "i": 16,
+   "ch": 1,
+   "scene": "sunbh",
+   "start": 74.362,
+   "end": 79.142,
+   "tr": "Merak etme, Güneş asla kara deliğe dönüşmeyecek; bunun için fazla küçük.",
+   "en": "Don't worry: the Sun will never become a black hole. It's too small."
+  },
+  {
+   "i": 17,
+   "ch": 1,
+   "scene": "sunbh",
+   "start": 79.792,
+   "end": 85.391,
+   "tr": "Kısacası: kara delik seni uzaktan çekmez. Sorun, ona çok yaklaşınca başlar.",
+   "en": "In short: a black hole doesn't pull you in from afar. Trouble starts when you get too close."
+  },
+  {
+   "i": 18,
+   "ch": 2,
+   "scene": "small",
+   "start": 89.641,
+   "end": 93.788,
+   "tr": "Önce küçük bir kara deliğe düşelim: kütlesi Güneş'in on katı olsun.",
+   "en": "First, let's fall into a small one: ten times the mass of the Sun."
+  },
+  {
+   "i": 19,
+   "ch": 2,
+   "scene": "small",
+   "start": 94.238,
+   "end": 100.73,
+   "tr": "Bize en yakın bilinen kara delik, Gaya be ha bir, tam böyle: yaklaşık bin altı yüz ışık yılı uzakta.",
+   "en": "The closest known black hole, Gaia BH1, is just like that: about 1,600 light-years away."
+  },
+  {
+   "i": 20,
+   "ch": 2,
+   "scene": "small",
+   "start": 101.38,
+   "end": 106.25,
+   "tr": "Olay ufku sadece altmış kilometre genişliğinde. Bir şehir kadar.",
+   "en": "Its event horizon is only about 60 km wide. The size of a city."
+  },
+  {
+   "i": 21,
+   "ch": 2,
+   "scene": "tidal",
+   "start": 106.7,
+   "end": 108.365,
+   "tr": "Ayakların önde düşüyorsun.",
+   "en": "You're falling feet first."
+  },
+  {
+   "i": 22,
+   "ch": 2,
+   "scene": "tidal",
+   "start": 108.815,
+   "end": 113.193,
+   "tr": "Ayakların kara deliğe başından daha yakın, bu yüzden daha güçlü çekiliyor.",
+   "en": "Your feet are closer than your head, so they're pulled harder."
+  },
+  {
+   "i": 23,
+   "ch": 2,
+   "scene": "tidal",
+   "start": 113.843,
+   "end": 119.833,
+   "tr": "Bu farka gelgit kuvveti denir. Dünya'da denizleri kabartan Ay'ın etkisiyle aynı fikir.",
+   "en": "That difference is called the tidal force. The same idea as the Moon raising Earth's seas."
+  },
+  {
+   "i": 24,
+   "ch": 2,
+   "scene": "tidal",
+   "start": 120.483,
+   "end": 123.866,
+   "tr": "Küçük bir kara deliğin yanında bu fark korkunç büyüktür.",
+   "en": "Next to a small black hole, that difference is enormous."
+  },
+  {
+   "i": 25,
+   "ch": 2,
+   "scene": "tidal",
+   "start": 124.316,
+   "end": 126.513,
+   "tr": "Boyuna uzar, yanlardan sıkışırsın.",
+   "en": "You get stretched lengthwise and squeezed from the sides."
+  },
+  {
+   "i": 26,
+   "ch": 2,
+   "scene": "spag",
+   "start": 126.963,
+   "end": 130.489,
+   "tr": "Bilim insanları buna, şaka değil, spagettileşme diyor.",
+   "en": "Scientists really call this, no joke, spaghettification."
+  },
+  {
+   "i": 27,
+   "ch": 2,
+   "scene": "spag",
+   "start": 130.939,
+   "end": 134.377,
+   "tr": "Ve en kötüsü: bu, olay ufkuna varmadan önce olur.",
+   "en": "And worst of all: it happens before you even reach the event horizon."
+  },
+  {
+   "i": 28,
+   "ch": 2,
+   "scene": "spag",
+   "start": 134.827,
+   "end": 140.439,
+   "tr": "Yıldızlar bile bu şekilde parçalanır. Gökbilimciler bunu teleskoplarla izliyor.",
+   "en": "Even stars get torn apart this way. Astronomers watch it happen with telescopes."
+  },
+  {
+   "i": 29,
+   "ch": 2,
+   "scene": "spag",
+   "start": 141.089,
+   "end": 144.956,
+   "tr": "Yani küçük bir kara deliğin sınırına canlı olarak asla varamazsın.",
+   "en": "So you would never reach a small black hole's edge alive."
+  },
+  {
+   "i": 30,
+   "ch": 2,
+   "scene": "spag",
+   "start": 145.406,
+   "end": 148.351,
+   "tr": "Küçük kara delik: ufuktan önce, spagetti.",
+   "en": "Small black hole: spaghetti before the horizon."
+  },
+  {
+   "i": 31,
+   "ch": 3,
+   "scene": "sgra",
+   "start": 152.401,
+   "end": 154.181,
+   "tr": "Şimdi tuhaf kısım geliyor.",
+   "en": "Now comes the strange part."
+  },
+  {
+   "i": 32,
+   "ch": 3,
+   "scene": "sgra",
+   "start": 154.631,
+   "end": 161.905,
+   "tr": "Galaksimizin merkezinde, yaklaşık yirmi yedi bin ışık yılı uzakta, Sagittarius A yıldız adlı dev bir kara delik var.",
+   "en": "At the centre of our galaxy, about 27,000 light-years away, sits a giant black hole: Sagittarius A*."
+  },
+  {
+   "i": 33,
+   "ch": 3,
+   "scene": "sgra",
+   "start": 162.555,
+   "end": 165.419,
+   "tr": "Kütlesi, Güneş'in yaklaşık dört milyon katı.",
+   "en": "Its mass is about four million times the Sun's."
+  },
+  {
+   "i": 34,
+   "ch": 3,
+   "scene": "sgra",
+   "start": 165.869,
+   "end": 168.86,
+   "tr": "İlk fotoğrafı iki bin yirmi iki yılında yayınlandı.",
+   "en": "Its first image was released in 2022."
+  },
+  {
+   "i": 35,
+   "ch": 3,
+   "scene": "plunge",
+   "start": 169.31,
+   "end": 173.51,
+   "tr": "Nasa, bu kara deliğe düşen bir kamerayı süper bilgisayarda simüle etti.",
+   "en": "NASA simulated a camera falling into this black hole on a supercomputer."
+  },
+  {
+   "i": 36,
+   "ch": 3,
+   "scene": "plunge",
+   "start": 174.16,
+   "end": 181.607,
+   "tr": "Olay ufku yaklaşık yirmi beş milyon kilometre genişliğinde. Dünya ile Güneş arasındaki mesafenin altıda biri kadar.",
+   "en": "Its event horizon is about 25 million km wide. About a sixth of the distance from Earth to the Sun."
+  },
+  {
+   "i": 37,
+   "ch": 3,
+   "scene": "plunge",
+   "start": 182.257,
+   "end": 185.78,
+   "tr": "Işık bile bu genişliği yaklaşık bir buçuk dakikada geçer.",
+   "en": "Even light needs about a minute and a half to cross it."
+  },
+  {
+   "i": 38,
+   "ch": 3,
+   "scene": "plunge",
+   "start": 186.23,
+   "end": 193.282,
+   "tr": "Simülasyonda kamera, ufka varmadan önce yaklaşık üç saat düşüyor ve kara deliğin etrafında neredeyse iki tur atıyor.",
+   "en": "In the simulation, the camera falls for about three hours, circling the black hole almost twice before it reaches the horizon."
+  },
+  {
+   "i": 39,
+   "ch": 3,
+   "scene": "plunge",
+   "start": 193.932,
+   "end": 198.778,
+   "tr": "Gökyüzü etrafında bükülür; ışık, kara deliğin çevresinden dolanıp gözüne gelir.",
+   "en": "The sky warps around you; light bends around the black hole to reach your eyes."
+  },
+  {
+   "i": 40,
+   "ch": 3,
+   "scene": "plunge",
+   "start": 199.428,
+   "end": 204.845,
+   "tr": "Bu kadar büyük bir kara delikte, ufukta başınla ayağın arasındaki çekim farkı çok küçüktür.",
+   "en": "With a black hole this big, the pull difference between your head and feet at the horizon is tiny."
+  },
+  {
+   "i": 41,
+   "ch": 3,
+   "scene": "plunge",
+   "start": 205.495,
+   "end": 210.782,
+   "tr": "Yani sınırı geçerken hiçbir şey hissetmezsin. Ne bir duvar var, ne bir çizgi.",
+   "en": "So as you cross, you feel nothing. There's no wall, no line."
+  },
+  {
+   "i": 42,
+   "ch": 3,
+   "scene": "myth2",
+   "start": 211.432,
+   "end": 215.56,
+   "tr": "Yani kara deliğe giren anında ölür sözü de, doğru bilinen bir yanlış.",
+   "en": "So 'whatever enters a black hole dies instantly' is another myth."
+  },
+  {
+   "i": 43,
+   "ch": 3,
+   "scene": "myth2",
+   "start": 216.01,
+   "end": 221.219,
+   "tr": "Nasa'dan Ceremi Şnitman'ın dediği gibi: seçme şansın varsa, dev bir kara deliğe düş.",
+   "en": "As NASA's Jeremy Schnittman put it: if you have the choice, fall into a supermassive black hole."
+  },
+  {
+   "i": 44,
+   "ch": 3,
+   "scene": "myth2",
+   "start": 221.869,
+   "end": 226.412,
+   "tr": "Dev kara delik: sessiz bir geçiş. Ama bu geçişin bir bedeli var.",
+   "en": "Giant black hole: a silent crossing. But that crossing has a price."
+  },
+  {
+   "i": 45,
+   "ch": 4,
+   "scene": "friend",
+   "start": 230.462,
+   "end": 234.536,
+   "tr": "Şimdi bir arkadaşının seni güvenli bir uzaklıktan izlediğini düşün.",
+   "en": "Now imagine a friend watching you from a safe distance."
+  },
+  {
+   "i": 46,
+   "ch": 4,
+   "scene": "friend",
+   "start": 234.986,
+   "end": 239.511,
+   "tr": "Senin için her şey normal. Saatin her zamanki gibi ilerliyor.",
+   "en": "For you, everything is normal. Your watch ticks as usual."
+  },
+  {
+   "i": 47,
+   "ch": 4,
+   "scene": "friend",
+   "start": 239.961,
+   "end": 242.298,
+   "tr": "Ama arkadaşın tuhaf bir şey görür.",
+   "en": "But your friend sees something strange."
+  },
+  {
+   "i": 48,
+   "ch": 4,
+   "scene": "clock",
+   "start": 242.748,
+   "end": 245.405,
+   "tr": "Ufka yaklaştıkça hareketlerin yavaşlar.",
+   "en": "As you get closer to the horizon, you slow down."
+  },
+  {
+   "i": 49,
+   "ch": 4,
+   "scene": "clock",
+   "start": 245.855,
+   "end": 249.126,
+   "tr": "Saatindeki her saniye, onun için daha uzun sürer.",
+   "en": "Every second on your watch lasts longer for them."
+  },
+  {
+   "i": 50,
+   "ch": 4,
+   "scene": "clock",
+   "start": 249.576,
+   "end": 251.481,
+   "tr": "Işığın kızıla döner ve söner.",
+   "en": "Your light turns red and fades."
+  },
+  {
+   "i": 51,
+   "ch": 4,
+   "scene": "clock",
+   "start": 251.931,
+   "end": 254.975,
+   "tr": "Sonunda, ufkun hemen önünde donmuş gibi kalırsın.",
+   "en": "In the end, you seem to freeze just outside the horizon."
+  },
+  {
+   "i": 52,
+   "ch": 4,
+   "scene": "clock",
+   "start": 255.425,
+   "end": 258.415,
+   "tr": "Arkadaşın, seni içeri girerken asla görmez.",
+   "en": "Your friend never sees you go in."
+  },
+  {
+   "i": 53,
+   "ch": 4,
+   "scene": "frozen",
+   "start": 258.865,
+   "end": 263.608,
+   "tr": "Bu yüzden gökbilimciler ilk zamanlarda kara deliklere donmuş yıldızlar derdi.",
+   "en": "That's why astronomers first called black holes 'frozen stars'."
+  },
+  {
+   "i": 54,
+   "ch": 4,
+   "scene": "frozen",
+   "start": 264.258,
+   "end": 270.649,
+   "tr": "Peki kim haklı? İkiniz de. Kütleçekim ne kadar güçlüyse, zaman o kadar yavaş akar.",
+   "en": "So who is right? Both of you. The stronger the gravity, the slower time flows."
+  },
+  {
+   "i": 55,
+   "ch": 4,
+   "scene": "frozen",
+   "start": 271.299,
+   "end": 280.452,
+   "tr": "Nasa'nın hesabına göre, ufka girmeden sadece yaklaşıp geri dönen bir astronot bile, uzaktaki arkadaşlarından otuz altı dakika daha genç döner.",
+   "en": "NASA calculated that even an astronaut who only dives close and flies back out returns 36 minutes younger than her crewmates far away."
+  },
+  {
+   "i": 56,
+   "ch": 4,
+   "scene": "frozen",
+   "start": 281.102,
+   "end": 285.257,
+   "tr": "Sen içeri girersin; o ise seni sonsuza dek kapının önünde görür.",
+   "en": "You go in; they see you at the door forever."
+  },
+  {
+   "i": 57,
+   "ch": 5,
+   "scene": "inside",
+   "start": 289.307,
+   "end": 290.436,
+   "tr": "Peki ya içeride?",
+   "en": "So what about inside?"
+  },
+  {
+   "i": 58,
+   "ch": 5,
+   "scene": "inside",
+   "start": 290.886,
+   "end": 296.978,
+   "tr": "Nasa simülasyonuna göre, ufku geçtiğin anda sonun sadece on iki virgül sekiz saniye uzakta.",
+   "en": "According to NASA's simulation, once you cross the horizon, the end is only 12.8 seconds away."
+  },
+  {
+   "i": 59,
+   "ch": 5,
+   "scene": "inside",
+   "start": 297.628,
+   "end": 304.082,
+   "tr": "Ufkun içinde ışık bile dışarı değil, içeri doğru gider. Dışarıya tek bir mesaj bile gönderemezsin.",
+   "en": "Inside the horizon, even light moves inward, not outward. You can't send a single message out."
+  },
+  {
+   "i": 60,
+   "ch": 5,
+   "scene": "future",
+   "start": 304.732,
+   "end": 306.844,
+   "tr": "İşte söz verdiğim tuhaf gerçek.",
+   "en": "Here is the strange truth I promised."
+  },
+  {
+   "i": 61,
+   "ch": 5,
+   "scene": "future",
+   "start": 308.094,
+   "end": 313.744,
+   "tr": "Dışarıda istediğin yöne gidebilirsin, ama zamanı durduramazsın. Yarın mutlaka gelir.",
+   "en": "Outside, you can move in any direction, but you can't stop time. Tomorrow always comes."
+  },
+  {
+   "i": 62,
+   "ch": 5,
+   "scene": "future",
+   "start": 314.394,
+   "end": 319.032,
+   "tr": "Ufkun içinde ise merkez artık bir yer değil. Merkez, senin geleceğin.",
+   "en": "Inside the horizon, the centre is no longer a place. The centre is your future."
+  },
+  {
+   "i": 63,
+   "ch": 5,
+   "scene": "future",
+   "start": 319.482,
+   "end": 325.363,
+   "tr": "Hangi yöne dönersen dön, motorlarını ne kadar çalıştırırsan çalıştır, her yol merkeze çıkar.",
+   "en": "Whichever way you turn, however hard you fire your engines, every path leads to the centre."
+  },
+  {
+   "i": 64,
+   "ch": 5,
+   "scene": "future",
+   "start": 326.013,
+   "end": 329.009,
+   "tr": "Yarından kaçamadığın gibi, merkezden de kaçamazsın.",
+   "en": "Just as you can't escape tomorrow, you can't escape the centre."
+  },
+  {
+   "i": 65,
+   "ch": 5,
+   "scene": "end",
+   "start": 329.459,
+   "end": 334.966,
+   "tr": "Orada gerçekte ne olduğunu ise kimse bilmiyor. Bildiğimiz fizik orada çöküyor.",
+   "en": "And what is really there, nobody knows. Our physics breaks down there."
+  },
+  {
+   "i": 66,
+   "ch": 5,
+   "scene": "end",
+   "start": 335.616,
+   "end": 344.459,
+   "tr": "Kısacası: küçük kara delik seni ufuktan önce parçalar. Dev olan ise seni sessizce içeri alır, ve geleceğini merkezine çevirir.",
+   "en": "In short: a small black hole tears you apart before the horizon. A giant one lets you in quietly, and turns your future into its centre."
+  },
+  {
+   "i": 67,
+   "ch": 5,
+   "scene": "question",
+   "start": 345.109,
+   "end": 350.602,
+   "tr": "Sıradaki video ne olsun: Güneş patlarsa ne olur, yoksa uzaylılar neden ortada yok?",
+   "en": "What should be next: what if the Sun exploded, or why are there no aliens around?"
+  },
+  {
+   "i": 68,
+   "ch": 5,
+   "scene": "question",
+   "start": 351.252,
+   "end": 356.828,
+   "tr": "Yorumlara yaz, ya da kendi sorunu sor; en çok isteneni bu kanalda bilimsel olarak cevaplayalım.",
+   "en": "Write it in the comments, or ask your own question; we'll answer the most-requested one scientifically on this channel."
+  },
+  {
+   "i": 69,
+   "ch": 5,
+   "scene": "teaser",
+   "start": 357.478,
+   "end": 363.435,
+   "tr": "Bir sonraki büyük soru: Ay bir gece kaybolsaydı ne olurdu? Kaçırmamak için abone ol.",
+   "en": "Next big question: what if the Moon disappeared one night? Subscribe so you don't miss it."
+  }
+ ]
+}
