@@ -5,3 +5,4 @@
 - 13:36 full render started: 2 parts in parallel, ~3.6–4.7 fps each (est. ~22 min)
 - 13:40 Reel cut rendered (22.0 s, 19.8 MB); cover variant A "12,8 SANİYE" chosen (loser B "SPAGETTİ OLURSUN")
 - 13:57 render done (~21 min); concat + mix: 6:06, 59.6 MB, max -1.4 dB, loudnorm -14
+- 14:05 uploaded ObeH_d3-E2U (public), thumbnail ✓, playlist ✓, IG Reel 18204011554386261
