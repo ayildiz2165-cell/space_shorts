@@ -142,6 +142,12 @@ The sandbox has 2 CPU cores and no GPU. A long-video run must finish in **≤ 90
 ## Analytics & learnings
 A daily analytics run reads Windsor `youtube` data (fields: video, video_title, published_at, views via video_view_count, average_view_duration, average_view_percentage, likes, comments, shares, subscribers_gained, engaged_views, traffic_source, country) **and Windsor `instagram` data for account `17841463785247888` (per-Reel plays/views, likes, comments, shares, saves, follower count; call get_fields first; reply to genuine Instagram comments too)**, compares YouTube vs Instagram per video, and writes conclusions here. **Production runs must apply every active learning below.**
 
+### Retitle rule: title + description together (Ayhan 2026-12-30 — every analytics run)
+Whenever a run changes a video's title, it ALSO updates that video's description in the same run (youtube_update_video_details, account 242267):
+1. Keep line 1 = the language label. Line 2 (right under it) = a one-sentence hook that repeats the new title's claim/number (this is the text shown in search).
+2. Replace outdated "Next:" / "subscribe so you don't miss it" lines with real links to videos that are already public (the related long video + the best-performing related Short).
+3. Keep chapters, sources, image credits and "Visuals include AI-generated imagery." unchanged. Note the change in the daily metrics log.
+
 ### Daily metrics log (YouTube lifetime; IG = Instagram)
 | Date (run) | Subs | Channel views | Venus Short | AI Short | IG followers | Notes |
 |---|---|---|---|---|---|---|
