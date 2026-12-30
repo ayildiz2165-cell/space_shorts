@@ -1,0 +1,101 @@
+{
+ "total": 40.79,
+ "lines": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 3.161,
+   "tr": "Ay, her yıl senden üç virgül sekiz santim kaçıyor.",
+   "cap": [
+    "AY KAÇIYOR",
+    "3,8 CM / YIL"
+   ],
+   "en": "Every year, the Moon drifts 3.8 cm away from you."
+  },
+  {
+   "i": 1,
+   "start": 3.411,
+   "end": 6.525,
+   "tr": "Bir çay kaşığı nötron yıldızı, Everest Dağı kadar ağır.",
+   "cap": [
+    "1 ÇAY KAŞIĞI",
+    "= EVEREST"
+   ],
+   "en": "One teaspoon of a neutron star weighs as much as Mount Everest."
+  },
+  {
+   "i": 2,
+   "start": 6.775,
+   "end": 10.249,
+   "tr": "Ay'ın karanlık yüzü mü? Aslında hiç karanlık değil.",
+   "cap": [
+    "AY'IN KARANLIK YÜZÜ"
+   ],
+   "en": "The dark side of the Moon? It isn't dark at all."
+  },
+  {
+   "i": 3,
+   "start": 10.499,
+   "end": 13.875,
+   "tr": "En yakın yıldıza Voyager ile gitsen, yetmiş üç bin yıl sürer.",
+   "cap": [
+    "EN YAKIN YILDIZ",
+    "73.000 YIL"
+   ],
+   "en": "Travelling to the nearest star on Voyager would take 73,000 years."
+  },
+  {
+   "i": 4,
+   "start": 14.425,
+   "end": 21.948,
+   "tr": "Bu kanalda uzayın en şaşırtıcı gerçeklerini, Türkçe ve kısa anlatıyoruz. Hepsi NASA ve ESA kaynaklarıyla doğrulanmış.",
+   "cap": [
+    "UZAYIN EN ŞAŞIRTICI",
+    "GERÇEKLERİ"
+   ],
+   "en": "On this channel we explain the most surprising facts about space, in Turkish and in short. All verified with NASA and ESA sources."
+  },
+  {
+   "i": 5,
+   "start": 22.198,
+   "end": 26.128,
+   "tr": "Doğru bilinen yanlışlar, Ay serisi, kara delikler ve evrenin sonu.",
+   "cap": [
+    "KARA DELİKLER",
+    "EVRENİN SONU"
+   ],
+   "en": "Common myths, the Moon series, black holes and the end of the universe."
+  },
+  {
+   "i": 6,
+   "start": 26.378,
+   "end": 30.332,
+   "tr": "Haftada beş kısa video, her çarşamba da bir Türkçe uzay belgeseli.",
+   "cap": [
+    "HAFTADA 5 SHORTS",
+    "ÇARŞAMBA: BELGESEL"
+   ],
+   "en": "Five Shorts a week, and a Turkish space documentary every Wednesday."
+  },
+  {
+   "i": 7,
+   "start": 30.582,
+   "end": 34.854,
+   "tr": "Merak ettiğin bir uzay sorusu varsa yorumlara yaz, cevabını biz verelim.",
+   "cap": [
+    "SORUNU YORUMA YAZ"
+   ],
+   "en": "Got a space question? Write it in the comments and we'll answer it."
+  },
+  {
+   "i": 8,
+   "start": 35.404,
+   "end": 38.94,
+   "tr": "Evreni merak ediyorsan, doğru yerdesin. Abone ol.",
+   "cap": [
+    "DOĞRU YERDESİN"
+   ],
+   "en": "If you're curious about the universe, you're in the right place. Subscribe."
+  }
+ ]
+}
