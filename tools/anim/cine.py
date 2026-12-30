@@ -235,3 +235,78 @@ def letterbox(frame, a=1.0, ratio=2.39):
     H, W = frame.shape[:2]; bar = int((H - W / ratio) / 2 * a)
     if bar > 0: frame[:bar] = 0; frame[H - bar:] = 0
     return frame
+
+# ------------------------------------------------------------------ Saturn with spinning rings
+def saturn_texture(w=2048, h=1024, seed=4):
+    """procedural Saturn bands (pale gold / tan / cream) with fine turbulence; equirectangular"""
+    r = np.random.default_rng(seed); lat = np.linspace(1, -1, h)[:, None]
+    base = np.array([0.55, 0.72, 0.86])                                   # BGR pale gold
+    bands = np.zeros((h, 1)); acc = 0
+    for k in range(18):
+        f = r.uniform(4, 40); ph = r.uniform(0, 6.28); bands += np.sin(lat * f + ph) / (k + 2)
+    bands = np.tanh(bands * 1.4)
+    n = cv2.resize(r.standard_normal((h // 16, w // 64)).astype(np.float32), (w, h), interpolation=cv2.INTER_CUBIC)
+    sw = cv2.resize(r.standard_normal((h // 4, w // 128)).astype(np.float32), (w, h), interpolation=cv2.INTER_CUBIC)
+    t = bands + 0.08 * n + 0.04 * sw
+    col = np.stack([base[0] + 0.055 * t, base[1] + 0.05 * t, base[2] + 0.04 * t], -1)
+    pole = np.clip((np.abs(lat) - 0.75) / 0.25, 0, 1)[..., None]                # bluish-grey poles
+    col = col * (1 - pole * 0.4) + pole * 0.4 * np.array([0.62, 0.62, 0.58])
+    return (np.clip(col, 0, 1) * 255).astype(np.uint8)
+
+RING = [(1.24, 1.53, 0.18), (1.53, 1.95, 0.95), (1.95, 2.03, 0.05), (2.03, 2.21, 0.65), (2.21, 2.215, 0.02), (2.215, 2.27, 0.55)]  # C, B, Cassini div., A, Encke gap, outer A (radii in Saturn radii)
+class Saturn:
+    def __init__(self, spin=0.25, light=(-0.75, 0.25, 0.6), seed=6):
+        cv2.imwrite(f"{TEX}/saturn_proc.jpg", saturn_texture()); self.g = Globe.__new__(Globe)
+        self.g.kind = "saturn"; self.g.spin = spin; self.g.tex = cv2.imread(f"{TEX}/saturn_proc.jpg"); self.g.latc = math.pi / 2
+        self.g.cl = None; self.g.li = None; L = np.array(light, np.float32); self.g.L = L / np.linalg.norm(L); self.L = self.g.L
+        self.g.atmo = np.array([0.75, 0.85, 1.0], np.float32) * 0.35
+        r = np.random.default_rng(seed); TW, TH = 4096, 512
+        rad = np.linspace(1.2, 2.3, TH)[:, None]; prof = np.zeros((TH, 1))
+        for a, b, o in RING: prof[(rad[:, 0] >= a) & (rad[:, 0] < b)] = o
+        rl = np.zeros((TH, 1))
+        for k in range(14): rl += np.sin(rad * r.uniform(40, 260) + r.uniform(0, 6.28)) / (k + 2)
+        ringlets = 0.78 + 0.22 * np.tanh(rl * 2)                                       # radial ringlet structure
+        prof = cv2.GaussianBlur(prof.astype(np.float32), (1, 0), 1.5) if False else prof
+        clump = cv2.resize(r.standard_normal((TH // 16, 48)).astype(np.float32), (TW, TH), interpolation=cv2.INTER_CUBIC)   # soft azimuthal clumps show the rotation
+        tex = prof * ringlets * (1 + 0.22 * clump)
+        tex = cv2.GaussianBlur(tex.astype(np.float32), (0, 0), sigmaX=6, sigmaY=1.2)
+        self.rtex = np.clip(tex, 0, 1.2).astype(np.float32)
+        self.TW, self.TH = TW, TH
+    def draw(self, bg, t, cx, cy, R, ring_tilt=22.0, roll=-8.0, lat0=None, lon0=0.0):
+        """ring_tilt = how open the rings look (deg); roll = screen rotation of the ring plane"""
+        H, W = bg.shape[:2]; lat0 = ring_tilt if lat0 is None else lat0
+        pad = R * 2.35; x0, x1 = int(max(0, cx - pad)), int(min(W, cx + pad)); y0, y1 = int(max(0, cy - pad)), int(min(H, cy + pad))
+        out = self.g.draw(bg, t, cx, cy, R, lat0, lon0, roll)                     # planet (also gives us alpha-composited globe)
+        if x0 >= x1 or y0 >= y1: return out
+        yy, xx = np.mgrid[y0:y1, x0:x1].astype(np.float32); x = (xx - cx) / R; y = -(yy - cy) / R
+        cr, sr = math.cos(math.radians(roll)), math.sin(math.radians(roll)); xr = x * cr - y * sr; yr = x * sr + y * cr
+        ti = math.radians(ring_tilt); nyv, nzv = math.cos(ti), math.sin(ti)        # ring-plane normal (camera space, after roll)
+        zr = -(yr * nyv) / max(nzv, 1e-3)                                          # ring-plane depth at this pixel
+        # in-plane coordinates
+        u = xr; v = yr * nzv - zr * nyv
+        rr = np.sqrt(u * u + v * v); phi = np.arctan2(v, u)
+        inring = (rr > 1.2) & (rr < 2.3)
+        om = 0.35 * (1.5 / np.maximum(rr, 1.2)) ** 1.5                            # Keplerian: inner ring faster
+        mx = (((phi + om * t) / (2 * np.pi)) % 1.0 * self.TW).astype(np.float32); my = np.clip((rr - 1.2) / 1.1 * self.TH, 0, self.TH - 1).astype(np.float32)
+        dens = cv2.remap(self.rtex, mx, my, cv2.INTER_LINEAR) * inring
+        # planet occludes the ring part behind it; planet shadow falls on the ring
+        r2 = xr * xr + yr * yr; zs = np.sqrt(np.clip(1 - r2, 0, 1)); behind = (r2 < 1) & (zr < zs)
+        P = np.stack([xr, yr, zr], -1); L = np.array([self.L[0], self.L[1], self.L[2]], np.float32)
+        pl = P @ L; perp = P - pl[..., None] * L; shadow = ((np.sum(perp ** 2, -1) < 1) & (pl < 0)).astype(np.float32)
+        lit = (0.35 + 0.65 * abs(float(L[1] * nyv + L[2] * nzv))) * (1 - 0.85 * shadow)
+        col = np.stack([0.62 + 0.25 * dens, 0.74 + 0.2 * dens, 0.86 + 0.1 * dens], -1) * (dens * lit)[..., None]
+        a = np.clip(dens ** 0.8 * 1.05, 0, 1) * (~behind)
+        roi = out[y0:y1, x0:x1].astype(np.float32) / 255
+        out[y0:y1, x0:x1] = (np.clip(roi * (1 - a[..., None]) + col * a[..., None] * 1.15, 0, 1) * 255).astype(np.uint8)
+        return out
+
+class NebulaBG:
+    """real NASA/ESA image as a far, dim, slowly drifting backdrop behind the stars (depth + realism)"""
+    def __init__(self, W, H, path, dim=0.28, blur=2.0):
+        im = cv2.imread(path); s = max(W * 1.25 / im.shape[1], H * 1.25 / im.shape[0])
+        im = cv2.resize(im, None, fx=s, fy=s, interpolation=cv2.INTER_AREA)
+        self.im = cv2.convertScaleAbs(cv2.GaussianBlur(im, (0, 0), blur), alpha=dim); self.W, self.H = W, H
+    def frame(self, t, stars=None, sp=6.0):
+        h, w = self.im.shape[:2]; ox = int((w - self.W) / 2 + math.sin(t * 0.05) * (w - self.W) / 2 * 0.8); oy = int((h - self.H) / 2)
+        f = self.im[oy:oy + self.H, ox:ox + self.W].copy()
+        return cv2.add(f, stars) if stars is not None else f

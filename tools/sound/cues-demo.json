@@ -1,0 +1,4 @@
+[{"type": "mystery_build", "start": 0, "dur": 16, "silence_at": 15.2},
+ {"type": "wonder", "start": 16, "dur": 14},
+ {"type": "majestic", "start": 30, "dur": 18, "storm": [5, 10], "reveal": 12.5},
+ {"type": "home", "start": 48, "dur": 18, "reveal": 13.0}]
