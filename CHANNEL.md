@@ -263,6 +263,8 @@ Long videos (Wed/Sat):
 - ~~How Big Is the Universe, Really? / Does space ever end?~~ (done 2026-12-26)
 - ~~What Happens If You Fall Into a Black Hole?~~ (done 2026-12-30 in TURKISH, ObeH_d3-E2U; an English version is still allowed later for the English audience)
 - [NEXT long, teased at the end of the black-hole video] What If the Moon Disappeared Tonight? / "Ay Bir Gece Kaybolsaydı Ne Olurdu?" (Sat 01-02 English)
+- **[Wed 2027-01-06 · TÜRKÇE · DÜNYA'NIN HİKÂYESİ 1] "Dünya Nasıl Oluştu?"** — see the series plan "DÜNYA'NIN HİKÂYESİ" below (Ayhan 2027-01-01: as a viewer he is most curious how it all BEGAN and how it will END, so these two go first)
+- **[Wed 2027-01-13 · TÜRKÇE · DÜNYA'NIN HİKÂYESİ — FİNAL] "Dünya'nın Sonu Nasıl Olacak?"** — replaces/merges "How Will the Earth End?" in the pillar backlog (an English version is still allowed later)
 - Where Are All the Aliens? The Fermi Paradox in 7 Minutes
 - The Largest Star in the Universe — Size Comparison (Earth → Sun → Betelgeuse → largest known stars; check current record holder)
 - What If the Sun Exploded Tomorrow? (twist: it can't — red giant in ~5 billion years; 8-minute delay)
@@ -277,6 +279,8 @@ Shorts (Sun–Fri):
 - Uranus is tipped on its side: 42 years of daylight (already in ideas — merge)
 - What's left of your house in 7 billion years? (Sun as red giant)
 - Black holes aren't vacuum cleaners: if the Sun became a black hole, Earth's orbit wouldn't change
+- [TR · Dünya'nın Hikâyesi test Short'u] "66 milyon ışık yılı uzaktan bakan biri dinozorları görür mü?" (details in the series plan below)
+- [TR · Dünya'nın Hikâyesi test Short'u] "Uzay boşluğundan sağ dönen hayvan: su ayısı" (details in the series plan below)
 - ~~[Sunday TR-voice test 2026-12-27] Ay her yıl 3,8 cm uzaklaşıyor — tırnağın kadar hızlı~~ (done 2026-12-27)
 
 ### Content pillars (Ayhan, 2026-12-23) — rotate so no pillar runs twice in a row
@@ -285,6 +289,7 @@ Shorts (Sun–Fri):
 3. **The future & the end of Earth** (new): how and when Earth/Sun/galaxy/universe end, what Earth looks like in the far future. Science-based, no fear-mongering: always give the real timescale ("in about 1 billion years…") and end on wonder, not panic. "You are alive to see…" only for real, dated events.
 4. **Second Earths** (new): Earth-like planets, habitable zones, could we live there.
 5. **Astronaut life & space tech** (helmets, toilets, pay, landing).
+6. **Earth's story / Dünya'nın hikâyesi** (new, Ayhan 2027-01-01): beginning → ages → end of Earth, plus life that survives in space. **Every video must be tied to space** (impact, Moon, Sun, light travel time), never a plain nature/history documentary. All the other pillars and backlog topics stay; this one is added next to them.
 Always research first (every run): before picking a topic, do 2–3 web searches for what people currently ask/watch on that pillar (question lists, similar channels' top videos, Turkish searches), and prefer the topic with the clearest real question. Log the pillar in the topic log.
 
 ### Pillar backlog (leads found 2026-12-23 — verify every number before production)
@@ -307,6 +312,26 @@ Second Earths:
 - [Long] Is There Another Earth Out There? (Kepler-452b, TRAPPIST-1, how many Earth-size habitable-zone planets the Milky Way may hold — verify estimate)
 - [Short] The planet where a year is shorter than your work day (ultra-short-period exoplanets; verify)
 - [Short] TRAPPIST-1: seven Earth-size planets around one star (verify how many in the habitable zone)
+
+### DÜNYA'NIN HİKÂYESİ — series plan (Ayhan 2027-01-01; verify every number with a primary source before production)
+Idea from Ayhan: tell Earth's formation and the later ages cinematically in 3–4 videos (dinosaurs, primates), plus creatures that can live in space. His strongest curiosity: **"ilk nasıl oldu" and "sonunda ne olacak"** → publish the two ends first, then decide on the middle from the numbers.
+**Long videos (Turkish, Wednesdays; numbered chapters, GERİLİM + SİNEMATİK KAMERA standards):**
+1. **"Dünya Nasıl Oluştu?"** (01-06) — dust cloud → molten planet → giant impact that made the Moon → first oceans. Open question for the end: where did the water come from? (say what is still debated). Tease the final: "Peki bu hikâye nasıl bitecek?"
+2. **FİNAL: "Dünya'nın Sonu Nasıl Olacak?"** (01-13) — brightening Sun → oceans lost (~1 billion years, model-dependent) → red giant (~5+ billion years; whether Earth is swallowed is debated) → white dwarf. Real timescales, no fear-mongering, end on wonder. Red-stamp myth card: "Güneş patlayacak — YANLIŞ".
+3. **"Dünya'nın İlk Nefesi"** — first life, oxygen, Snowball Earth.
+4. **"Dinozorların Son Günü"** — the asteroid seen from space, impact, the months after (~66 million years ago, Chicxulub).
+5. **"Göktaşı Iskalasaydı Biz Olur muyduk?"** — mammals and primates after the impact; clearly labelled what-if.
+**Go/no-go for 3–5 (review ~2027-01-17 weekly report):** make them if 1 or 2 beats the Turkish black-hole long video on 3-day views, or its AVP is ≥ 40 %. Otherwise keep the topics as Shorts and tell Ayhan.
+**Shorts (Turkish; 2–3 per long video, normal format rules):**
+- "66 milyon ışık yılı uzaktan bakan biri dinozorları görür mü?" — light left Earth 66 million years ago; twist: the telescope would have to be impossibly large. Frame 0: Earth + "66 MİLYON IŞIK YILI".
+- "Uzay boşluğundan sağ dönen hayvan" — tardigrades, ESA Foton-M3, Sept 2007, 10 days of open vacuum ([ESA](https://www.esa.int/Our_Activities/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space)). Honest: dried-out dormant state; few survived vacuum + full solar UV.
+- "Dünya'nın 4,5 milyar yılı 24 saat olsaydı" — humans arrive in the last seconds (compute, show the clock).
+- "Ay, Dünya'dan koptu" — giant-impact hypothesis (leading theory, say so).
+- "5 büyük yok oluş: hangisinde uzayın parmağı vardı?" — only the last has strong impact evidence (verify).
+- "Uzay istasyonunun dışında yıllarca yaşayan bakteri" (Tanpopo / Deinococcus; verify duration).
+- "Europa'nın buzunun altında ne var?" — ocean evidence, no claim of life.
+- "250 milyon yıl sonra Dünya" — merge with the supercontinent Short in the pillar backlog.
+**Visuals (agreed with Ayhan's idea of realistic dinosaurs, within what we can do well):** code cannot draw realistic moving dinosaurs and a bad one looks cheap. Use silhouettes against fire/dust light, shadows, footprints, parallax and camera moves over realistic still images, and the asteroid seen from orbit. Never use clips or stills from films, series or documentaries; third-party images only with a verified free licence, credited in the description. Label reconstructions as "canlandırma" and use the AI-imagery note when it applies.
 
 ### Topic ideas (high-potential, not yet in the topic log)
 _New 2026-12-31 (2027 calendar from The Planetary Society + MIT Technology Review; audience = Turkish speakers; verify every number with a primary source before production):_
