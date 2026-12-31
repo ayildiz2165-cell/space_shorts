@@ -1,0 +1,59 @@
+{
+ "total": 26.597,
+ "lines": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 5.51,
+   "tr": "Uzay istasyonunda yeni yıl, bir günde tam on altı kez gelir. Peki onlar hangi saatte kutlar?",
+   "cap": "16 KEZ YILBAŞI",
+   "scene": "open",
+   "en": "On the space station, the new year arrives 16 times in a single day. So when do they celebrate?"
+  },
+  {
+   "i": 1,
+   "start": 5.76,
+   "end": 10.286,
+   "tr": "Saatte yirmi sekiz bin kilometre hızla, Dünya'nın çevresini doksan dakikada döner.",
+   "cap": "90 DAKİKADA 1 TUR",
+   "scene": "orbit",
+   "en": "At about 28,000 km/h, it circles Earth every 90 minutes."
+  },
+  {
+   "i": 2,
+   "start": 10.486,
+   "end": 13.459,
+   "tr": "Yani günde on altı gün doğumu, on altı gün batımı.",
+   "cap": "16 GÜN DOĞUMU",
+   "scene": "sunrise",
+   "en": "That's 16 sunrises and 16 sunsets every day."
+  },
+  {
+   "i": 3,
+   "start": 13.759,
+   "end": 17.265,
+   "tr": "Her turda, gece yarısının yeni vurduğu bir yerin üstünden geçer.",
+   "cap": "HER TURDA GECE YARISI",
+   "scene": "midnight",
+   "en": "On every lap, it flies over a place where midnight has just struck."
+  },
+  {
+   "i": 4,
+   "start": 17.515,
+   "end": 20.232,
+   "tr": "Ve bir günde, Ay'a gidip dönecek kadar yol yapar.",
+   "cap": "AY'A GİDİŞ-DÖNÜŞ",
+   "scene": "moon",
+   "en": "And in one day, it travels about as far as the Moon and back."
+  },
+  {
+   "i": 5,
+   "start": 20.932,
+   "end": 26.597,
+   "tr": "Cevap: Greenwich saatiyle gece yarısı. Türkiye'de sabahın üçü. Ama o saate kadar,",
+   "cap": "TÜRKİYE'DE 03:00",
+   "scene": "answer",
+   "en": "The answer: midnight Greenwich time. 3 a.m. in Türkiye. But until then,"
+  }
+ ]
+}
