@@ -1,0 +1,68 @@
+{
+ "total": 28.726,
+ "lines": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 3.786,
+   "tr": "Parmağındaki altın, Dünya'da oluşmadı. Peki nerede doğdu?",
+   "cap": "ALTIN DÜNYA'NIN DEĞİL",
+   "scene": "open",
+   "en": "The gold on your finger was not made on Earth. So where was it born?"
+  },
+  {
+   "i": 1,
+   "start": 4.036,
+   "end": 7.998,
+   "tr": "Dünya doğmadan çok önce, iki ölü yıldız, iki nötron yıldızı çarpıştı.",
+   "cap": "2 ÖLÜ YILDIZ",
+   "scene": "spiral",
+   "en": "Long before Earth was born, two dead stars, two neutron stars, collided."
+  },
+  {
+   "i": 2,
+   "start": 8.198,
+   "end": 10.911,
+   "tr": "Çarpışmanın ateşinde, altın ve platin doğdu.",
+   "cap": "ALTIN DOĞDU",
+   "scene": "merge",
+   "en": "In the fire of the collision, gold and platinum were born."
+  },
+  {
+   "i": 3,
+   "start": 11.161,
+   "end": 15.269,
+   "tr": "Bunu ilk kez iki bin on yedide gördük, yüz otuz milyon ışık yılı ötede.",
+   "cap": "130 MİLYON IŞIK YILI",
+   "scene": "seen",
+   "en": "We first saw this in 2017, 130 million light-years away."
+  },
+  {
+   "i": 4,
+   "start": 15.469,
+   "end": 18.932,
+   "tr": "O tek çarpışma, en az on Dünya kütlesi kadar altın üretti.",
+   "cap": "10 DÜNYA KADAR ALTIN",
+   "scene": "tenearths",
+   "en": "That single collision made at least ten Earth masses of gold."
+  },
+  {
+   "i": 5,
+   "start": 19.232,
+   "end": 24.425,
+   "tr": "İnsanlığın çıkardığı bütün altın ise, kenarı yirmi iki virgül altı metre olan bir küpe sığar.",
+   "cap": "22,6 METRELİK KÜP",
+   "scene": "cube",
+   "en": "All the gold humanity has ever mined would fit in a cube about 22.6 metres wide."
+  },
+  {
+   "i": 6,
+   "start": 24.925,
+   "end": 28.726,
+   "tr": "Yani yüzüğün, bir yıldız mezarından geldi. İşte bu yüzden,",
+   "cap": "YILDIZ MEZARI",
+   "scene": "ring",
+   "en": "So your ring came from a stellar graveyard. That's why"
+  }
+ ]
+}
