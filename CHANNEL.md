@@ -276,6 +276,12 @@ Long videos (Wed/Sat):
 - What If the Sun Exploded Tomorrow? (twist: it can't — red giant in ~5 billion years; 8-minute delay)
 - What If You Spent One Day on Every Planet?
 Shorts (Sun–Fri):
+- **[FIXED Sun 2027-01-03 · TR] Quadrantids "Yıldız Kayması Yıldız Değil ☄️"** — unchanged (details in the Experiments queue).
+- **[FIXED Mon 2027-01-04 · TR · approved by Ayhan 2027-01-02, his own find via euronews_tr] "64 Işık Yılı Uzaktan Sinyal Geldi 📡"** — radio bursts from the planet Beta Pictoris b. Fits the plan: the gold Short had 514 views after ~17 h (≥ 300), so the "next 2 Shorts must be Moon/sky" rule is not triggered.
+   - Format: number + mystery, NOT the YANLIŞ stamp (Sunday is already a myth Short; never 2 identical formats in a row). Frame 0: huge glowing planet with moving radio waves + "64 IŞIK YILINDAN SİNYAL". Gap: who sent it? Answer in the last 3 s: not aliens, the planet itself. Never suggest it may be life.
+   - Facts (primary: arXiv 2609.16720, Ortiz Ceballos, Berger, Cendes; Harvard & Smithsonian CfA + Univ. of Oregon): MeerKAT, South Africa, 4 observations 2025-02 → 2026-05, 0.85–3.5 GHz; position matches the planet, host star excluded at 4.4 sigma; likely electron cyclotron maser emission (electrons in a strong magnetic field, Jupiter-like); field ≥ 1.25 kG (thousands of times Earth's); ~12 Jupiter masses, ~1,700 K, 19.63 pc ≈ 64 ly, age 23 ± 8 Myr (younger than the end of the dinosaurs); a signal received in 2025 left around 1961.
+   - Honesty: PREPRINT (Sept 2026), no journal publication found on 2027-01-02 → re-check before production; say "ilk bulgulara göre", never "kanıtlandı" or "dün/bugün bulundu"; don't say "first radio signal from space" (it is the first reported DIRECT detection from an exoplanet). Label visuals "Illustration". Don't reuse Euronews text or its image.
+   - EVET/HAYIR: "İlk aklına uzaylılar mı geldi?"
 - ~~What happens if you take your helmet off in space?~~ (done 2026-12-24)
 - ~~Why astronauts can't walk after landing~~ (done 2026-12-25)
 - ~~The fastest star ever found~~ (done 2026-12-28, S4714)
