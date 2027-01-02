@@ -1,0 +1,873 @@
+{
+ "total": 418.387,
+ "chapters": [
+  {
+   "ch": 1,
+   "start": 28.822
+  },
+  {
+   "ch": 2,
+   "start": 97.763
+  },
+  {
+   "ch": 3,
+   "start": 153.714
+  },
+  {
+   "ch": 4,
+   "start": 211.809
+  },
+  {
+   "ch": 5,
+   "start": 286.006
+  }
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "ch": 0,
+   "scene": "open",
+   "start": 0.25,
+   "end": 3.461,
+   "tr": "Bu gece, tam saat dokuzda, Ay gökyüzünden kayboluyor.",
+   "en": "Tonight, at exactly nine o'clock, the Moon disappears from the sky."
+  },
+  {
+   "i": 1,
+   "ch": 0,
+   "scene": "open",
+   "start": 3.811,
+   "end": 7.875,
+   "tr": "Patlama yok. Çarpışma yok. Sadece yok oluyor.",
+   "en": "No explosion. No crash. It simply vanishes."
+  },
+  {
+   "i": 2,
+   "ch": 0,
+   "scene": "open",
+   "start": 8.475,
+   "end": 9.748,
+   "tr": "Peki sonra ne olur?",
+   "en": "So what happens next?"
+  },
+  {
+   "i": 3,
+   "ch": 0,
+   "scene": "hook",
+   "start": 10.648,
+   "end": 14.015,
+   "tr": "Denizler taşar mı? Dünya yörüngesinden fırlar mı?",
+   "en": "Do the seas flood? Does Earth fly out of its orbit?"
+  },
+  {
+   "i": 4,
+   "ch": 0,
+   "scene": "hook",
+   "start": 14.315,
+   "end": 18.221,
+   "tr": "Bugün bu gecenin ardından gelecek beş değişikliği tek tek göreceğiz.",
+   "en": "Today we'll go through the five changes that follow this night, one by one."
+  },
+  {
+   "i": 5,
+   "ch": 0,
+   "scene": "hook",
+   "start": 18.521,
+   "end": 21.69,
+   "tr": "İlk dördünü bu gece ya da birkaç gün içinde fark edersin.",
+   "en": "You'd notice the first four tonight or within a few days."
+  },
+  {
+   "i": 6,
+   "ch": 0,
+   "scene": "hook",
+   "start": 21.99,
+   "end": 28.222,
+   "tr": "Ama beşincisi en sinsisi. Hemen gelmez. Ve belki de bugün burada olmamızın sebebi odur.",
+   "en": "But the fifth is the sneakiest. It doesn't come right away. And it may be the reason we're here at all."
+  },
+  {
+   "i": 7,
+   "ch": 1,
+   "scene": "delay",
+   "start": 31.822,
+   "end": 34.021,
+   "tr": "Saat dokuz. Ay yok oldu.",
+   "en": "Nine o'clock. The Moon is gone."
+  },
+  {
+   "i": 8,
+   "ch": 1,
+   "scene": "delay",
+   "start": 34.321,
+   "end": 35.997,
+   "tr": "Ama sen onu hâlâ görüyorsun.",
+   "en": "But you can still see it."
+  },
+  {
+   "i": 9,
+   "ch": 1,
+   "scene": "delay",
+   "start": 36.297,
+   "end": 40.326,
+   "tr": "Çünkü Ay'dan çıkan ışık, üç yüz seksen dört bin kilometre yol gelir.",
+   "en": "Because light from the Moon travels 384,000 kilometres to reach you."
+  },
+  {
+   "i": 10,
+   "ch": 1,
+   "scene": "delay",
+   "start": 40.526,
+   "end": 42.816,
+   "tr": "Bu yolculuk bir virgül üç saniye sürer.",
+   "en": "That trip takes 1.3 seconds."
+  },
+  {
+   "i": 11,
+   "ch": 1,
+   "scene": "delay",
+   "start": 43.116,
+   "end": 47.129,
+   "tr": "Yani bir virgül üç saniye boyunca, artık var olmayan bir Ay'a bakarsın.",
+   "en": "So for 1.3 seconds, you're looking at a Moon that no longer exists."
+  },
+  {
+   "i": 12,
+   "ch": 1,
+   "scene": "delay",
+   "start": 47.429,
+   "end": 53.676,
+   "tr": "Balkonda olan herkes aynı anda başını kaldırır. Az önce orada olan parlak daire, bir anda söner.",
+   "en": "Everyone out on a balcony looks up at the same moment. The bright disc that was just there goes dark."
+  },
+  {
+   "i": 13,
+   "ch": 1,
+   "scene": "delay",
+   "start": 53.976,
+   "end": 58.808,
+   "tr": "Çekim kuvvetindeki değişim de aynı hızla gelir. Sonra, gökyüzü boşalır.",
+   "en": "The change in gravity arrives just as fast. Then the sky is empty."
+  },
+  {
+   "i": 14,
+   "ch": 1,
+   "scene": "bary",
+   "start": 59.408,
+   "end": 64.722,
+   "tr": "Şimdi çoğumuzun aklına gelen korku: Ay gidince Dünya yörüngesinden çıkıp uzaya savrulur mu?",
+   "en": "Now the fear most of us have: without the Moon, does Earth get flung out of its orbit?"
+  },
+  {
+   "i": 15,
+   "ch": 1,
+   "scene": "bary",
+   "start": 65.022,
+   "end": 65.63,
+   "tr": "Hayır.",
+   "en": "No."
+  },
+  {
+   "i": 16,
+   "ch": 1,
+   "scene": "bary",
+   "start": 66.13,
+   "end": 69.384,
+   "tr": "Dünya ve Ay, aslında ortak bir nokta etrafında döner.",
+   "en": "Earth and the Moon actually circle a shared point."
+  },
+  {
+   "i": 17,
+   "ch": 1,
+   "scene": "bary",
+   "start": 69.584,
+   "end": 74.896,
+   "tr": "Çünkü Ay, Dünya'nın kütlesinin yaklaşık seksende biri kadar. Dünya çok daha ağır.",
+   "en": "Because the Moon has only about one eightieth of Earth's mass. Earth is far heavier."
+  },
+  {
+   "i": 18,
+   "ch": 1,
+   "scene": "bary",
+   "start": 75.096,
+   "end": 79.246,
+   "tr": "Bu nokta Dünya'nın içinde, yüzeyin yaklaşık bin yedi yüz kilometre altında.",
+   "en": "That point is inside Earth, about 1,700 kilometres below the surface."
+  },
+  {
+   "i": 19,
+   "ch": 1,
+   "scene": "bary",
+   "start": 79.446,
+   "end": 84.046,
+   "tr": "Ay kaybolunca Dünya'nın o küçük ay boyu yalpalaması biter. Hepsi bu.",
+   "en": "When the Moon vanishes, Earth's small monthly wobble stops. That's all."
+  },
+  {
+   "i": 20,
+   "ch": 1,
+   "scene": "bary",
+   "start": 84.346,
+   "end": 87.477,
+   "tr": "Güneş'in etrafındaki yolumuz neredeyse hiç değişmez.",
+   "en": "Our path around the Sun barely changes."
+  },
+  {
+   "i": 21,
+   "ch": 1,
+   "scene": "bary",
+   "start": 87.777,
+   "end": 92.445,
+   "tr": "Dünya'nın yörüngesini belirleyen Ay değil, Güneş. Ve Güneş hâlâ yerinde.",
+   "en": "It's the Sun, not the Moon, that sets Earth's orbit. And the Sun is still there."
+  },
+  {
+   "i": 22,
+   "ch": 1,
+   "scene": "bary",
+   "start": 92.745,
+   "end": 97.163,
+   "tr": "Birinci değişiklik: kıyamet yok. Ama gece, artık eskisi gibi değil.",
+   "en": "Change number one: no apocalypse. But the night is not the same anymore."
+  },
+  {
+   "i": 23,
+   "ch": 2,
+   "scene": "night",
+   "start": 100.763,
+   "end": 103.492,
+   "tr": "Dolunay, gece gökyüzündeki en parlak şeydir.",
+   "en": "The full Moon is the brightest thing in the night sky."
+  },
+  {
+   "i": 24,
+   "ch": 2,
+   "scene": "night",
+   "start": 103.692,
+   "end": 108.045,
+   "tr": "Güneş'ten yaklaşık dört yüz bin kat sönüktür, ama bir patikayı görmene yeter.",
+   "en": "It's about 400,000 times dimmer than the Sun, but bright enough to see a path."
+  },
+  {
+   "i": 25,
+   "ch": 2,
+   "scene": "night",
+   "start": 108.345,
+   "end": 110.907,
+   "tr": "Ay yoksa, her gece Ay'sız bir gece olur.",
+   "en": "Without the Moon, every night is a moonless night."
+  },
+  {
+   "i": 26,
+   "ch": 2,
+   "scene": "night",
+   "start": 111.107,
+   "end": 114.255,
+   "tr": "Şehirde sokak lambaları yüzünden belki fark etmezsin.",
+   "en": "In the city, with street lights, you might not even notice."
+  },
+  {
+   "i": 27,
+   "ch": 2,
+   "scene": "night",
+   "start": 114.455,
+   "end": 117.094,
+   "tr": "Ama şehirden uzakta, karanlık kapkara olur.",
+   "en": "But far from the city, the dark becomes pitch black."
+  },
+  {
+   "i": 28,
+   "ch": 2,
+   "scene": "night",
+   "start": 117.294,
+   "end": 121.082,
+   "tr": "İyi tarafı da var: Samanyolu her gece olanca parlaklığıyla görünür.",
+   "en": "There's a bright side too: the Milky Way shows up in full every single night."
+  },
+  {
+   "i": 29,
+   "ch": 2,
+   "scene": "night",
+   "start": 121.682,
+   "end": 128.817,
+   "tr": "Gökbilimciler belki sevinir. Ama geceleri kıyıda yürüyen bir balıkçı için, Ay'ın ışığı yıllarca yol gösteren bir fenerdi.",
+   "en": "Astronomers might be happy. But for a fisherman walking the shore at night, moonlight was a lamp for centuries."
+  },
+  {
+   "i": 30,
+   "ch": 2,
+   "scene": "animals",
+   "start": 129.317,
+   "end": 132.001,
+   "tr": "Asıl sorun, Ay ışığına göre yaşayan canlılar.",
+   "en": "The real problem is for the creatures that live by moonlight."
+  },
+  {
+   "i": 31,
+   "ch": 2,
+   "scene": "animals",
+   "start": 132.201,
+   "end": 135.479,
+   "tr": "Geceleri avlanan birçok hayvan, avını Ay ışığında bulur.",
+   "en": "Many night hunters find their prey by moonlight."
+  },
+  {
+   "i": 32,
+   "ch": 2,
+   "scene": "animals",
+   "start": 135.679,
+   "end": 138.362,
+   "tr": "Avlar ise karanlıkta saklanmayı öğrenmiştir.",
+   "en": "Their prey has learned to hide in the dark."
+  },
+  {
+   "i": 33,
+   "ch": 2,
+   "scene": "animals",
+   "start": 138.562,
+   "end": 144.439,
+   "tr": "Mercanlar bile bazı denizlerde yılda bir kez, dolunaydan sonraki gecelerde hep birlikte yumurta bırakır.",
+   "en": "Even corals in some seas spawn together once a year, on the nights after a full Moon."
+  },
+  {
+   "i": 34,
+   "ch": 2,
+   "scene": "animals",
+   "start": 144.639,
+   "end": 148.361,
+   "tr": "Bilim insanlarına göre ay ışığı, onlar için bir saat gibi çalışıyor.",
+   "en": "Scientists think moonlight works like a clock for them."
+  },
+  {
+   "i": 35,
+   "ch": 2,
+   "scene": "animals",
+   "start": 148.661,
+   "end": 153.114,
+   "tr": "Bu saat bir gecede durur. İkinci değişiklik: doğanın takvimi bozulur.",
+   "en": "That clock stops overnight. Change number two: nature's calendar breaks."
+  },
+  {
+   "i": 36,
+   "ch": 3,
+   "scene": "tides",
+   "start": 156.714,
+   "end": 158.513,
+   "tr": "Ertesi sabah sahile iniyorsun.",
+   "en": "The next morning you walk down to the beach."
+  },
+  {
+   "i": 37,
+   "ch": 3,
+   "scene": "tides",
+   "start": 158.713,
+   "end": 161.316,
+   "tr": "Deniz taşmamış. Ama bir şey eksik.",
+   "en": "The sea hasn't flooded. But something is missing."
+  },
+  {
+   "i": 38,
+   "ch": 3,
+   "scene": "tides",
+   "start": 161.616,
+   "end": 163.874,
+   "tr": "Gelgitin büyük kısmını Ay'ın çekimi yapar.",
+   "en": "Most of the tide is made by the Moon's pull."
+  },
+  {
+   "i": 39,
+   "ch": 3,
+   "scene": "tides",
+   "start": 164.074,
+   "end": 169.238,
+   "tr": "Ay, Dünya'nın kendisine yakın tarafını biraz daha güçlü çeker ve okyanuslar iki yandan kabarır.",
+   "en": "The Moon pulls the near side of Earth a bit harder, and the oceans bulge on two sides."
+  },
+  {
+   "i": 40,
+   "ch": 3,
+   "scene": "tmyth",
+   "start": 169.538,
+   "end": 172.998,
+   "tr": "Ama gelgiti sadece Ay yapar demek de doğru bilinen bir yanlış.",
+   "en": "But saying only the Moon makes tides is a myth too."
+  },
+  {
+   "i": 41,
+   "ch": 3,
+   "scene": "tmyth",
+   "start": 173.198,
+   "end": 177.548,
+   "tr": "Güneş de okyanusları çeker. Gücü, Ay'ınkinin yarısından biraz az.",
+   "en": "The Sun pulls the oceans too, with a little less than half the Moon's force."
+  },
+  {
+   "i": 42,
+   "ch": 3,
+   "scene": "tmyth",
+   "start": 177.848,
+   "end": 182.532,
+   "tr": "Ay gidince gelgitler bitmez. Ama bugünkünün yaklaşık üçte birine iner.",
+   "en": "Without the Moon, tides don't stop. But they shrink to about a third of today's."
+  },
+  {
+   "i": 43,
+   "ch": 3,
+   "scene": "tmyth",
+   "start": 182.832,
+   "end": 186.949,
+   "tr": "Kanada'daki Fundy Körfezi'nde deniz bugün on altı metreye kadar yükselir.",
+   "en": "In Canada's Bay of Fundy, the sea rises up to 16 metres today."
+  },
+  {
+   "i": 44,
+   "ch": 3,
+   "scene": "tmyth",
+   "start": 187.149,
+   "end": 190.165,
+   "tr": "Ay'sız bir dünyada o dev dalgalanma küçücük kalırdı.",
+   "en": "In a world without the Moon, that giant swing would be small."
+  },
+  {
+   "i": 45,
+   "ch": 3,
+   "scene": "tmyth",
+   "start": 190.465,
+   "end": 196.18,
+   "tr": "Gelgit havuzlarında yaşayan yengeçler, midyeler, deniz yıldızları için bu, evlerinin kaybolması demek.",
+   "en": "For the crabs, mussels and starfish of tide pools, that means losing their home."
+  },
+  {
+   "i": 46,
+   "ch": 3,
+   "scene": "tmyth",
+   "start": 196.48,
+   "end": 201.945,
+   "tr": "Bir de bahar gelgitleri var: Güneş ve Ay aynı hizaya gelince, kabarma en yükseğe çıkar.",
+   "en": "And there are spring tides: when the Sun and Moon line up, the bulge is at its highest."
+  },
+  {
+   "i": 47,
+   "ch": 3,
+   "scene": "tmyth",
+   "start": 202.145,
+   "end": 207.402,
+   "tr": "Ay'sız bir dünyada bu ritim de kaybolur. Her gün, aşağı yukarı aynı küçük gelgit.",
+   "en": "Without the Moon, that rhythm disappears too. Every day, roughly the same small tide."
+  },
+  {
+   "i": 48,
+   "ch": 3,
+   "scene": "tmyth",
+   "start": 207.702,
+   "end": 211.209,
+   "tr": "Üçüncü değişiklik: okyanus nefes almayı neredeyse bırakır.",
+   "en": "Change number three: the ocean almost stops breathing."
+  },
+  {
+   "i": 49,
+   "ch": 4,
+   "scene": "eclipse",
+   "start": 214.809,
+   "end": 216.803,
+   "tr": "İki bin yirmi yedi, iki Ağustos.",
+   "en": "August 2, 2027."
+  },
+  {
+   "i": 50,
+   "ch": 4,
+   "scene": "eclipse",
+   "start": 217.003,
+   "end": 222.844,
+   "tr": "Bu tarihte yüzyılın tam Güneş tutulması olacak. Bazı yerlerde altı dakikadan uzun sürecek.",
+   "en": "That day brings the total solar eclipse of the century, lasting over six minutes in some places."
+  },
+  {
+   "i": 51,
+   "ch": 4,
+   "scene": "eclipse",
+   "start": 223.044,
+   "end": 224.776,
+   "tr": "Ay yoksa, bu tutulma da yok.",
+   "en": "Without the Moon, there's no eclipse."
+  },
+  {
+   "i": 52,
+   "ch": 4,
+   "scene": "eclipse",
+   "start": 224.976,
+   "end": 231.647,
+   "tr": "Tam tutulma aslında şanslı bir tesadüf: Güneş, Ay'dan yaklaşık dört yüz kat büyük, ama yaklaşık dört yüz kat da uzak.",
+   "en": "A total eclipse is actually a lucky coincidence: the Sun is about 400 times bigger than the Moon, but also about 400 times farther away."
+  },
+  {
+   "i": 53,
+   "ch": 4,
+   "scene": "eclipse",
+   "start": 231.847,
+   "end": 234.839,
+   "tr": "Bu yüzden ikisi gökte neredeyse aynı boyda görünür.",
+   "en": "That's why the two look almost the same size in the sky."
+  },
+  {
+   "i": 54,
+   "ch": 4,
+   "scene": "eclipse",
+   "start": 235.039,
+   "end": 238.931,
+   "tr": "Ne Güneş tutulması, ne Ay tutulması. Bir daha hiçbir zaman.",
+   "en": "No solar eclipses, no lunar eclipses. Never again."
+  },
+  {
+   "i": 55,
+   "ch": 4,
+   "scene": "calendar",
+   "start": 239.531,
+   "end": 242.349,
+   "tr": "Dahası, zamanı ölçme şeklimiz de Ay'dan gelir.",
+   "en": "What's more, the way we measure time comes from the Moon."
+  },
+  {
+   "i": 56,
+   "ch": 4,
+   "scene": "calendar",
+   "start": 242.549,
+   "end": 248.031,
+   "tr": "Türkçede ay kelimesinin hem gökteki Ay'ı, hem de takvimdeki ayı anlatması tesadüf değil.",
+   "en": "It's no accident that the Turkish word 'ay' means both the Moon and the month."
+  },
+  {
+   "i": 57,
+   "ch": 4,
+   "scene": "calendar",
+   "start": 248.231,
+   "end": 251.869,
+   "tr": "Ay'ın evreleri yaklaşık yirmi dokuz buçuk günde bir tekrarlanır.",
+   "en": "The Moon's phases repeat about every 29.5 days."
+  },
+  {
+   "i": 58,
+   "ch": 4,
+   "scene": "calendar",
+   "start": 252.069,
+   "end": 258.037,
+   "tr": "Hicri takvim tamamen buna dayanır. O yüzden Ramazan her yıl yaklaşık on bir gün erken gelir.",
+   "en": "The Hijri calendar is built entirely on this. That's why Ramadan comes about 11 days earlier each year."
+  },
+  {
+   "i": 59,
+   "ch": 4,
+   "scene": "calendar",
+   "start": 258.237,
+   "end": 260.792,
+   "tr": "Ay olmasaydı, ay diye bir şey de olmazdı.",
+   "en": "Without the Moon, there would be no month either."
+  },
+  {
+   "i": 60,
+   "ch": 4,
+   "scene": "days",
+   "start": 261.092,
+   "end": 264.569,
+   "tr": "Ama Ay, sadece takvimi değil, günün uzunluğunu da etkiliyor.",
+   "en": "But the Moon doesn't just shape the calendar. It shapes the length of the day too."
+  },
+  {
+   "i": 61,
+   "ch": 4,
+   "scene": "days",
+   "start": 264.769,
+   "end": 269.095,
+   "tr": "Okyanusları çeken Ay, aynı zamanda Dünya'nın dönüşünü yavaş yavaş frenliyor.",
+   "en": "As it pulls on the oceans, the Moon slowly brakes Earth's spin."
+  },
+  {
+   "i": 62,
+   "ch": 4,
+   "scene": "days",
+   "start": 269.295,
+   "end": 272.779,
+   "tr": "Dünya çok gençken, bir gün sadece birkaç saat sürüyordu.",
+   "en": "When Earth was very young, a day lasted only a few hours."
+  },
+  {
+   "i": 63,
+   "ch": 4,
+   "scene": "days",
+   "start": 272.979,
+   "end": 277.068,
+   "tr": "Milyarlarca yıllık bu frenleme sayesinde bugün günümüz yirmi dört saat.",
+   "en": "Thanks to billions of years of this braking, our day is 24 hours today."
+  },
+  {
+   "i": 64,
+   "ch": 4,
+   "scene": "days",
+   "start": 277.268,
+   "end": 282.165,
+   "tr": "Ay kaybolursa fren de neredeyse biter. Günler artık çok daha yavaş uzar.",
+   "en": "If the Moon vanished, the brake would nearly stop. Days would lengthen far more slowly."
+  },
+  {
+   "i": 65,
+   "ch": 4,
+   "scene": "days",
+   "start": 282.465,
+   "end": 285.406,
+   "tr": "Dördüncü değişiklik: gökyüzündeki saat durur.",
+   "en": "Change number four: the clock in the sky stops."
+  },
+  {
+   "i": 66,
+   "ch": 5,
+   "scene": "spin",
+   "start": 289.006,
+   "end": 291.434,
+   "tr": "Ve şimdi, söz verdiğim beşinci değişiklik.",
+   "en": "And now, the fifth change I promised."
+  },
+  {
+   "i": 67,
+   "ch": 5,
+   "scene": "spin",
+   "start": 291.734,
+   "end": 297.829,
+   "tr": "Bu, bu gece olmaz. Bin yılda da olmaz. Ama milyonlarca yılda her şeyi değiştirebilir.",
+   "en": "It doesn't happen tonight. Not in a thousand years either. But over millions of years it could change everything."
+  },
+  {
+   "i": 68,
+   "ch": 5,
+   "scene": "spin",
+   "start": 298.129,
+   "end": 303.505,
+   "tr": "Dünya'nın ekseni yirmi üç buçuk derece eğiktir. Mevsimler bu eğiklik yüzünden var.",
+   "en": "Earth's axis is tilted about 23.5 degrees. The seasons exist because of that tilt."
+  },
+  {
+   "i": 69,
+   "ch": 5,
+   "scene": "spin",
+   "start": 303.705,
+   "end": 308.677,
+   "tr": "Diğer gezegenler Dünya'yı sürekli hafifçe çekiştirir ve bu ekseni sallamaya çalışır.",
+   "en": "The other planets keep tugging at Earth and try to rock that axis."
+  },
+  {
+   "i": 70,
+   "ch": 5,
+   "scene": "spin",
+   "start": 308.877,
+   "end": 312.43,
+   "tr": "Büyük Ay ise bir topacın ağırlığı gibi, ekseni yerinde tutar.",
+   "en": "The big Moon acts like the weight of a spinning top, holding the axis steady."
+  },
+  {
+   "i": 71,
+   "ch": 5,
+   "scene": "spin",
+   "start": 313.03,
+   "end": 320.667,
+   "tr": "Bugün bu eğiklik bile sabit değil: yaklaşık kırk bir bin yılda, yirmi iki ile yirmi dört buçuk derece arasında hafifçe gidip gelir.",
+   "en": "Even today the tilt isn't fixed: over about 41,000 years it gently rocks between about 22 and 24.5 degrees."
+  },
+  {
+   "i": 72,
+   "ch": 5,
+   "scene": "spin",
+   "start": 320.867,
+   "end": 324.253,
+   "tr": "Küçük bir salınım. Çünkü Ay onu sıkıca tutuyor.",
+   "en": "A small swing. Because the Moon holds it tight."
+  },
+  {
+   "i": 73,
+   "ch": 5,
+   "scene": "mars",
+   "start": 324.853,
+   "end": 326.178,
+   "tr": "Komşumuz Mars'a bak.",
+   "en": "Look at our neighbour, Mars."
+  },
+  {
+   "i": 74,
+   "ch": 5,
+   "scene": "mars",
+   "start": 326.378,
+   "end": 328.575,
+   "tr": "Onun sadece iki minicik uydusu var.",
+   "en": "It only has two tiny moons."
+  },
+  {
+   "i": 75,
+   "ch": 5,
+   "scene": "mars",
+   "start": 328.775,
+   "end": 334.091,
+   "tr": "Hesaplara göre Mars'ın ekseni, milyonlarca yıl içinde en az kırk beş dereceye kadar savrulmuş.",
+   "en": "Calculations show Mars's axis has swung to at least 45 degrees over millions of years."
+  },
+  {
+   "i": 76,
+   "ch": 5,
+   "scene": "mars",
+   "start": 334.291,
+   "end": 339.256,
+   "tr": "Eksen bu kadar savrulunca iklim de altüst olur: kutuplardaki buzlar bile yer değiştirir.",
+   "en": "When the axis swings that far, the climate turns upside down: even the polar ice moves."
+  },
+  {
+   "i": 77,
+   "ch": 5,
+   "scene": "debate",
+   "start": 339.856,
+   "end": 341.952,
+   "tr": "Peki Ay'sız Dünya da böyle mi olurdu?",
+   "en": "So would Earth, without the Moon, end up like that?"
+  },
+  {
+   "i": 78,
+   "ch": 5,
+   "scene": "debate",
+   "start": 342.152,
+   "end": 344.957,
+   "tr": "Dürüst cevap: bilim insanları hâlâ tartışıyor.",
+   "en": "The honest answer: scientists are still debating it."
+  },
+  {
+   "i": 79,
+   "ch": 5,
+   "scene": "debate",
+   "start": 345.157,
+   "end": 349.954,
+   "tr": "Bin dokuz yüz doksan üçteki ünlü bir hesaba göre eksen çılgınca savrulabilirdi.",
+   "en": "A famous calculation from 1993 said the axis could swing wildly."
+  },
+  {
+   "i": 80,
+   "ch": 5,
+   "scene": "debate",
+   "start": 350.154,
+   "end": 354.951,
+   "tr": "Daha yeni bir çalışmaya göre ise milyarlarca yılda bugünkünden on derece kadar fazla.",
+   "en": "A newer study says only about ten degrees more than today, over billions of years."
+  },
+  {
+   "i": 81,
+   "ch": 5,
+   "scene": "debate",
+   "start": 355.151,
+   "end": 358.15,
+   "tr": "On derece bile, mevsimlerin çok daha sert olması demek.",
+   "en": "Even ten degrees would mean much harsher seasons."
+  },
+  {
+   "i": 82,
+   "ch": 5,
+   "scene": "debate",
+   "start": 358.45,
+   "end": 364.143,
+   "tr": "Daha sıcak yazlar, daha uzun ve sert kışlar. Yüz binlerce yıl süren iklim çalkantıları.",
+   "en": "Hotter summers, longer and harsher winters. Climate swings lasting hundreds of thousands of years."
+  },
+  {
+   "i": 83,
+   "ch": 5,
+   "scene": "payoff",
+   "start": 365.043,
+   "end": 366.0,
+   "tr": "İşte cevap.",
+   "en": "So here's the answer."
+  },
+  {
+   "i": 84,
+   "ch": 5,
+   "scene": "payoff",
+   "start": 366.5,
+   "end": 371.883,
+   "tr": "Ay bu gece kaybolsa, dünyanın sonu gelmez. Sabah yine olur, Güneş yine doğar.",
+   "en": "If the Moon vanished tonight, the world wouldn't end. Morning would come, the Sun would rise."
+  },
+  {
+   "i": 85,
+   "ch": 5,
+   "scene": "payoff",
+   "start": 372.183,
+   "end": 378.424,
+   "tr": "Ama daha karanlık geceler, küçülen gelgitler, tutulmasız bir gökyüzü ve uzun vadede korumasız kalan bir eksen.",
+   "en": "But darker nights, shrinking tides, a sky without eclipses, and in the long run an axis with no guardian."
+  },
+  {
+   "i": 86,
+   "ch": 5,
+   "scene": "payoff",
+   "start": 378.724,
+   "end": 381.166,
+   "tr": "Ay, sessizce Dünya'nın dengesini tutuyor.",
+   "en": "The Moon is quietly keeping Earth in balance."
+  },
+  {
+   "i": 87,
+   "ch": 5,
+   "scene": "payoff",
+   "start": 381.466,
+   "end": 387.054,
+   "tr": "Ve işin tuhafı: Ay gerçekten gidiyor. Her yıl üç virgül sekiz santim uzaklaşıyor.",
+   "en": "And the strange part: the Moon really is leaving. It drifts away 3.8 centimetres every year."
+  },
+  {
+   "i": 88,
+   "ch": 5,
+   "scene": "payoff",
+   "start": 387.254,
+   "end": 392.772,
+   "tr": "Ama çok yavaş. O kadar yavaş ki, Güneş yaşlanmadan önce bizi asla terk edemeyecek.",
+   "en": "But so slowly that it will never leave us before the Sun grows old."
+  },
+  {
+   "i": 89,
+   "ch": 5,
+   "scene": "question",
+   "start": 393.372,
+   "end": 398.466,
+   "tr": "Sıradaki video ne olsun: Güneş patlarsa ne olur, yoksa uzaylılar neden ortada yok?",
+   "en": "What should be next: what if the Sun exploded, or where are all the aliens?"
+  },
+  {
+   "i": 90,
+   "ch": 5,
+   "scene": "question",
+   "start": 398.666,
+   "end": 403.535,
+   "tr": "Yorumlara yaz, ya da kendi sorunu sor. En çok isteneni bu kanalda cevaplayalım.",
+   "en": "Write it in the comments, or ask your own question. We'll answer the most requested one on this channel."
+  },
+  {
+   "i": 91,
+   "ch": 5,
+   "scene": "teaser",
+   "start": 404.135,
+   "end": 407.989,
+   "tr": "Peki Ay nereden geldi? Cevap, Dünya'nın doğduğu günde saklı.",
+   "en": "So where did the Moon come from? The answer is hidden in the day Earth was born."
+  },
+  {
+   "i": 92,
+   "ch": 5,
+   "scene": "teaser",
+   "start": 408.189,
+   "end": 410.443,
+   "tr": "Çarşamba günü: Dünya nasıl oluştu?",
+   "en": "On Wednesday: how did Earth form?"
+  },
+  {
+   "i": 93,
+   "ch": 5,
+   "scene": "teaser",
+   "start": 410.643,
+   "end": 416.387,
+   "tr": "Her çarşamba ve cumartesi bir uzay sorusunu Türkçe cevaplıyoruz. Kaçırmamak için abone ol.",
+   "en": "Every Wednesday and Saturday we answer one space question in Turkish. Subscribe so you don't miss it."
+  }
+ ]
+}

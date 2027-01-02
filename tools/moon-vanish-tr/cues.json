@@ -1,0 +1,77 @@
+[
+ {
+  "type": "suspense",
+  "start": 0.0,
+  "dur": 28.62,
+  "reveal": 21.689999999999998,
+  "key": 38
+ },
+ {
+  "type": "suspense",
+  "start": 28.82,
+  "dur": 37.31,
+  "reveal": 64.872,
+  "key": 43
+ },
+ {
+  "type": "calm",
+  "start": 66.13,
+  "dur": 31.63
+ },
+ {
+  "type": "wonder",
+  "start": 97.76,
+  "dur": 31.55
+ },
+ {
+  "type": "suspense",
+  "start": 129.32,
+  "dur": 24.4,
+  "reveal": 148.461,
+  "key": 41
+ },
+ {
+  "type": "home",
+  "start": 153.71,
+  "dur": 24.13,
+  "reveal": 19.48400000000001
+ },
+ {
+  "type": "calm",
+  "start": 177.85,
+  "dur": 33.96
+ },
+ {
+  "type": "majestic",
+  "start": 211.81,
+  "dur": 27.72,
+  "storm": [
+   4,
+   8
+  ],
+  "reveal": 11.235000000000014
+ },
+ {
+  "type": "wonder",
+  "start": 239.53,
+  "dur": 46.47
+ },
+ {
+  "type": "suspense",
+  "start": 286.01,
+  "dur": 79.04,
+  "reveal": 78.53700000000003,
+  "key": 40
+ },
+ {
+  "type": "home",
+  "start": 365.04,
+  "dur": 28.33,
+  "reveal": 6.0
+ },
+ {
+  "type": "calm",
+  "start": 393.37,
+  "dur": 25.01
+ }
+]

@@ -2,3 +2,4 @@ tools/*/*.wav
 __pycache__/
 tools/black-hole-tr/stills/
 tools/*/*.err
+tools/*/stills/

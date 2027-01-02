@@ -1,0 +1,53 @@
+{
+ "total": 22.571,
+ "lines": [
+  {
+   "scene": "moon",
+   "start": 0.08,
+   "end": 3.884,
+   "tr": "Ay bu gece yok olsa, bir virgül üç saniye boyunca onu hâlâ görürdün.",
+   "en": "If the Moon vanished tonight, you'd still see it for 1.3 seconds.",
+   "cap": "1,3 SANİYE"
+  },
+  {
+   "scene": "light",
+   "start": 4.004,
+   "end": 7.521,
+   "tr": "Çünkü ışığı, üç yüz seksen dört bin kilometre uzaktan gelir.",
+   "en": "Because its light comes from 384,000 km away.",
+   "cap": "384.400 KM"
+  },
+  {
+   "scene": "tide",
+   "start": 7.641,
+   "end": 11.565,
+   "tr": "Denizler taşmaz. Ama gelgitler, bugünkünün üçte birine iner.",
+   "en": "The seas wouldn't flood. But tides would shrink to a third.",
+   "cap": "GELGİT ⅓"
+  },
+  {
+   "scene": "ecl",
+   "start": 11.685,
+   "end": 15.13,
+   "tr": "Geceler kapkara olur. Tutulmalar sonsuza dek biter.",
+   "en": "Nights turn pitch black. Eclipses end forever.",
+   "cap": "TUTULMA YOK"
+  },
+  {
+   "scene": "axis",
+   "start": 15.25,
+   "end": 19.277,
+   "tr": "Asıl tehlike ise sessizce gelir: Dünya'nın eksenini tutan kimse kalmaz.",
+   "en": "The real danger comes quietly: nothing is left to hold Earth's axis steady.",
+   "cap": "EKSEN SAVRULUR"
+  },
+  {
+   "scene": "back",
+   "start": 19.397,
+   "end": 22.571,
+   "tr": "Ve bunların hepsi başlar, çünkü Ay bu gece yok olsa...",
+   "en": "And it all begins, because if the Moon vanished tonight...",
+   "cap": "AY YOK OLSA"
+  }
+ ]
+}
