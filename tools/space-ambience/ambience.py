@@ -13,7 +13,7 @@ def fx(src, flt, name):
     out = f"/tmp/claude-0/work/amb_{name}.wav"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{SND}/{src}", "-af", flt, "-ac", "2", "-ar", str(sr), out], check=True)
     a, _ = sf.read(out, dtype="float32"); return a
-REV = "aecho=0.8:0.88:70|140|260|420|650:0.45|0.35|0.25|0.18|0.12"
+REV = "anull"  # no echo on the bed (Ayhan 2027-01-02: "aşırı yankı")
 gal = fx("sonify_galactic_all.wav", f"atrim=0:61,rubberband=tempo=0.5:pitch=0.75,lowpass=f=2600,highpass=f=45,{REV},loudnorm=I=-20", "gal")
 wh = fx("whistler.wav", f"rubberband=tempo=0.8:pitch=0.85,highpass=f=180,lowpass=f=5000,{REV},loudnorm=I=-24", "wh")
 mw = fx("JPL-20210222-M2020f-0003b-M202.wav", "atrim=2.3:15.3,rubberband=tempo=0.6,lowpass=f=900,aecho=0.8:0.8:90|180:0.4|0.25,loudnorm=I=-26", "mw")
