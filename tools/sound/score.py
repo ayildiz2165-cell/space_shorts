@@ -103,7 +103,33 @@ def cue_calm(dur):
         chord_pad(s, 1, [(k * dur / 4, dur / 4, c)], 50)
         for j, n in enumerate(c + [c[1] + 12]): s.note(0, n + 12, k * dur / 4 + j * 0.6, 1.8, 42)
     return s
-CUES = {"mystery_build": cue_mystery_build, "wonder": cue_wonder, "majestic": cue_majestic, "home": cue_home, "calm": cue_calm}
+def cue_suspense(dur, reveal=None, key=40):
+    """Tension + curiosity from second 0 (Ayhan 2027-01-02: "gerilimli ve merak uyandıran müzik"): low drone, quiet pulsing cello ostinato that
+    tightens, tremolo strings creeping up in semitones, sparse unresolved piano question motif, choir swell; drops to near-silence just before
+    `reveal`, then opens on a wide suspended chord that never resolves (loop-friendly). No hits, booms or risers."""
+    s = Song(60); rv = reveal if reveal else dur + 9; stop = min(dur, rv - 0.45) if reveal else dur
+    s.prog(0, 43, 115, 90); s.prog(1, 42, 100, 70, 10, 50); s.prog(2, 44, 92, 110, 20, 78); s.prog(3, 53, 88, 127, 40); s.prog(4, 0, 92, 127, 0, 70); s.prog(5, 48, 105, 120)
+    s.note(0, key - 12, 0.0, stop, 85); s.note(0, key - 5, 0.0, stop, 55); s.expr(0, [(0, 80), (stop * 0.7, 105), (stop, 20)])
+    pat = [0, 0, 1, 0, 0, 6, 0, 1]; t = 0.0; i = 0                       # pulse: root, flat second, tritone
+    while t < stop - 0.1:
+        q = t / stop; step = 0.5 if q < 0.55 else 0.25
+        s.note(1, key + pat[i % 8], t, step * 0.75, 42 + 45 * q + (10 if i % 4 == 0 else 0)); t += step; i += 1
+    seg = max(1.5, stop / 5)                                             # tremolo cluster climbs by semitones
+    for j in range(6):
+        a = j * seg
+        if a < stop: [s.note(2, key + 24 + j + iv, a, min(seg + 0.2, stop - a), 50 + 6 * j) for iv in (0, 1 if j % 2 else 7)]
+    s.expr(2, [(0, 25), (stop * 0.5, 60), (stop - 0.3, 120), (stop, 0)])
+    s.note(3, key + 24, stop * 0.35, stop * 0.65, 62); s.note(3, key + 30, stop * 0.6, stop * 0.4, 58); s.expr(3, [(0, 0), (stop * 0.35, 15), (stop - 0.3, 115), (stop, 0)])
+    for a, n in [(0.35, 31), (0.95, 32), (1.55, 27), (4.1, 31), (4.7, 32), (5.3, 34), (8.1, 31), (8.7, 32), (9.3, 27), (12.1, 31), (12.7, 32), (13.3, 38), (17.0, 31), (17.6, 32), (18.2, 27)]:
+        if a < stop - 0.4: s.note(4, key + 12 + n, a, 2.4, 60)
+    if reveal:
+        d = dur - reveal
+        for n in (-12, 0, 7, 14, 17, 24): s.note(5, key + n, reveal, d, 88)
+        for n in (24, 31, 38): s.note(3, key + n, reveal, d, 80)
+        s.note(0, key - 12, reveal, d, 100); s.expr(5, [(reveal, 70), (reveal + min(1.2, d / 2), 127), (dur, 75)]); s.expr(3, [(reveal, 60), (reveal + min(1.5, d / 2), 120), (dur, 50)]); s.expr(0, [(reveal, 110), (dur, 70)])
+        for k, n in enumerate((31, 36, 43)): s.note(4, key + 12 + n, reveal + 0.5 + 0.6 * k, 2.4, 62)
+    return s
+CUES = {"suspense": cue_suspense, "mystery_build": cue_mystery_build, "wonder": cue_wonder, "majestic": cue_majestic, "home": cue_home, "calm": cue_calm}
 def render(cue, out):
     kw = {k: v for k, v in cue.items() if k not in ("type", "start", "dur")}
     s = CUES[cue["type"]](cue["dur"], **kw); mid = out.replace(".wav", ".mid"); s.save(mid)
