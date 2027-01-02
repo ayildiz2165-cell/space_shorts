@@ -6,7 +6,7 @@ T = json.load(open("timing.json")); tot = T["total"]; n = int((tot + 1) * sr)
 def fx(src, flt, out):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{SND}/{src}", "-af", flt, "-ac", "2", "-ar", str(sr), out], check=True)
     a, _ = sf.read(out, dtype="float32"); return a
-REV = "aecho=0.8:0.88:70|140|260|420|650:0.45|0.35|0.25|0.18|0.12"
+REV = "anull"  # 2027-01-02 Ayhan: "aşırı yankı" -> no multi-tap echo on the bed
 gal = fx("sonify_galactic_all.wav", f"atrim=0:61,rubberband=tempo=0.5:pitch=0.75,lowpass=f=2400,highpass=f=45,{REV},loudnorm=I=-20", "/tmp/claude-0/work/moon/gal.wav")
 wh = fx("whistler.wav", f"rubberband=tempo=0.8:pitch=0.85,highpass=f=180,lowpass=f=5000,{REV},loudnorm=I=-22", "/tmp/claude-0/work/moon/wh.wav")
 def loop(a, length, xf=4.0):
